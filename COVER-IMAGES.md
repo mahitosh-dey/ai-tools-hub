@@ -974,3 +974,35 @@ middle band of the image, nothing important near the top or bottom edge,
 no text, no numbers, no letters, no logos, no faces, no padlocks, no shields,
 no eyes
 ```
+
+**Google's Terms Say Free AI Studio Is Both Paid and Unpaid.** — `ai-studio-paid-unpaid-cover.webp`
+
+Style A. Last week's cover was two sheets because the contradiction was spread
+across two documents. This week it has to be one sheet, because the whole point
+is that a single document disagrees with itself, and reusing the pair would say
+the wrong thing. So: one upright charcoal sheet, and the single amber path
+leaving its lower edge immediately forks into two diverging paths that run to
+opposite sides of the frame. One source, two answers, no way to tell from the
+sheet which one you got. The fork is amber because the split is the subject.
+Deliberately no padlock, no eye and no silhouette of a person, even though the
+post talks about human reviewers, because a picture of surveillance would
+promise a scarier article than the one I wrote. Keep the sheet and the full
+span of the fork inside the central 68 percent of the height, since the top and
+bottom 16 percent are cropped away on the post page.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, front view, generous negative space,
+one single upright rectangular sheet of paper centred in the upper middle of
+the frame, drawn as a plain charcoal outline with three short charcoal
+horizontal lines inside standing for text, one thick solid amber line leaving
+the bottom edge of the sheet and travelling downward a short distance before
+splitting cleanly into exactly two thick amber lines of equal weight that
+diverge symmetrically to the lower left and lower right and end in two small
+solid amber circles of equal size, the single fork the clear focal point and
+amber the only colour in the frame, the sheet and the whole fork held within
+the middle band of the image, nothing important near the top or bottom edge,
+no text, no numbers, no letters, no logos, no faces, no padlocks, no shields,
+no eyes, no arrows, no question marks
+```

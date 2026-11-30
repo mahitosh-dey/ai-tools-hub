@@ -1,0 +1,162 @@
+---
+title: "Google's Terms Say Free AI Studio Is Both Paid and Unpaid. That Decides Who Reads Your Prompts."
+seoTitle: "Does Google Train on AI Studio Data? Its Terms Disagree"
+date: "2026-11-30"
+excerpt: "One Google document calls free AI Studio an Unpaid Service in one section and a Paid Service in another. The difference is whether human reviewers can read what you type. The switch is not payment, it is whether your account can reach a Cloud project with billing attached."
+metaDescription: "Google's Gemini API terms call free AI Studio both unpaid and paid in the same document. That contradiction decides whether human reviewers read your prompts."
+category: "Guides"
+tags:
+  - "ai-tools"
+  - "privacy"
+  - "gemini"
+coverImage: "/images/ai-studio-paid-unpaid-cover.webp"
+readTime: "9 min read"
+author: "Mahitosh Dey"
+faqs:
+  - q: "Does Google train on AI Studio data?"
+    a: "It depends on something that has nothing to do with paying, and Google's own terms give two different answers. The Gemini API Additional Terms of Service, effective 23 March 2026, define Unpaid Services as any Services that are offered free of charge like direct interactions with Google AI Studio or unpaid quota in Gemini API. A later section says your access to Google AI Studio is a Paid Service even when it is offered free of charge, as long as the account you are using to access Google AI Studio has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account. Free AI Studio is therefore Unpaid under one definition and Paid under the other. On the unpaid reading, Google uses your content to provide, improve, and develop Google products and services and machine learning technologies, and human reviewers may read it. On the paid reading, it does not. The document does not reconcile the two."
+  - q: "What actually decides whether my Gemini prompts are used for training?"
+    a: "Whether an account or project has billing attached, not whether any money was ever charged. For AI Studio the test is whether the account you are signed in with has access to a Cloud Project with an associated and active Cloud Billing account, or is a Workspace enterprise account. Note the verb: has access to. Not owns, not pays, not uses. For the Gemini API the test is narrower and the wording is stricter. Your access to Gemini API is a Paid Service only when accessing the API through a Cloud Project associated with an active billing account. So a key generated from a project without billing falls under the unpaid terms even if you would gladly have paid for it."
+  - q: "Can human reviewers at Google read my Gemini API prompts?"
+    a: "On the unpaid terms, yes, and the terms say so in plain words: human reviewers may read, annotate, and process your API input and output. Google adds that it disconnects this data from your Google Account, API key and Cloud project before reviewers see or annotate it, so the review is meant to be de-identified rather than attributed. The Paid Services section does not mention human review at all. Separately, the abuse monitoring page says data can be accessed for human review only by authorized Google employees via an internal governance assessment and review management platform, and that page applies no tier qualifier at all."
+  - q: "Is there an opt-out for the free Gemini API tier?"
+    a: "No. The terms describe no opt-out mechanism for Unpaid Services anywhere on the page. What they do instead is tell you not to put anything sensitive in: do not submit sensitive, confidential, or personal information to the Unpaid Services. That is an instruction to you rather than a control you can switch, and it is the clearest signal of what Google thinks the unpaid tier is for. If you need the protection, the route is attaching billing, not ticking a privacy box."
+  - q: "How long does Google keep Gemini API data?"
+    a: "The honest answer is that no Google page says, for the free tier. This is the detail almost every article gets wrong. The abuse monitoring page states that Google retains the following data for fifty-five (55) days for the purposes of detecting and preventing violations of the Prohibited Use Policy, and it names no tier. The terms page states no retention period for Unpaid Services whatsoever, and for Paid Services says only that Google logs prompts and responses for a limited period of time. So the widely quoted figure of 55 days for the free tier is not actually sourced to the free tier by anything Google publishes. Two features do carry explicit numbers: Grounding with Google Search and Grounding with Google Maps both store prompts, contextual information and output for thirty (30) days."
+  - q: "Can I set the Gemini retention window to 7 or 14 days?"
+    a: "Not according to Google's own page. Several third-party articles claim developers can configure the abuse monitoring window to 7, 14, 28 or 55 days. I read the abuse monitoring page on 30 November 2026 and it says nothing about configuring, shortening or setting that window. It also never mentions Zero Data Retention or any eligibility conditions for it. If a configurable window exists it is documented somewhere other than the page that documents the retention period, which is not the same thing as existing."
+  - q: "Does the EEA and UK exception protect me?"
+    a: "It depends which of two separate rules you mean, and nearly everyone merges them into one. The data rule says that if you're in the European Economic Area, Switzerland, or the United Kingdom, the paid data terms apply to all Services, including Google AI Studio and unpaid quota in the Gemini API. That one is keyed to where you are. The other is a use restriction: you may use only Paid Services when making API Clients available to users in the European Economic Area, Switzerland, or the United Kingdom. That one is keyed to where your users are. A developer outside those regions shipping to users inside them is caught by the second rule but not covered by the first."
+  - q: "Is the abuse monitoring data used to train Google's models?"
+    a: "No, and this is the part the alarmist coverage leaves out. The abuse monitoring page is explicit: when data is logged for abuse monitoring, it is used solely for the purpose of policy enforcement and preventing policy violations. It is not used to train or fine-tune any AI/ML models besides those used specifically for policy enforcement. Abuse logging and product training are two different pipelines with two different purposes, and conflating them makes the real problem harder to see rather than easier."
+  - q: "Where are Google's Gemini API terms actually published now?"
+    a: "At aistudio.google.com/docs/terms. The old address, ai.google.dev/gemini-api/terms, returns a 301 redirect to it, and the same is true of the abuse monitoring page, which has moved to aistudio.google.com/docs/usage-policies. This sounds like trivia and it is not entirely trivia: the documents moved host, and the articles ranking for these questions still cite the old URLs. A redirect is not evidence that anyone re-read the page it points to."
+  - q: "What should I do about this if I am prototyping on a free key?"
+    a: "Work out which side of the billing line you are on before you paste anything you do not own. If the answer matters to you, attach a Cloud Billing account to the project your key comes from, which moves you onto the paid data terms without obliging you to spend anything beyond actual usage. If you cannot or will not do that, follow Google's own instruction and keep client material, personal data and anything under an NDA out of the unpaid tier entirely. Treat the free tier as a sandbox for work you would be comfortable publishing, because the terms describe something fairly close to that."
+---
+
+Two sentences from the same Google document, about the same product.
+
+The first, defining what counts as an Unpaid Service: "Any Services that are offered free of charge like direct interactions with Google AI Studio or unpaid quota in Gemini API are unpaid Services."
+
+The second, a few sections later: "Your access to Google AI Studio is a "Paid Service" even when it is offered free of charge, as long as the account you are using to access Google AI Studio has access to a Cloud Project with an associated and active Cloud Billing account or is a Workspace enterprise account."
+
+So free AI Studio is an Unpaid Service, and free AI Studio is a Paid Service. Both sentences are live in the Gemini API Additional Terms of Service, effective 23 March 2026, which I read on 30 November 2026. The document does not reconcile them.
+
+This is not a pedantic catch. Which definition applies decides whether Google can use what you type to develop its products, and whether a human being at Google can read it.
+
+## The short answer, if that is all you came for
+
+If your Google account can reach a Cloud project with billing attached, or you are on a Workspace enterprise account, AI Studio treats you as a paying customer even though you are paying nothing. Google does not train on your prompts and no reviewer reads them.
+
+If it cannot, the same box on the same website falls under the unpaid terms. Google uses what you type "to provide, improve, and develop Google products and services and machine learning technologies", and "human reviewers may read, annotate, and process your API input and output."
+
+Same interface. Same prompt. Opposite agreements. Nothing in the interface tells you which one you are in.
+
+## What the unpaid terms actually permit
+
+Worth reading slowly, because the wording is broader than the usual summary of it.
+
+The use is not limited to training. It is to "provide, improve, and develop Google products and services and machine learning technologies", which covers model training but is not confined to it. Human review is stated outright rather than implied. And there is no opt-out: I looked for one and the page describes no mechanism of any kind for Unpaid Services.
+
+What the page offers instead of a control is an instruction. "Do not submit sensitive, confidential, or personal information to the Unpaid Services."
+
+That sentence is the most useful thing on the page. Google is telling you, in its own terms, what it considers the free tier suitable for. Most of the coverage of this treats the training clause as the scandal and skips the instruction, which is the part that actually tells you how to behave.
+
+## The switch is a verb, and the verb is "has access to"
+
+Here is where it gets strange.
+
+The AI Studio rule does not turn on payment. It turns on whether "the account you are using to access Google AI Studio has access to a Cloud Project with an associated and active Cloud Billing account."
+
+Has access to. Not owns. Not pays for. Not uses. If you were added to a colleague's Cloud project two years ago for an unrelated reason, and that project has a billing account attached, the wording puts you on the paid data terms in AI Studio today. You have never been charged and you may not remember the project exists.
+
+Run it the other way and it is worse. A developer who has genuinely paid Google money, through a Workspace subscription or Google AI Pro or a Cloud bill on a different account, gets nothing from any of that. The clause asks about Cloud project access, and a consumer subscription is not Cloud project access.
+
+I want to be careful here. That is what the terms say, which is not the same as a tested description of what Google's systems do. I could not test it, and I will come back to that.
+
+## The API rule is the mirror image, and harsher
+
+For the Gemini API itself the wording tightens: "Your access to Gemini API is a "Paid Service" only when accessing the API through a Cloud Project associated with an active billing account."
+
+Only when. The AI Studio clause is written to include people generously, with "as long as" and a fallback for Workspace accounts. The API clause is written to exclude, with "only when" and no fallback.
+
+The practical result catches people out in a specific, common way. You go to AI Studio, click to get an API key, paste it into a script. The key came from an automatically created project with no billing attached. Your prompts are now under the unpaid terms, and that is true whether or not your browsing session in AI Studio was under the paid ones. The two tests are different and the key does not inherit anything from the window you created it in.
+
+This is exactly what one developer asked Google's own forum, in a thread titled "[Clarification Needed] Does linking a Billing Account guarantee "No Training" in AI Studio, even under "No API Key" / Free Quota status?" It went unanswered. That is the state of public knowledge on the question: being asked, by the people most affected, in Google's own venue, with no reply.
+
+## The 55 days nobody checked
+
+Almost every article about Gemini privacy tells you the free tier retains data for 55 days. I believed it too, which is why I went looking for where it comes from.
+
+It comes from the abuse monitoring page, which says Google "retains the following data for fifty-five (55) days for the purposes of detecting and preventing violations of the Prohibited Use Policy to maintain the safety and security of the Services, and any required legal or regulatory disclosures". The retained categories are prompts, contextual information and output.
+
+The page names no tier. Not paid, not unpaid, not free. Its scope line says only that "These policy guidelines apply to the use of the Gemini API and AI Studio."
+
+Now go back to the terms. For Unpaid Services, no retention period is stated at all. For Paid Services the only wording is that Google "logs prompts and responses for a limited period of time, solely for detecting and preventing violations".
+
+So the terms state no unpaid retention figure, and the page with the figure declines to say which tier it covers. The number everyone quotes for the free tier is not attached to the free tier by anything Google publishes. It might well apply. I cannot show that it does, and neither can anyone who has written it down as fact.
+
+Two numbers on the page are real and specific, and they get far less attention than they deserve: Grounding with Google Search and Grounding with Google Maps both store prompts, contextual information and output for thirty (30) days, on both tiers. If you have switched on grounding, you have accepted a retention period that your tier does not get you out of.
+
+While I was there I checked the other claim that circulates, that you can configure the window to 7, 14, 28 or 55 days. The abuse monitoring page says nothing about configuring it, and never mentions Zero Data Retention or any eligibility for it.
+
+## The geography is two rules wearing one coat
+
+The usual summary is that Europe is exempt. There are actually two separate provisions and they are triggered by different things.
+
+The data provision says that if "you're in the European Economic Area, Switzerland, or the United Kingdom", the paid data terms "apply to all Services, including Google AI Studio and unpaid quota in the Gemini API". Keyed to where you are.
+
+The use restriction says "You may use only Paid Services when making API Clients available to users in the European Economic Area", with Switzerland and the United Kingdom named the same way. Keyed to where your users are.
+
+A developer in India shipping an app to British users is bound by the second and gets nothing from the first. Their own prototyping sits on the unpaid terms while their product is contractually required to be on the paid ones. Merging the two rules, which is what the coverage does, hides that case completely.
+
+## What I will say in Google's defence
+
+Two things, because the alarmist version of this story is also wrong.
+
+Human review is meant to be de-identified. Google says it disconnects the data from your Google Account, API key and Cloud project before reviewers see or annotate it. A reviewer reading an anonymised prompt is a genuinely different thing from a reviewer reading your prompt, and the distinction deserves to survive the summarising.
+
+And the abuse logs are walled off from training. The page is unambiguous: "When data is logged for abuse monitoring, it is used solely for the purpose of policy enforcement and preventing policy violations. It is not used to train or fine-tune any AI/ML models besides those used specifically for policy enforcement."
+
+That matters because the two pipelines keep getting welded together in commentary. Retention for abuse monitoring is not training. A vendor that logs your prompt for 55 days to check it is not illegal has not thereby fed it to a model. Treating those as one thing makes it harder to see the actual problem, which is narrower and more boring: a billing setting you cannot see from the interface decides which contract you are under.
+
+## What everyone else writing about this is missing
+
+The consensus across the ranking articles is "free tier trains on you, paid tier does not." That is roughly true and badly incomplete. Nobody I read had the billing-access rule. Nobody had noticed the document contradicting itself. Everybody had the 55 days as a free-tier fact.
+
+There is also a smaller tell. Google's terms used to live at ai.google.dev/gemini-api/terms, and that address now returns a 301 to aistudio.google.com/docs/terms. The abuse monitoring page has moved the same way. The articles explaining these terms to you still cite the old addresses. Redirects are polite and nothing breaks, which is precisely the problem: a link that still resolves gives you no signal that the document behind it has moved, or changed, or that the person citing it last opened it a year ago.
+
+I have made this mistake myself, recently enough to be embarrassed about it. Two weeks after publishing a post about detector accuracy I went back and found a vendor had replaced its headline figure with one thirty times lower. The link still worked. The number behind it did not.
+
+## What you can actually do
+
+Find out which side of the line you are on. For a key, check whether the Cloud project it was generated in has an active billing account. For AI Studio, check whether the Google account you sign in with can reach any such project.
+
+If the answer matters, attach billing to the project. This is the part people resist and it is mostly a misunderstanding: attaching a billing account moves you onto the paid data terms without committing you to spend anything beyond what you actually use. The free quota does not evaporate. You are buying the contract, not the capacity.
+
+If you will not do that, follow Google's instruction rather than arguing with it. Keep client work, personal data and anything covered by an NDA off the unpaid tier. Use it for things you would be relaxed about publishing.
+
+And if you ship to Europe, the United Kingdom or Switzerland, read the use restriction rather than the data clause. It is the one that binds you, and it is not the one the articles quote.
+
+## What I could not check
+
+Whether the 55 day window applies to unpaid use. No Google page says, and I am not going to infer it.
+
+Whether "has access to" behaves the way it reads. The sentence is unambiguous on the page and I have no way to test what Google's systems actually do with a developer who has access to a billed project they have never used. The forum thread asking this exact question got no answer, so I am not the only person who cannot settle it.
+
+And whether the contradiction is deliberate drafting or an artefact of two sections written at different times. The unpaid definition reads like the older sentence and the AI Studio carve-out like a later addition, but the page carries one effective date and no revision history, so that is a guess and I am labelling it as one.
+
+## My honest take
+
+The training clause is not the story. Google is reasonably clear that the free tier is used to improve its products, it tells you in its own words not to put sensitive material there, and for a free service that is a defensible trade.
+
+The story is that the terms are decided by a setting you cannot see from the place you are typing. Two developers, same browser, same AI Studio box, same prompt, and the contract between them and Google differs because of what one of them was once granted access to in a Cloud console. One of them can be read by a human reviewer. Neither of them is told which.
+
+I wrote something very close to this about OpenAI four days ago, where [a developer page and a help centre page gave different answers](/blog/does-openai-train-on-your-api-data) to the same question. I thought that was the worse case. It was not. OpenAI at least had the decency to contradict itself across two documents. Google has done it inside one.
+
+If you want the wider picture of how these clauses differ by vendor, I read nineteen privacy policies for [what AI tools actually do with your work](/blog/ai-tools-training-on-your-work), and the pattern of free tiers being a different agreement rather than a smaller product is set out in [what each free tier gives you](/blog/which-model-free-tier-gives-you). Google's December price changes, which are a separate problem arriving tomorrow, are in [the dated list of API increases](/blog/ai-api-price-increases-december-2026).
+
+## Sourcing
+
+Gemini API Additional Terms of Service, effective 23 March 2026, read at aistudio.google.com/docs/terms on 30 November 2026, reached by 301 redirect from ai.google.dev/gemini-api/terms. Abuse monitoring documentation read at aistudio.google.com/docs/usage-policies the same day, also by 301 from ai.google.dev. The unanswered forum question is on Google's own AI Developers Forum. Quotations are verbatim from those pages as read on 30 November 2026, with the exception of Google's human-review de-identification wording, which I have described rather than quoted because I could not capture that sentence in full.
