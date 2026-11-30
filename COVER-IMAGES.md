@@ -1006,3 +1006,33 @@ the middle band of the image, nothing important near the top or bottom edge,
 no text, no numbers, no letters, no logos, no faces, no padlocks, no shields,
 no eyes, no arrows, no question marks
 ```
+
+**I Checked the Prices in My Own Oldest Posts.** — `my-own-price-claims-audit-cover.webp`
+
+Style A. The finding is that a large advertised figure sits in front of a
+smaller true one, so the picture is two price tags of very different sizes,
+overlapping, with the big amber one partly covering the small charcoal one. The
+size difference has to be obvious at thumbnail scale, because that difference
+is the entire argument. Amber goes on the large tag rather than the small one
+on purpose: the misleading number is the subject here, not the correct one.
+No magnifying glass, no tick marks and no crossed-out shapes, since this is not
+a story about catching someone out, it is a story about which number your eye
+lands on first. Keep both tags inside the central 68 percent of the height,
+since the top and bottom 16 percent are cropped away on the post page, and
+check the crop before shipping rather than after.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, front view, generous negative space,
+two classic price tag shapes in the centre of the frame, each a rectangle with
+one pointed triangular end and a small round hole near the point, the larger
+tag filled solid amber and positioned in front, the smaller tag drawn as a
+plain charcoal outline and sitting behind it so that the large amber tag
+overlaps and partly conceals the smaller one, the smaller tag roughly one third
+the size of the larger, both tags upright at the same slight angle, the size
+contrast between them the clear focal point, both tags held within the middle
+band of the image, nothing important near the top or bottom edge,
+no text, no numbers, no letters, no logos, no faces, no currency symbols,
+no magnifying glass, no tick marks, no crosses
+```
