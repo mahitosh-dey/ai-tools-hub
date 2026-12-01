@@ -2,7 +2,7 @@
 title: "On 1 December Your Gemini Code Keeps Working and a Different Model Answers It"
 seoTitle: "AI API Changes December 2026: Ten Dated Events"
 date: "2026-11-16"
-updatedAt: "2026-11-24"
+updatedAt: "2026-12-01"
 excerpt: "I counted four dated changes a week ago. There are ten, and three of them are not price rises at all. Google is shutting down two models on 1 December and silently rerouting your requests to different ones, billed at the new model's rates."
 metaDescription: "Ten dated AI API changes between 30 November 2026 and 1 January 2027, read from vendor pages. Three are silent model reroutes, not price rises."
 category: "Guides"
@@ -12,17 +12,17 @@ tags:
   - "claude"
   - "chatgpt"
 coverImage: "/images/ai-api-price-increases-december-2026-cover.webp"
-readTime: "14 min read"
+readTime: "16 min read"
 author: "Mahitosh Dey"
 faqs:
   - q: "What is changing on the AI APIs in December 2026?"
-    a: "Ten dated events between 30 November and 1 January, all read from vendor pages on 24 November 2026. Google doubles Gemini 4 Carbon and Argon on 1 December across every tier. Google shuts down Gemini 2.5 Pro and 2.5 Flash the same day and automatically reroutes requests to different models. Gemini Omni 1.1 Flash reroutes on 3 December and is billed at the replacement's rates. Three TTS preview models shut down on 18 December. Gemini 3.8 and 3.6 Flash double on 1 January. And OpenAI's GPT-5.6 Sol promotional pricing ends on 30 November with no replacement rate published."
+    a: "Ten dated events between 30 November and 1 January, read from vendor pages on 24 November 2026 and re-read on 1 December 2026. Google doubles Gemini 4 Carbon and Argon on 1 December across every tier. Google shuts down Gemini 2.5 Pro and 2.5 Flash the same day and automatically reroutes requests to different models. Gemini Omni 1.1 Flash reroutes on 3 December and is billed at the replacement's rates. Three TTS preview models shut down on 18 December. Gemini 3.8 and 3.6 Flash double on 1 January. And OpenAI's GPT-5.6 Sol promotional pricing ended on 30 November with no replacement rate published, and still none a day later."
   - q: "What happens if I keep calling a model Google is shutting down?"
     a: "Your request still succeeds, and that is the problem. Google's deprecations page says that from 1 December all API requests to gemini-2.5-pro automatically route to gemini-3.8-flash, and requests to gemini-2.5-flash route to gemini-3.5-flash-lite. The Omni notice is the most explicit: requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash and are billed at gemini-omni-1.2-flash rates. You get no error, no warning in your logs, and a different model answering your prompts. If you have evaluated output quality against a specific model, that evaluation expires on 1 December without anything breaking."
   - q: "Is Google's price increase confirmed or a rumour?"
-    a: "Confirmed, by Google, on Google's page. The Gemini pricing page prints both numbers in the same cell: $2.00 through November 30, 2026, then $4.00 starting December 1, 2026. Output reads $10.00 then $20.00. Context caching goes from $0.10 to $0.20. The Batch and Flex tiers go from $1.00 to $2.00 input, and Priority from $3.60 to $7.20. Gemini 4 Argon carries the same schedule. Read 24 November 2026."
+    a: "Confirmed, by Google, on Google's page. The Gemini pricing page prints both numbers in the same cell: $2.00 through November 30, 2026, then $4.00 starting December 1, 2026. Output reads $10.00 then $20.00. Context caching goes from $0.10 to $0.20. The Batch and Flex tiers go from $1.00 to $2.00 input, and Priority from $3.60 to $7.20. Gemini 4 Argon carries the same schedule. Read 24 November 2026 and re-read on 1 December 2026, when the cell still showed both figures with nothing to indicate which was being billed that day."
   - q: "What happens to GPT-5.6 Sol after 30 November 2026?"
-    a: "OpenAI still does not say, eight days after I first checked. Their developer pricing page carries one sentence: GPT-5.6 Sol's promotional pricing is available until November 30, 2026. It does not state the rate afterwards, and it does not label which of its published figures was the promotional one. The standard table lists gpt-5.6-sol at $4 input and $20 output. Whether that figure is the promotion or the destination is not stated anywhere on the page. Re-read 24 November 2026, six days before the deadline."
+    a: "OpenAI still does not say, and the deadline has now passed without an answer. Their developer pricing page carries one sentence: GPT-5.6 Sol's promotional pricing is available until November 30, 2026. It does not state the rate afterwards, and it does not label which of its published figures was the promotional one. The standard table lists gpt-5.6-sol at $4 input and $20 output. Whether that figure is the promotion or the destination is not stated anywhere on the page. Re-read on 1 December 2026, the day after the deadline, when the sentence was still present in the present tense and the $4 and $20 figures were unchanged. The same page labels its Ultrafast promotional rates against list rates explicitly, which makes the omission here inconsistent rather than merely vague."
   - q: "Did Anthropic cut its API prices?"
     a: "Not in the way I first wrote it, and this is a correction. Anthropic's pricing page carries no change notice for Opus. Opus 5, 4.8, 4.7, 4.6 and 4.5 are each still listed at $5 per million input tokens. Opus 5.5 is a separate newer row at $4. So nothing was repriced: a cheaper model arrived and the older ones kept their prices. If you stay on Opus 5 you pay exactly what you paid before. The interesting arithmetic is about migrating, not about a cut."
   - q: "Why does moving to a cheaper Claude model sometimes cost more?"
@@ -32,14 +32,16 @@ faqs:
   - q: "Where are the token cliffs on each vendor?"
     a: "Three different designs, which is why a rate card alone no longer tells you your cost. OpenAI charges a long context rate above 272,000 input tokens, written on the page as 272K without defining whether K means 1,000 or 1,024. Google tiers Gemini 3.1 Pro Preview at 200,000 tokens, $2 and $12 below it and $4 and $18 above. Anthropic goes the other way: its page says Claude 4.6 and later models include the full 1M token context window at standard pricing, so a 900k request costs the same per token as a 9k one. The exception is Haiku 5.5, which has the 100,000 token split."
   - q: "Did AI get cheaper in 2026 or more expensive?"
-    a: "Cheaper over the year, more expensive over the next six weeks. Anthropic still lists Claude Opus 4 and 4.1 at $15 and $75 per million tokens, both marked retired, against Opus 5.5 at $4 and $20 today. Even allowing for about 30 percent more tokens per document that is roughly 65 percent less for the same work. The direction turned this autumn. Google has published increases for 1 December and 1 January, OpenAI has published an expiry date, and the vendors are no longer competing by cutting."
-  - q: "What should I do before 30 November?"
-    a: "Four things. Check your logs for which models you actually call, because it is often not the one you think. Check whether you are calling anything Google is shutting down on 1 or 3 December, since those calls will keep succeeding against a different model. Check whether your requests cross 100,000 tokens on Claude Haiku or 272,000 on an OpenAI model, since both are priced per request and an average will not tell you. And screenshot the pricing pages, because the current figures stop being retrievable the day they change."
+    a: "Cheaper over the year, more expensive over the next month. Anthropic still lists Claude Opus 4 and 4.1 at $15 and $75 per million tokens, both marked retired, against Opus 5.5 at $4 and $20 today. Even allowing for about 30 percent more tokens per document that is roughly 65 percent less for the same work. The direction turned this autumn. Google published increases for 1 December and 1 January, OpenAI published an expiry date that has now passed without a replacement rate, and the vendors are no longer competing by cutting."
+  - q: "What should I do now the December changes have started?"
+    a: "Four things, and the first two are now urgent rather than preparatory. Check your logs for which models you actually call, because it is often not the one you think. Check whether you call anything on Google's shutdown list for 1 or 3 December, since those calls keep succeeding against a different model and nothing in your logs will flag it. Check whether your requests cross 100,000 tokens on Claude Haiku or 272,000 on an OpenAI model, since both are priced per request and an average will not tell you. And screenshot the pricing pages, because the current figures stop being retrievable the day they change."
   - q: "Does any of this affect ChatGPT Plus or Claude Pro subscribers?"
     a: "Not directly. Everything here is API pricing, which is what you pay per token when you build on these models rather than what you pay monthly to chat with them. Consumer plans move on their own schedule and mostly got more complicated rather than more expensive this year, which I tracked separately in my post on what AI pricing did in 2026. Note that OpenAI's consumer pricing page now answers automated requests but prints no figures next to its plan names, so the help centre is where the consumer numbers actually live."
 ---
 
-If you build on an AI API, you have six days before the first of ten published changes lands.
+If you build on an AI API, the first of ten published changes was due today.
+
+**Update, 1 December 2026.** The day arrived and neither vendor's page acknowledged it. Google's pricing page still prints both figures in the same cell, "$2.00 through November 30, 2026" directly above "$4.00 starting December 1, 2026", with nothing to say which one is being billed this morning. Its deprecations page still lists `gemini-2.5-pro` and `gemini-2.5-flash` as scheduled rather than retired. OpenAI's page still carries its promotional sentence in the present tense, a day after the date inside it passed, and `gpt-5.6-sol` still prints $4 and $20. One caution runs through everything below: these pages are published schedules, not billing records, so none of this tells you what anyone was actually charged today.
 
 I wrote this post on 16 November and counted four dated changes. That was wrong, and not because the vendors moved. It was wrong because I read the pricing pages and not the deprecation pages, and the most consequential thing happening in December is not on a pricing page at all.
 
@@ -67,7 +69,7 @@ One caveat I want to put right next to this rather than at the bottom. Google's 
 
 ## The ten dates
 
-Everything below was read from the vendor's own pages on 24 November 2026.
+Everything below was read from the vendor's own pages on 24 November 2026 and re-read on 1 December 2026. Where the two readings differ, I have said so.
 
 | Date | Vendor | What changes |
 |---|---|---|
@@ -118,9 +120,13 @@ I re-read this page today specifically to see whether it had changed. It has not
 
 OpenAI's developer pricing page still carries exactly this: "GPT-5.6 Sol's promotional pricing is available until November 30, 2026."
 
-That is the whole disclosure, six days out. The page does not say what the price becomes on 1 December. It does not mark which of its published figures is the promotional one. The standard table lists `gpt-5.6-sol` at $4 input and $20 output, and whether that is the promotion or the destination is not stated anywhere on the page.
+That was the whole disclosure six days out, and it is still the whole disclosure the day after. Re-reading on 1 December, the sentence is unchanged and still in the present tense, with the date inside it now in the past. The standard table still lists `gpt-5.6-sol` at $4 input and $20 output, exactly as it did a week ago.
 
-So you are told to prepare, and not told what for. Eight days of waiting has not produced the number.
+So the deadline passed and the number did not move. That leaves three possibilities and the page distinguishes none of them. Either $4 and $20 was the standard rate all along, or the promotion was quietly extended, or nobody has updated the page yet.
+
+There is one more thing on that page which makes the silence harder to excuse. Further down, OpenAI prints two labelled tables for its Ultrafast tier, one headed as promotion pricing and one as list pricing, showing $24 against $48 for GPT-6.2 Astra and $6 against $12 for Sol. So OpenAI does know how to show a promotional rate beside the rate it reverts to, and does exactly that elsewhere in the same document. For `gpt-5.6-sol` it has chosen not to.
+
+So you were told to prepare and not told what for, and the deadline has now been and gone without telling you.
 
 The same page does it again with the specialised models: GPT-6 Astra for Law, GPT-6.2 Astra for Law and GPT-6 Rosalind have promotional pricing "available at least through December 31, 2026." At least through. No end date, no end price, two pieces of information missing from one sentence.
 
@@ -219,7 +225,7 @@ On OpenAI's side, GPT-4o was $2.50 and $10. GPT-6 Luna today is $0.10 and $0.50.
 
 Anthropic also cancelled a planned increase rather than quietly applying it. Its page carries a footnote saying Sonnet 5's $2 and $10 pricing, announced as introductory through 31 August 2026, is now the standard price, and that the scheduled rise to $3 and $15 on 1 September "will not occur." That is the good version of this behaviour: a promotional rate that ended by becoming permanent, with the outcome published.
 
-It is also the direct answer to OpenAI's missing number. A promotional rate does not have to end in an increase. It can end by becoming the price. Anthropic published that outcome. OpenAI has published a date and six days.
+It is also the direct answer to OpenAI's missing number. A promotional rate does not have to end in an increase. It can end by becoming the price. Anthropic published that outcome. OpenAI published a date, let it pass, and still has not published the number.
 
 So intelligence per dollar collapsed through 2026. What changed this autumn is the direction, and that two vendors have put dates on it while the third has put a date on nothing.
 
@@ -233,7 +239,7 @@ Short list, and none of it takes long.
 
 **Check whether you cross either cliff.** Over 100,000 tokens on Claude Haiku costs five times as much. Over 272K tokens on an OpenAI model roughly doubles the input rate. Both are per request, so an average will not tell you.
 
-**If you are on Gemini 4 Carbon or Argon, your bill doubles on 1 December.** Hydrogen is $1.50 and $7.50 with nothing scheduled and is on the free tier. Neon is $3.00 and $15.00 with nothing scheduled. Test one of them this week rather than next month.
+**If you are on Gemini 4 Carbon or Argon, Google's page says your rate doubled on 1 December.** That is what the schedule says rather than what an invoice confirms, and as of this morning the page still shows the old and new figures in the same cell. Hydrogen is $1.50 and $7.50 with nothing scheduled and is on the free tier. Neon is $3.00 and $15.00 with nothing scheduled. Test one of them this week rather than next month.
 
 **Screenshot the pricing pages today.** Once a price changes, the old figure stops being retrievable, and you will want it when you are reconciling a bill in February. This is tedious advice and I have regretted not taking it.
 
@@ -251,7 +257,9 @@ One oddity on the OpenAI consumer side, since people ask. Its consumer pricing p
 
 ## How I checked this
 
-Every figure in this post came from a vendor's own page, read on 24 November 2026. The 16 November readings have all been re-verified rather than carried forward.
+Every figure in this post came from a vendor's own page, read on 24 November 2026 and re-read on 1 December 2026. The 16 November readings were all re-verified rather than carried forward, and the December re-readings are marked wherever they changed anything.
+
+Both vendors moved their documentation between those two dates. Google's pricing and deprecations pages now redirect from ai.google.dev to aistudio.google.com, and OpenAI's pricing page redirects from platform.openai.com to developers.openai.com. The content survived both moves. Only the addresses changed, which is worth knowing if you have these pages bookmarked or cited somewhere.
 
 Anthropic: the pricing page at platform.claude.com, reached by following permanent redirects from docs.anthropic.com and docs.claude.com. This carries the model lineup, the per-model rates, the Haiku prompt-length split, the tokenizer note, the 1M context statement and the Sonnet 5 footnote. Anthropic's page carries no dated change and no last-updated line.
 
