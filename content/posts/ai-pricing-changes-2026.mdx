@@ -2,7 +2,7 @@
 title: "What AI Pricing Did in 2026: Every Major Change, Dated and Sourced"
 seoTitle: "AI Tool Pricing Changes 2026: Dated and Verified"
 date: "2026-07-29"
-updatedAt: "2026-11-16"
+updatedAt: "2026-12-02"
 excerpt: "2026 was the year AI tools stopped selling subscriptions and started selling credits. A dated record of every major change, and what I could verify."
 category: "Guides"
 tags:
@@ -13,14 +13,14 @@ tags:
   - "elevenlabs"
   - "perplexity-ai"
 coverImage: "/images/ai-pricing-changes-2026-cover.webp"
-readTime: "18 min read"
+readTime: "21 min read"
 author: "Mahitosh Dey"
 status: "published"
 faqs:
   - q: "Why did so many AI tools switch to credits in 2026?"
     a: "Because agents changed the cost structure underneath the product. A chat message costs a provider a predictable amount. An agent that runs for twenty minutes, reads a hundred documents, and calls six tools costs wildly more, and it varies per run. Flat subscriptions work when usage clusters around an average. They break when a small number of users can each generate a hundred times the cost of a typical one. Credits move that variance from the vendor's margin onto the customer's bill. Whether that is fair depends on whether you are a light user subsidising heavy ones or the reverse."
   - q: "Which AI tools moved to credit-based pricing in 2026?"
-    a: "Notion moved Custom Agents to credits on May 4, 2026 at $10 per 1,000 credits. GitHub Copilot moved chat, agents, code review, and CLI to AI Credits on June 1, 2026, where 1 credit equals $0.01. Perplexity uses credits for its compute-heavy agentic features while leaving normal search uncapped. Cursor already ran a credit pool model, with each tier including a dollar-denominated allowance, and then abandoned it in November 2026 for a weekly pool with no published unit. The pattern is consistent: the conversational parts stay flat-rate and the agentic parts get metered."
+    a: "Notion moved Custom Agents to credits on May 4, 2026 at $10 per 1,000 credits. GitHub Copilot moved chat, agents, code review, and CLI to AI Credits on June 1, 2026, where 1 credit equals $0.01. Perplexity shows credits on its paid tiers, 10,000 a month on the top one, though its pricing page does not state that normal search stays uncapped, which this answer claimed until 2 December 2026. Cursor already ran a credit pool model, with each tier including a dollar-denominated allowance, and then abandoned it in November 2026 for a weekly pool with no published unit. The pattern is consistent: the conversational parts stay flat-rate and the agentic parts get metered."
   - q: "Did AI tools get more expensive in 2026?"
     a: "Headline prices mostly held. ChatGPT Plus stayed at $20, Claude Pro stayed at $20 monthly, Copilot Pro stayed at $10. What changed is what those prices include. Copilot's $10 bought unlimited chat before June 1 and buys $15 of credits after it. Notion's AI went from a $10 add-on you could attach to any plan to a $20 per member Business tier plus separate agent credits. So the sticker stayed still while the amount of product behind it moved. That is a price rise that does not show up in a price comparison."
   - q: "How do I check current AI tool pricing myself?"
@@ -125,9 +125,9 @@ This only affects you if you were calling those models directly through the API 
 
 ### Through 2026: Perplexity adds a Max tier and credits
 
-Perplexity now runs Free, Education Pro at $10, Pro at $20, and Max at $200 per month, with Enterprise Pro at $40 per seat.
+Perplexity's pricing page prints three individual plans: $0 a month, $17 a month and $167 a month, the two paid ones both captioned "when billed annually", and it names them only in its buttons, Get Pro and Get Max. Until 2 December 2026 this entry read "Free, Education Pro at $10, Pro at $20, and Max at $200 per month, with Enterprise Pro at $40 per seat". The page carries none of those five figures. Education Pro is not on it at all, and Enterprise Pro appears on the enterprise page only as the title of an FAQ question whose answer is not shown.
 
-Credits arrived here too, but with a distinction other vendors did not make: standard search and Ask consume no credits at all. Only the compute-heavy agentic features draw from the pool. Pro includes a one-time 4,000 credit bonus rather than a monthly allowance. Max includes 10,000 per month plus a 35,000 one-time bonus, and carries a default $200 monthly spending cap that can be raised to $5,000.
+Credits arrived here too. The pricing page shows "4,000 bonus credits" on the $17 plan, "35,000 bonus credits" and "10,000 monthly credits" on the $167 one, and a comparison row labelled Computer credits that gives 10,000 a month to the top tier only. What it does not say anywhere is that standard search and Ask consume no credits, that the bonus credits are one-time, or that there is a default $200 monthly cap raisable to $5,000. All three were in this paragraph until 2 December 2026. They may be documented somewhere I read in July, but I cannot point at the page that says so, so they are no longer stated here as fact.
 
 Leaving the core product uncapped while metering the expensive edges is, in my view, the most honest version of this transition that anyone shipped this year.
 
@@ -151,7 +151,7 @@ Cursor's own mapping table sets Pro at $20 against Premium at $30, Pro+ at $60 a
 
 I am keeping the argument above and withdrawing Cursor as its evidence, because the same vendor has since removed the expensive path from the cheap plan rather than metering it. Plus at $8 does not meter Claude, GPT and Gemini. It does not offer them. That is a different and less honest answer to the same problem: instead of pricing the expensive thing, take it out of the cheap plan, move it behind a tier costing 50 percent more than the plan it replaced, and bill it at list price on top.
 
-So the honest version of this section is narrower than the one it replaces. Metered pricing can be fair, and Perplexity is now the clearest example on this list, leaving search and Ask uncapped while metering only the agentic features. Cursor showed that it can work, and then showed something else: that a pricing structure a vendor is praised for is not a commitment, and the restructure can arrive wearing a price cut's clothes. The number on the pricing page fell by 60 percent. The cost of the plan most developers actually need rose by half.
+So the honest version of this section is narrower than the one it replaces. Metered pricing can be fair, and Perplexity still looks like the best version of it on this list, although the claim I built that on, that search and Ask stay uncapped, is one I can no longer source from their own page. Cursor showed that it can work, and then showed something else: that a pricing structure a vendor is praised for is not a commitment, and the restructure can arrive wearing a price cut's clothes. The number on the pricing page fell by 60 percent. The cost of the plan most developers actually need rose by half.
 
 ### Through 2026: ChatGPT's tiers multiply
 
@@ -171,7 +171,7 @@ No dramatic change here, and I include it as a caution rather than an event. If 
 
 Worth stating plainly, because a list of changes creates the impression that everything moved.
 
-The $20 anchor held almost everywhere, and then one vendor broke it. ChatGPT Plus, Claude Pro on monthly billing and Perplexity Pro all sat at $20 through the entire year, as they have since 2023. That number is a convention rather than a calculation, and vendors have been reluctant to be the first to move off it.
+The $20 anchor held almost everywhere, and then one vendor broke it. ChatGPT Plus and Claude Pro on monthly billing both sat at $20 through the entire year, as they have since 2023. Perplexity Pro was the third name in that sentence until 2 December 2026, when I read their pricing page and found $17 billed annually and no monthly figure at all, which leaves me unable to say what it did to the anchor in either direction. That number is a convention rather than a calculation, and vendors have been reluctant to be the first to move off it.
 
 Cursor moved off it in November, and this section said otherwise until then. Its entry price is $8 and its comparable plan is $30, so it broke the anchor in both directions at once, which is worth noticing: the tier that replaced the $20 plan costs more, and the tier advertising the lower price is a smaller product. If the anchor falls across the industry, this is probably the shape it falls in, not a straightforward cut.
 
@@ -183,11 +183,11 @@ So the accurate summary is not that AI got more expensive. It is that the $20 st
 
 Four habits, learned the hard way while assembling this.
 
-**Check which billing cycle the page is showing you.** Pricing pages frequently default to the annual rate because it is the lower number, and comparison articles copy it as though it were monthly. Claude at $17 and Claude at $20 are the same plan. Perplexity Pro at $200 a year and at $20 a month are the same plan. If an article quotes one number with no cycle attached, it does not know either.
+**Check which billing cycle the page is showing you.** Pricing pages frequently default to the annual rate because it is the lower number, and comparison articles copy it as though it were monthly. Claude at $17 and Claude at $20 are the same plan. If an article quotes one number with no cycle attached, it does not know either. This paragraph used to offer Perplexity Pro at $200 a year and $20 a month as a second example. Neither figure is on their pricing page, and I had not checked which cycle it was showing me, which is the exact habit the paragraph is warning you about.
 
 **Look for the usage allowance behind the subscription.** This is where the cost now hides. Copilot Pro at $10 sounds identical to what it was in May, and the $15 credit allowance behind it is the entire story. Ask what happens when you exhaust the included usage: does it stop, throttle, queue, or bill you. The answers differ more than you would expect, and I compared Copilot's budget controls against Cursor's on-demand overage in [Cursor vs GitHub Copilot](/blog/cursor-vs-github-copilot). Note that on-demand overage is a legacy-plan feature at Cursor now. On a current plan the equivalent question is how much prepaid credit you have left.
 
-**Find out whether unused allowance rolls over.** Almost universally it does not. Notion credits expire monthly. Perplexity credits do not roll over. ElevenLabs characters never did. This means buying a large buffer to be safe is the wrong instinct, because the buffer evaporates. Buy close to measured usage and top up.
+**Find out whether unused allowance rolls over.** Almost universally it does not. Notion credits expire monthly. ElevenLabs characters never did. Perplexity was in this list as well, and their pricing page does not say either way, so the claim is withdrawn. This means buying a large buffer to be safe is the wrong instinct, because the buffer evaporates. Buy close to measured usage and top up.
 
 **Confirm the price from your own country.** Covered below, and it caught me out during the research for this very article.
 
@@ -199,18 +199,18 @@ Every row below carries where I checked it and when. **Verify before you buy.** 
 | --- | --- | --- | --- | --- |
 | Claude | Yes | Pro $17/mo annual, $20 monthly | anthropic.com, official | 2026-09-09 |
 | Notion | Yes, trial AI only | Plus $10, Business $20/member | notion.com, official | 2026-09-09 |
-| Perplexity | Yes | Pro $20/mo or $200/yr | was official, now blocked | 2026-07-28 |
+| Perplexity | Yes | Pro $17/mo billed annually, no monthly rate published | perplexity.ai/hub/pricing, official | 2026-12-02 |
 | GitHub Copilot | Yes, 2,000 completions | Pro $10/mo | github.com, official | 2026-09-09 |
 | ElevenLabs | Yes, 10k credits | Starter $6/mo | elevenlabs.io, official | 2026-09-09 |
 | ChatGPT | Yes | Plus $20/mo, Pro $100/$200/$500 | help.openai.com, official | 2026-11-24 |
 | Midjourney | No | Basic $10/mo | third-party, unverified | 2026-07-29 |
 | Higgsfield | No | Basic $9/mo | higgsfield.ai, official, **India/desktop only** | 2026-10-07 |
 
-Two rows now carry a caveat rather than three, and the change is worth explaining.
+One row now carries a caveat rather than two, and the change is worth explaining.
 
 On September 9, 2026 I re-checked every row against the vendor's own page. Claude, Notion, GitHub Copilot and ElevenLabs all still hold exactly as printed, so those four carry today's date. ElevenLabs states the free tier as 10,000 credits and Starter at $6 with 30,000 in its own FAQ, and Anthropic still lists Pro at $17 with the annual discount and $20 monthly.
 
-Perplexity moved into the caveat column. It was read from their own pricing page in July, and perplexity.ai now returns a 403 to automated requests, as does their help centre. So I cannot re-confirm $20 a month or $200 a year, and the row keeps its July date rather than borrowing today's. Their API documentation is still readable, but that prices Sonar tokens rather than consumer plans, so it does not help here.
+Perplexity moved back out of the caveat column on 2 December 2026, and the reason is a lesson about my method rather than about Perplexity. This paragraph used to say that perplexity.ai returns a 403 to automated requests and that I therefore could not re-confirm the price. The first half is true, and still is: a bare automated request to perplexity.ai/pro, /max and /hub/pricing is refused with a 403. The second half did not follow from it. A standard fetch reads perplexity.ai/hub/pricing without trouble, and it prints three individual plans at $0, $17 and $167 a month, with both paid figures captioned "when billed annually". The page names them only in its buttons, Get Pro and Get Max. There is no $20 and no $200 anywhere on it, no monthly rate, and no annual total. I took one refusal for an answer and left a number standing for five months on the strength of it.
 
 Midjourney is the row still marked unverified, for a specific reason. **midjourney.com, docs.midjourney.com and its plans page all return HTTP 403 to an automated request**, checked again on November 24, 2026. The figures come from third-party aggregators that broadly agree with each other, which is weaker evidence than a vendor's own page.
 
@@ -285,7 +285,7 @@ Four things I would take away from the year.
 
 **Read what the subscription includes, not what it costs.** Copilot at $10 was a different product on May 31 than it was on June 2 at the same price. The sticker is no longer a reliable signal.
 
-**Set spending caps where vendors offer them.** Perplexity Max defaults to a $200 monthly cap. Copilot lets you set a budget for paid overage. Notion pauses agents at zero rather than billing through. Use these. They exist because the alternative is a surprise.
+**Set spending caps where vendors offer them.** Copilot lets you set a budget for paid overage. Notion pauses agents at zero rather than billing through. Use these. They exist because the alternative is a surprise. A claim that Perplexity Max defaults to a $200 monthly cap stood here until 2 December 2026 and is not on their pricing page, so it is gone.
 
 **Measure before you build.** Every horror story about agent costs I have read this year has the same shape: somebody built five agents in week one and read the bill in week five. Build one, run it a full cycle, read the actual consumption, then extrapolate. If you are weighing tools by price, my [under $20 per month guide](/blog/best-ai-tools-under-20-dollars-2026) covers what still fits a small budget after all of this.
 
@@ -299,7 +299,7 @@ Every figure marked official came from the vendor's own pricing or documentation
 
 It does. One vendor in this table has confirmed in writing that it serves different plan sets by country and by device, and I have separately found an India-only Cursor plan that does not appear at all when its pricing page is fetched from outside the country. So a date alone is not enough provenance for a price. Where you read it from is part of the record, and from now on it is stated. Where a vendor's page displayed both monthly and annual rates, I recorded both, because pricing pages frequently default to the annual figure and comparison articles frequently copy it as if it were the monthly one.
 
-Where I could not reach an official page, the row says so. I did not fill those gaps with confident-sounding numbers from a competitor's blog and present them as verified. Three rows in that table are weaker than the others and they are labelled. Two of them were always weaker. Perplexity became weaker in September, when their site started refusing the automated request that had worked in July, which is a useful reminder that sourcing can decay even when the price does not.
+Where I could not reach an official page, the row says so. I did not fill those gaps with confident-sounding numbers from a competitor's blog and present them as verified. Two rows in that table are weaker than the others and they are labelled, and both were always weaker. Perplexity was a third until 2 December 2026, on the grounds that their site had started refusing the automated request that had worked in July. The refusal was real. The conclusion drawn from it was not: the page was still readable, and I had not tried hard enough to read it.
 
 Dated changes came from vendor announcements and documentation where available. Where a fact came only from third-party reporting, I have said so in the entry.
 
