@@ -1,359 +1,326 @@
-# One Month Plan: 2026-11-06 to 2026-12-04
+# One Month Plan: 2026-12-07 to 2027-01-08
 
 Working days Monday to Friday. Saturday and Sunday off, properly off.
-21 working days.
+Five weeks rather than four, because ending a plan on New Year's Day is
+useless. 25 working days before holidays.
 
-Review date: **Friday 2026-12-04**. Measure against the targets honestly,
+Review date: **Friday 2027-01-08**. Measure against the targets honestly,
 including what missed.
+
+**Open question for you, before week 3.** Two of these weeks contain
+Christmas and New Year. The standing rule is two new posts a week and I am
+not going to quietly lower it in a plan file. Tell me which days you are
+actually working and I will write the cadence around them. Until you do, the
+plan below assumes a normal five-day week throughout, which is probably
+wrong.
 
 ---
 
-## Review of the last plan, 2026-09-17 to 2026-10-16
+## Review of the last plan, 2026-11-06 to 2026-12-04
 
-The review date was 2026-10-16 and it did not happen. The plan then sat
-untouched for 21 days. This section is that review, late.
+This review happened on the day, which is the first time that has been true.
+The previous one was 21 days late and I wrote it retrospectively.
 
 ### What I can measure from the repository
 
-| Target | Baseline | Goal | Actual 2026-11-06 |
-|---|---|---|---|
-| New posts | n/a | 2 per week from 2026-10-08 | **10 posts in 50 days. Met** |
-| Posts over 30 days since check | 14 | 0 | **25. Missed, and worse than baseline** |
-| Posts over 45 days | 1 | 0 | **12. Missed badly** |
-| Posts over 60 days | n/a | n/a | **9** |
-| IndexNow running | no | yes | **Yes, first successful run 2026-11-05** |
-| Middleware question | open | decided | **Closed 2026-11-04, by deletion** |
+| Target | Baseline | Goal | Actual 2026-12-04 | |
+|---|---|---|---|---|
+| New posts | n/a | 2 a week, 8 total | **10** | Met, exceeded |
+| Facts swept across the archive | 0 | 3 | **4** | Met, exceeded |
+| Privacy, terms and ads.txt honest | no | yes | **yes** | Met |
+| Posts over 60 days | 9 | 0 | **8** | Missed |
+| Posts over 45 days | 12 | 4 | **18** | Missed, worse than baseline |
+| Dofollow referring domains | 0 | 2 | **0** | Missed |
+| Posts over 30 days | 25 | no target | 28 | Not a target, recorded anyway |
 
-### What only you can measure
+Three met, three missed. The split is not random and it is the most useful
+thing this plan produced.
 
-I have no access to Search Console, Bing Webmaster Tools or Ahrefs, so these
-stay blank until you fill them in. Do not let me guess at them.
+**Everything that depends on writing new verified content beat its goal.
+Everything that depends on refreshing old content or acquiring links failed.**
 
-| Target | Baseline | Goal | Actual |
-|---|---|---|---|
-| Dofollow referring domains | 0 | 3 | |
-| Google clicks, 28 days | 2 | 10 | |
-| Google impressions, 28 days | 3,780 | 5,500 | |
-| Bing indexed pages | 53 | 80 | |
+The four sweeps were Cursor pricing on 6 November, the Claude context window
+on 10 November, the price-claims audit batch on 2 December covering three
+posts, and the Perplexity price on 2 and 3 December covering five posts and
+then two more that my first pass missed.
 
-The referring domains number is almost certainly still zero. The last plan
-predicted that outcome in writing, for the stated reason: the outreach never
-left the building. `OUTREACH.md` records one Connectively answer still pending
-from 2026-09-24, one correction abandoned before sending, and two inbound
-conversations. No outbound campaign ran.
+### What you measured, and what it says
 
-### The one that went well
+These rows were blank in the last two plans. You pulled Search Console, Bing
+Webmaster Tools and Ahrefs on 3 December and they are no longer blank. The
+full diagnosis is written up at
+[The Citation Channel](https://claude.ai/artifact/44sLyFKhXx4kxsHnUgzyyF).
 
-The Higgsfield exchange on 2026-10-08 is worth keeping as the template. They
-asked for three changes, two of which would have made the page wrong, and the
-answer granted the format point and refused the figure with the reading date
-attached. Their reply was "That works for us." Holding an accuracy line turned
-out to cost nothing and the relationship survived.
+| Measure | Value | Source and window |
+|---|---|---|
+| Google impressions | 578 | GSC, 24 to 30 November |
+| Google clicks | 1 | GSC, same window |
+| Google average position | **23.4** | GSC, same window |
+| Google indexed pages | 100 of 100 submitted | GSC, updated 27 November |
+| Bing search impressions | 34 | Bing, 7 days to 30 November |
+| Bing search clicks | 0 | Bing, same window |
+| **Copilot citations** | **452** | Bing AI Performance, 30 days |
+| Citation share, lead query | **27.51%** | "ai productivity tools 2026" |
+| Domain Rating | **1** | Ahrefs, 3 December |
+| Referring domains | 551 | Ahrefs, 3 December |
+| Organic keywords | 0 | Ahrefs, 3 December |
+| AI discoverability | 89 | Ahrefs, 3 December |
+| ChatGPT citations | 5, up 4 | Ahrefs, last 30 days |
+| Google AI Overviews | 0 | Ahrefs, last 30 days |
 
-### Still not done, flagged 2026-09-17
+Two rows stay **unmeasured** rather than guessed. The old targets were
+written against a 28 day window and the screenshots were 24 hour and 7 day.
+The Bing indexed-page count was not in them either. I am not going to
+extrapolate a 28 day figure from a 7 day one and call it data.
 
-`src/app/privacy/page.tsx` and `src/app/terms/page.tsx` still say this site runs
-AdSense. It does not. There is also no `public/ads.txt` at all. Fifty days is
-long enough for a page to be wrong about its own business model.
+### What these numbers actually mean
+
+Position 23.4 is page three. Nobody clicks page three, so the near-zero
+click-through rate is a position problem and not a titles problem. Position
+is a link problem: Domain Rating 1 against 551 referring domains means those
+domains carry no equity at all, almost certainly scrapers and directories.
+
+Under the standing rules, which forbid asking for, buying or exchanging
+links, there is no mechanism available to change that. That is the correct
+rule for a site whose entire argument is sourcing honesty, and it has a
+price, and the price is the Google channel.
+
+Meanwhile Copilot cited this site 452 times in 30 days, against roughly 146
+Bing search impressions over the same kind of window. **AI citation is
+delivering about three times the visibility that Bing search is**, and two
+queries served by one post account for 112 of those 452 citations.
+
+### The decision this forces
+
+The last plan said: "Decide on 2026-12-04 what the honest growth plan is, or
+write down that there is not one and that cadence plus Bing is the strategy."
+
+Writing it down, on the day, as instructed.
+
+**There is no link-based growth plan and there is not going to be one.**
+Outreach was tried twice and failed twice, then cancelled outright on 16
+November under hard rule 13. Corrections cannot produce a referring domain.
+Nothing permitted by the rules produces one either.
+
+**The strategy is cadence plus AI citation.** Not "cadence plus Bing", which
+is what the last plan guessed. The distinction matters: Bing search gives 34
+impressions a week, and Bing's Copilot gives 452 citations a month. The
+channel that works is the assistant, not the search engine behind it.
+
+Google is a bonus, not a goal. It gets no target in this plan.
+
+### Why the staleness targets are being replaced
+
+Over-45 has now been missed in two consecutive plans and moved **backwards**
+this month, from 12 to 18, while 10 posts shipped. That is not a failure of
+effort. It is arithmetic the last plan predicted in writing: the archive
+grows faster than it can be maintained, and at 65 posts a 45 day standard
+needs roughly 8.6 refreshes a week on top of the writing.
+
+Chasing it produces a month of refreshing while the real work waits, which is
+exactly what the last plan warned about when it dropped the 30 day metric.
+
+So the metric changes to something small, achievable and tied to an outcome
+rather than to tidiness. Search Console lists six real posts as "Crawled,
+currently not indexed", which means Google looked at them and declined. That
+is a judgement about quality, not a counter ticking up, and fixing it is
+checkable.
+
+### Still not done, carried forward
+
+A correction backlog of eight posts is sitting unapproved, all researched,
+nothing left to fetch. It is listed in week 1 below.
 
 ---
 
 ## The finding that shapes this month
 
-Content production went up and maintenance went down. Both at once, and the
-second one is not laziness. It is arithmetic nobody did.
+The six posts Google refused to index are, almost exactly, the stalest posts
+on the site.
 
-At 55 posts, holding every post to a 45-day maximum needs **8.6 refreshes a
-week**. The one-old-post-a-day rule, on weekdays only, allows **5**. Five a
-week sustains an archive of about **32 posts** at that standard. The site has
-55 and grows by two every week.
+| Post | Last touched | Also over 60 days |
+|---|---|---|
+| `how-to-use-midjourney-beginners` | 2026-12-02 | no, refreshed |
+| `claude-vs-chatgpt` | 2026-11-03 | no |
+| `how-to-make-money-with-ai-tools` | 2026-10-29 | no |
+| `write-blog-post-faster-with-ai` | 2026-09-24 | **yes** |
+| `how-to-build-a-blog-with-ai` | 2026-09-24 | **yes** |
+| `rise-of-ai-agents` | 2026-09-22 | **yes** |
 
-So the rule cannot hold the target, the gap widens with every post published,
-and the last month is exactly what that looks like: ten new posts shipped while
-posts over 45 days went from one to twelve.
+Every one is from the original June 2026 batch.
 
-Three ways out, and only one of them is good.
+**There is already a free experiment running.** `how-to-use-midjourney-beginners`
+was refreshed on 2 December while sitting in that refused list. Nobody needs
+to do anything. By mid-December it is either indexed or it is not.
 
-**Publish less.** Rejected. The cadence is the thing producing the asset.
+If it gets indexed, refreshing works and the remaining five are worth the
+effort. If it stays out, refreshing old posts for indexing reasons is wasted
+work and this plan stops doing it. Either answer is worth having and both are
+cheap.
 
-**Refresh more.** Eight a week is most of the working day, every day, forever.
-
-**Stop refreshing by post and start correcting by fact.** This is the answer.
-A vendor changes one thing, that one thing is wrong in eleven posts, and the
-expensive part is the research, not the editing. Done post by post, that is
-eleven research sessions. Done fact first, it is one.
-
-The two sweeps queued right now prove the point. Cursor's reprice and the
-Claude context-window claim between them touch **13 posts**. Each needs one
-research step. Post by post that is thirteen days under the old rule. Fact
-first it is two sessions and a batch of small edits.
-
-**So the rule changed to match.** One *fact* per day, applied everywhere it
-appears, instead of one post per day. Approved and amended in `HARD-RULES.md`
-section 3 on 2026-11-06, and mirrored into memory. Asking before editing a
-published post is unchanged.
-
----
-
-## What changed since the last plan was written
-
-The site moved off Vercel on 2026-11-04 after the Hobby plan paused it for
-exceeding its CPU allowance, and because Vercel's Hobby terms forbid the
-affiliate links and paid placements this site carries. It is now a static
-export on Cloudflare Pages. Full account in `HOSTING.md`.
-
-Three operational consequences for this month:
-
-- There is no server. No ISR, no middleware, no server-rendered routes. A
-  Pages Function costs quota and needs asking about first.
-- IndexNow works for the first time, because the middleware that was blocking
-  its own key file is gone. Run it after every publish and every refresh.
-- Bot blocking belongs at the Cloudflare edge, never in application code.
-
-Two small cleanups outstanding: `NODE_VERSION` is still 20 and Cloudflare warns
-it is past end of life, and the apex domain serves the site rather than
-redirecting to `www`.
+Check that one URL in Search Console in week 2 before touching the other five.
 
 ---
 
 ## The targets
 
-| Target | Now | Goal by 2026-12-04 |
+| Target | Now | Goal by 2027-01-08 |
 |---|---|---|
-| **Dofollow referring domains** | 0 | **2**. Lowered from 3 because 3 was missed from the same standing start |
-| Posts over 60 days | 9 | **0** |
-| Posts over 45 days | 12 | **4** |
-| Posts over 30 days | 25 | no target, it is the wrong metric |
+| Posts Google refuses to index | 6 | **2 or fewer** |
+| Correction backlog awaiting approval | 8 posts | **0** |
 | New posts | n/a | **2 a week, held** |
-| Facts swept across the archive | 0 | **3** |
-| Privacy, terms and ads.txt honest | no | **yes** |
+| Facts swept across the archive | n/a | **3** |
+| Posts over 60 days | 8 | **4** |
+| Copilot citation share, lead query | 27.51% | **hold at 25% or better** |
+| Productivity cluster posts | 2 | **5** |
 
-Note what is not a target. "Posts over 30 days" is dropped, because chasing it
-is what produced a month of refreshing while the real work waited. Sixty days
-is the line where a post becomes actively misleading. Forty-five is the line
-worth defending. Thirty is tidiness.
+What is deliberately **not** a target:
 
-Google clicks and impressions are deliberately absent. Two months of data say
-this site's Google channel does not respond to content, it responds to links,
-and there are no links. Setting a clicks target again would be measuring the
-wrong half of the machine.
+**Dofollow referring domains.** Dropped. There is no permitted mechanism and
+setting the target again would be planning for a third failure.
+
+**Posts over 45 days.** Dropped. Missed twice, moving backwards, and chasing
+it crowds out the work that the numbers say actually produces visibility.
+
+**Google clicks and impressions.** Still absent, for the reason the last plan
+gave and this month's data confirms. At Domain Rating 1 this channel does not
+respond to content.
+
+**Posts over 30 days.** Still the wrong metric. Still tidiness.
+
+Sixty days stays, halved rather than zeroed, because 0 was never reachable
+and pretending otherwise is how the last two plans produced a miss.
 
 ---
 
 ## Who does what
 
-Unchanged, and worth repeating because it is the part that slipped.
+**Me.** Research, drafts, corrections, sweeps, builds, verification,
+IndexNow, commits. I never push and never deploy without you saying so.
 
-| Yours | Mine |
-|---|---|
-| Create accounts | Research and verification |
-| Send journalist answers | Draft the answer for you to edit and send |
-| Post on Reddit and Quora | Draft, fact-check, humanize |
-| Publish on Medium | Prepare the post, check the canonical |
-| Decide what ships | Technical fixes, indexing, audits, builds |
-| Cloudflare and GSC dashboards | Everything in the repository |
-
-Generating cover images is yours. The prompt is mine, and it goes in
-`COVER-IMAGES.md` before the post ships, not after.
+**You.** Cover images. Pushes. Approval for every edit to a published post,
+each time. The Search Console, Bing and Ahrefs numbers, which I cannot reach.
+And the Medium devtools check, still outstanding since 27 November.
 
 ---
 
-## Week 1: 2026-11-06 to 2026-11-13
+## Week 1: 2026-12-07 to 2026-12-11
 
-Clear the two queued sweeps and fix the pages that lie about the business.
+Clear the backlog. It is all researched and it has been waiting.
 
-- ~~**Finish the Cursor sweep.**~~ **Done 2026-11-06**, one session as planned.
-  All six corrected: `ai-coding-agent-pricing-2026`,
-  `top-ai-coding-assistants-for-beginners`, `ai-agents-for-freelancers`,
-  `best-ai-tools-under-20-dollars-2026`, `ai-pricing-changes-2026`,
-  `best-ai-tools-for-freelancers`. Note for the next sweep: they were not "all
-  small". The queue counted twelve spots by grepping for Cursor beside a dead price
-  and the real figure was about thirty, because the lines describing the retired
-  pricing *structure* carry no number. Two posts needed an argument reworked rather
-  than a figure swapped. Budget accordingly.
-- ~~**Sweep the Claude context claim.**~~ **Done 2026-11-10.** It was seven
-  posts, not nine. Three of the nine were false positives (200K lines of code,
-  200,000 monthly views, and Haiku 4.5's genuine 200K window) and two had
-  already been corrected on 3 November. The answer took two passes and the
-  first one was wrong, which is the lesson worth keeping. Reading the pricing
-  page alone gives "up to 1M, varying by model, every plan including the free
-  one", and all seven posts were edited to say that in the morning. Anthropic's
-  support article 8606394, found that afternoon, gives a per-model ladder
-  instead: 1M on the newest models, 500K on the previous generation, 200K
-  outside that list, varying again by product surface, and it never mentions
-  the free plan at all. All seven were corrected a second time. One vendor
-  page is not a source when the vendor publishes two. Two posts
-  carried a retired model name in the same sentence. `gpt5-vs-claude4` is
-  flagged for a full refresh: its whole comparison table describes a model
-  lineup Anthropic has replaced.
-- **Fix privacy, terms and ads.txt.** Either run AdSense or stop saying so.
-- **Two new posts**, researched and approved as usual.
-- `NODE_VERSION` to 22 and the apex redirect, both yours, both five minutes.
+- **The correction backlog, eight posts.** Three carrying the Perplexity
+  price: the `best-ai-tools-for-freelancers` table and its $78 to $100
+  arithmetic, the `best-ai-tools-for-students` table, and the
+  `perplexity-ai-review` self-contradiction where the body still states
+  uncapped search and no credit rollover as fact while
+  `ai-pricing-changes-2026` now says neither can be sourced. Then the four
+  audit items: ElevenLabs Starter stated at $5 monthly when it is $6 across
+  three surfaces in `best-ai-tools-under-20-dollars-2026`, the unsourced "500
+  song generations" in the same post, Runway Gen-3 described as current in
+  `best-ai-tools-for-social-media`, and the Runway tier figures in
+  `annual-vs-monthly-ai-pricing` and `ai-pricing-page-changes-audit`. Plus
+  `best-free-ai-tools.mdx:171`, which still says Google's paid tier is $20 a
+  month when Google now has four paid consumer tiers.
+- **Two new posts**, both productivity cluster.
+- **ChatGPT voice retirement lands 11 December.** The new changelog post
+  carries that date. Re-check it on the day and correct the post if OpenAI
+  moves it.
 
-**Week 1 done means:** both sweeps closed, 13 posts corrected from two research
-sessions rather than thirteen days, the site honest about its own advertising,
-cadence held.
-
-**Status at 2026-11-10.** Both sweeps are closed: 6 posts for Cursor on the 6th,
-7 for the Claude context window on the 10th. An unplanned emergency took the
-10th as well, after Search Console reported 21 pages as Not found: 94 tag URLs
-were 404ing because tag pages are generated from post frontmatter and nobody
-had redirected the slugs that editing had removed. Fixed, and hard rule 2c now
-prevents a repeat.
-
-**Status at 2026-11-12. Week 1 is done, with a day to spare.** The three
-contradictory AdSense lines are gone, and `ads.txt` was deliberately not added:
-no ad network runs here, so there is no authorised seller to declare and an
-empty file would be its own small lie. Both posts shipped, post 56 on the 10th
-and post 57 on the 12th, so cadence held in the week the plan expected it to
-break. Two unplanned fixes landed as well: two orphan pages given inbound
-links, and an Ahrefs Health Score drop from 100 to 75 traced to Cloudflare's
-Email Address Obfuscation injecting a link to a 404 endpoint on all 91 pages,
-now switched off and verified clean. Still yours: `NODE_VERSION` to 22, the
-apex redirect, a fresh Ahrefs crawl, and Validate Fix in Search Console on
-Not found (404) and Blocked due to other 4xx.
+**Week 1 done means:** the backlog is zero and nothing on this site contradicts
+itself about Perplexity.
 
 ---
 
-## Week 2: 2026-11-16 to 2026-11-20
+## Week 2: 2026-12-14 to 2026-12-18
 
-**Rewritten 2026-11-16. The outreach half of this week is cancelled, not
-slipped.** The user asked what the benefit of the two prepared emails actually
-was, and the honest answer was almost none: this email converts to a link
-about one time in ten, so at the two or three sends a week this site can
-sustain the expected return is zero. All cold outreach is now closed, vendors
-and bloggers alike, as rule 13 in `HARD-RULES.md`. The two drafts stay in
-`OUTREACH.md` as a record and are not to be revived.
+Read the experiment, then act on what it says.
 
-That leaves this plan without its growth lever, which is a real problem and
-not one to paper over. See the note at the end of this section.
-
-- ~~Monday: pick two targets and verify them.~~ Done on 13 November, re-checked
-  on 16 November, then cancelled. The re-check was still worth it: it caught
-  that `lightfield.ai` is a registrar parking page rather than the company,
-  which would have sent a stranger to a domain-for-sale page.
-- ~~Tuesday and Wednesday: send them.~~ Cancelled.
-- **Two new posts.** One done: `ai-api-price-increases-december-2026`,
-  published 16 November. One still due.
-- Drift, corrected 2026-11-16: `are-ai-detectors-accurate` and
-  `best-ai-tools-for-social-media` were both already refreshed before this week
-  began, and this line named them anyway for three days. The current oldest are
-  `chatgpt-vs-google-gemini`, `how-to-use-midjourney-beginners`,
-  `midjourney-vs-dalle3` and `midjourney-vs-stable-diffusion` at 77 days, then
-  `gpt5-vs-claude4` and `perplexity-ai-review` at 76. Re-count before trusting
-  this line again, because it has now been wrong once.
-- `gpt5-vs-claude4` is the one to take first when a refresh slot opens. It is
-  a generation behind on both vendors and now contradicts three newer posts on
-  this site, which is worse than being merely stale.
-
-**Week 2 done means:** two new posts published, cadence held. The outreach
-criterion is removed rather than failed.
-
-**The open question this leaves.** This plan opened by saying backlinks are the
-only lever on Google position and this site has zero. Outreach was the answer
-to that and the answer is now gone. What has not changed is that Bing already
-ranks this content at about 5.7 without links, so the content is not the
-problem. Do not quietly replace outreach with more correction work, which is
-what will happen by default, because corrections cannot produce a referring
-domain either. Decide on 2026-12-04 what the honest growth plan is, or write
-down that there is not one and that cadence plus Bing is the strategy.
-
----
-
-## Week 3: 2026-11-23 to 2026-11-27
-
-Compounding, and the first honest look at what is left now that outreach is
-closed.
-
-- ~~Two more outreach sends, different targets, same standard.~~ Cancelled
-  2026-11-16 along with the rest of the channel. See week 2.
+- **Check `how-to-use-midjourney-beginners` in Search Console.** Indexed or
+  still refused. Write the answer down here.
+- **If indexed:** refresh two of the remaining five refused posts, starting
+  with the two that are also over 60 days.
+- **If still refused:** stop refreshing for indexing reasons, record that,
+  and put the time into new posts instead.
 - **Two new posts.**
-- Clear the rest of the over-60 list, `gpt5-vs-claude4` first.
-- **Friday: pull the numbers.** Referring domains, Bing indexed, Google
-  clicks. Compare against this plan's table and say plainly what moved.
-  Referring domains will be flat, since nothing was sent and nothing will be.
-  Report it as flat rather than as a miss.
-- ~~Medium syndication of an older post, using Import story so the canonical
-  stays here.~~ **Done 2026-11-27.** `are-ai-detectors-accurate` published at
-  https://medium.com/@mahitosh/are-ai-detectors-accurate-in-2026-the-arithmetic-nobody-does-079307616764
-
-  Chosen on one criterion above all others: it contains **no dollar figures**.
-  A syndicated copy never gets maintained, so anything with prices in it rots
-  in public under your name. It also carries four internal links home, no
-  external links at all, and an argument rather than a list.
-
-  The post was re-verified the same morning before it went out, under rule 10,
-  and that caught a real problem. GPTZero had replaced its 1 percent false
-  positive ceiling with below 0.03 percent at some point in the previous
-  fortnight, with no announcement, which broke the sentence the post's central
-  argument rested on. Nine surfaces were corrected first (commit `3ffaf2e`).
-  A post arguing that detector numbers drift silently was itself quoting a
-  number that had drifted silently. Re-verify before outward-facing use is not
-  a formality, and this is the evidence.
-
-  **Open question that decides whether this counts.** Medium's outbound links
-  are widely reported to carry `nofollow` or `ugc`. This could not be checked
-  from here, because Medium returns 403 to automated requests, which is a bot
-  wall and not a verdict. If the links are nofollow, this produces a referring
-  domain but **not a dofollow one**, and the month's headline target is missed
-  rather than met. Settle it in devtools before the review and write down
-  whichever answer is true.
-
-**Week 3 done means:** over-60 list at zero, mid-month numbers known rather
-than assumed, and a decision recorded about what replaces outreach.
+- First fact sweep of the month.
 
 ---
 
-## Week 4: 2026-11-30 to 2026-12-04
+## Week 3: 2026-12-21 to 2026-12-25
+
+Holiday week. Scope depends on your answer to the question at the top.
+
+- **Two new posts** if you are working a normal week. If not, say so now and
+  this becomes one.
+- Second fact sweep.
+- Mid-plan numbers from you: Search Console, Bing, Ahrefs. **On a 28 day
+  window this time**, so the rows that went unmeasured this month can
+  actually be filled.
+
+---
+
+## Week 4: 2026-12-28 to 2027-01-01
+
+Holiday week, and 1 January is a Friday.
+
+- **Two new posts**, same caveat as week 3.
+- Refresh whatever the week 2 experiment justified.
+- Do not schedule the review here. It is in week 5 for a reason.
+
+---
+
+## Week 5: 2027-01-04 to 2027-01-08
 
 Finish and measure.
 
-- Two more sends.
-- **Two new posts.**
-- Third fact sweep, chosen from whatever the month turned up.
-- **Friday 4 December: review against the target table.** Honestly. Anything
+- **Two new posts.** That takes the cluster to five if the earlier weeks hold.
+- Third fact sweep.
+- **Friday 8 January: review against the target table.** On the day. Anything
   missed gets written down as missed, not reframed. Then write the next month
-  from real numbers, on the day, not three weeks later.
+  from real numbers.
 
 ---
 
 ## Standing rules
 
-- **One fact per day, swept everywhere it appears.** Replaced one old post per
-  day on 2026-11-06, in `HARD-RULES.md` section 3. Still ask before editing a
-  published post.
+- **One fact per day, swept everywhere it appears.** Still ask before editing
+  a published post, every time.
 - **Minimum two new posts per week.** Correction work does not count.
 - Never write final content before showing research and getting approval.
 - Re-verify any fact on the day you use it.
 - Never ask anyone for a link. Offer a fact that stands on its own.
 - Never buy links, exchange links, or pay for guest posts.
-- Log every send in `OUTREACH.md` on the day it goes.
-- Run IndexNow after every publish and every refresh. It works now.
-- Verify sitemap and JSON-LD after any change. Check that
-  `/blog/<slug>/opengraph-image` still serves `image/png`.
-- Never push or deploy without explicit permission.
-- Saturday and Sunday are off.
+- No cold outreach emails. `OUTREACH.md` is a record, not a queue.
+- Run IndexNow after every publish and every refresh, once the content
+  confirms live and not before.
+- The cover image prompt goes in `COVER-IMAGES.md` before the post ships.
+- Verify the crop band on every cover, not just the full image.
 
 ---
 
 ## What will probably go wrong
 
-**Outreach will slip again.** It slipped every week of the last plan, for the
-same reason it will slip in week 2: correction work feels productive and
-outreach feels like asking a stranger for a favour. The difference is that
-corrections cannot produce a referring domain and outreach can. If week 2 ends
-with zero sent, the honest move on 2026-12-04 is to write down that outreach
-failed twice and stop planning for it, rather than planning it a third time.
+**The backlog will slip past week 1.** It has already waited two days because
+every approval is per post and there are eight of them. If it is not clear by
+12 December, the honest move is to batch the approval rather than keep
+re-asking, and to say so here.
 
-**The fact-sweep method will be slower than it looks on the first run.** The
-research is the expensive part and it does not get cheaper just because the
-edits are batched. Expect the first sweep to take most of a day.
+**The holiday weeks will miss two posts a week.** Almost certainly. Better to
+write that down now and plan around it than to record a miss in January for
+something foreseeable in December. Answer the question at the top of this file
+and I will rewrite weeks 3 and 4.
 
-**Two posts a week will collide with the sweeps in week 1.** If something has
-to give in that week only, it is the second post, and it gets written down as
-missed.
+**The citation share will move and nobody will know why.** It is a sampled
+metric on somebody else's platform, reported as "a sample of overall
+activity" by Bing itself. If it drops, resist the urge to explain it. Record
+it and wait for a second reading.
 
-**Nine posts over 60 days is worse than it sounds.** This category of content
-goes wrong quietly. Every single drift post checked at depth so far has
-contained a real error, and that record is now nine for nine. Assume the
-remaining nine contain errors too, because the evidence says they do.
+**The experiment will be ambiguous.** `how-to-use-midjourney-beginners` might
+sit in "Crawled, currently not indexed" for longer than two weeks without
+that meaning anything. If week 2 cannot read it cleanly, extend to week 3
+rather than forcing a conclusion out of one URL.
+
+**Five productivity posts in five weeks is the real stretch.** Every one needs
+top-20 research, an approval gate and a cover image before it ships. The
+changelog post took a full day of research for 2,455 words. If something has
+to give, it is the fact sweeps, and they get written down as missed.
