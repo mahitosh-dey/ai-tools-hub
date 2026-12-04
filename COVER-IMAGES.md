@@ -1036,3 +1036,35 @@ band of the image, nothing important near the top or bottom edge,
 no text, no numbers, no letters, no logos, no faces, no currency symbols,
 no magnifying glass, no tick marks, no crosses
 ```
+
+---
+
+### Guides (added December 2026)
+
+**AI Productivity Tool Updates in 2026** - `ai-productivity-tool-updates-2026-cover.webp`
+Style A, continuing the illustration run. The argument of the post is that four
+claims were checked against vendor pages and only one survived, and the thing
+that separated them was whether a date existed behind the claim. So the
+composition is four identical page cards in a row where only one carries a date
+tab, and that one is the only one filled in. The count is the argument: a reader
+who looks at it should see three empty and one solid before reading a word.
+Keep all four cards inside the central 68 percent of the height, because the top
+and bottom 16 percent are cropped away on the post page, and check the crop
+before shipping rather than after.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, front view, generous negative space,
+four identical upright rectangular page cards arranged in a single evenly
+spaced horizontal row across the centre of the frame, all four the same size
+and sitting on the same baseline, the three cards on the left drawn as plain
+charcoal outlines with empty interiors, the fourth card on the right filled
+solid amber and carrying a small soft teal rectangular tab attached to its top
+edge like a bookmark or index tab, the three outlined cards having no tab at
+all, the contrast between the three empty untabbed cards and the single filled
+tabbed card the clear focal point, all four cards held within the middle band
+of the image, nothing important near the top or bottom edge,
+no text, no numbers, no letters, no dates, no logos, no faces, no calendars,
+no clocks, no tick marks, no crosses, no magnifying glass
+```
