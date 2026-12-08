@@ -19,6 +19,31 @@ with it, which is why they read slightly flatter than the later ones.
 
 ---
 
+## File spec
+
+Added 2026-12-08, because the prompts below describe the picture and never once
+said what file to hand over, and that gap caused a real round trip.
+
+| | |
+|---|---|
+| Format | WebP |
+| Aspect | 16:9 |
+| Size | 1672x941 is what Gemini returns and what most covers on disk are. Anything 16:9 and at least 1344 wide is fine. |
+| Path | `public/images/<post-slug>-cover.webp` |
+| Name | Exactly the slug in the post's frontmatter `coverImage` field, nothing else |
+
+If the generator only gives PNG or JPG, hand that over instead and it gets
+converted here with sharp, which is already in node_modules. Do not spend time
+converting by hand.
+
+**The crop band matters more than the size.** Covers render at roughly 2.6:1 on
+the post page, so only the middle 68 percent of the height survives and the top
+and bottom 16 percent are thrown away. Every prompt below has to say to keep the
+subject inside the middle band, and every cover has to be checked against that
+band before shipping rather than after.
+
+---
+
 ## Two house styles, and when to use each
 
 Updated 2026-10-27. Until now every cover used the same dark neon abstract, and
@@ -1134,4 +1159,38 @@ unbroken solid below the clear focal point, the whole arrangement held within
 the middle band of the image with clear space beneath the amber shape,
 no text, no numbers, no letters, no logos, no faces, no arrows, no connecting
 lines between the objects, no chains, no corporate symbols, no org chart
+```
+
+**Amendment, 8 December 2026.** The first generation from the prompt above came
+back structurally perfect and thematically wrong: seven different silhouettes on
+one amber base, exactly as asked, but the silhouettes were a shopping bag, a
+coffee cup, a gift box and a t-shirt. Retail vocabulary on a post about
+software. My fault, not the generator's: the prompt says "seven small upright
+objects of clearly different silhouettes" and "simple props only" and never says
+what kind of objects. Naming the domain is the fix. Keep every structural
+instruction from the prompt above and swap the object list for this one.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, front view, generous negative space,
+seven small upright software and office objects in a single evenly spaced
+horizontal row on one shared invisible baseline, each drawn as a plain charcoal
+outline with an empty interior, the seven being a sheet of paper with one folded
+corner, a sealed envelope, a grid of empty squares like a small spreadsheet, a
+short stack of two books, a rounded rectangular browser window with a plain bar
+across its top, an upright clipboard with an empty list area, and a simple wall
+clock with a blank face, all seven clearly different from one another in
+outline, small gaps of background visible between every pair so they clearly
+stand apart, directly beneath them one single continuous solid amber shape
+running unbroken from below the leftmost object to below the rightmost object
+like one merged shadow pooled under all seven, the amber shape touching the base
+of every object so the seven separate outlines sit on one shared solid form, a
+thin soft teal line along the lower edge of the amber shape, the contrast
+between seven separate outlines above and one unbroken solid below the clear
+focal point, the whole arrangement held within the middle band of the image with
+clear space beneath the amber shape,
+no text, no numbers, no letters, no logos, no faces, no arrows, no connecting
+lines between the objects, no chains, no org chart, no clock hands, no tick
+marks, no shopping bags, no cups, no clothing, no gift boxes
 ```
