@@ -14,7 +14,9 @@
 # were indexed by Google before the merge, so they redirect to the tag that
 # absorbed them. The claim that once stood here, that the other indexed tag
 # slugs were preserved deliberately and needed no redirect, was wrong. See the
-# 2026-11-10 block at the end of this file.
+# 2026-11-10 block at the end of this file. See also the 2026-12-08 audit at
+# the end, which found that several targets have since fallen below the
+# indexable threshold as posts dropped tags.
 /tag/ai-art         /tag/ai-image     301
 /tag/ai-tools-2026  /tag/ai-tools     301
 /tag/anthropic      /tag/claude       301
@@ -56,16 +58,16 @@
 /tag/ai-subscriptions              /tag/cheap-ai-tools  301
 /tag/ai-tools-for-freelancers      /tag/freelancing  301
 /tag/ai-under-20                   /tag/cheap-ai-tools  301
-/tag/ai-voice                      /tag/ai-music  301
-/tag/ai-youtube                    /tag/youtube  301
-/tag/audio                         /tag/ai-music  301
+/tag/ai-voice                      /tag/elevenlabs  301
+/tag/ai-youtube                    /tag/content-creation  301
+/tag/audio                         /tag/content-creation  301
 /tag/best-ai-productivity-tools    /tag/productivity  301
 /tag/best-ai-tools                 /tag/ai-tools  301
 /tag/bolt                          /tag/ai-coding  301
 /tag/budget-ai                     /tag/cheap-ai-tools  301
 /tag/build-blog-with-ai            /tag/blogging  301
 /tag/canva                         /tag/ai-image  301
-/tag/capcut                        /tag/ai-video  301
+/tag/capcut                        /tag/content-creation  301
 /tag/chatgpt-2026                  /tag/chatgpt  301
 /tag/chatgpt-alternative           /tag/chatgpt  301
 /tag/chatgpt-freelancing           /tag/freelancing  301
@@ -85,8 +87,8 @@
 /tag/dalle3                        /tag/ai-image  301
 /tag/design                        /tag/ai-image  301
 /tag/developer-tools               /tag/ai-coding  301
-/tag/education                     /tag/students  301
-/tag/faceless-youtube              /tag/youtube  301
+/tag/education                     /tag/free-ai-tools  301
+/tag/faceless-youtube              /tag/content-creation  301
 /tag/fact-checking                 /tag/ai-detector  301
 /tag/fiverr                        /tag/freelancing  301
 /tag/free-ai-image-generator       /tag/ai-image  301
@@ -96,8 +98,8 @@
 /tag/google-gemini                 /tag/gemini  301
 /tag/gpt-5                         /tag/chatgpt  301
 /tag/gpt-5-vs-claude-4             /tag/ai-comparison  301
-/tag/grammar                       /tag/grammarly  301
-/tag/grammarly-review              /tag/grammarly  301
+/tag/grammar                       /tag/ai-writing  301
+/tag/grammarly-review              /tag/ai-writing  301
 /tag/how-to                        /tag/beginners  301
 /tag/image-generation              /tag/ai-image  301
 /tag/instagram                     /tag/content-creation  301
@@ -121,7 +123,7 @@
 /tag/social-media                  /tag/content-creation  301
 /tag/software-alternatives         /tag/ai-tools  301
 /tag/stable-diffusion              /tag/ai-image  301
-/tag/studying                      /tag/students  301
+/tag/studying                      /tag/free-ai-tools  301
 /tag/subscriptions                 /tag/cheap-ai-tools  301
 /tag/text-to-speech                /tag/elevenlabs  301
 /tag/tiktok                        /tag/content-creation  301
@@ -135,9 +137,9 @@
 /tag/workspace-tools               /tag/productivity  301
 /tag/writing                       /tag/ai-writing  301
 /tag/writing-tools                 /tag/ai-writing  301
-/tag/youtube-2026                  /tag/youtube  301
-/tag/youtube-automation            /tag/youtube  301
-/tag/youtube-shorts                /tag/youtube  301
+/tag/youtube-2026                  /tag/content-creation  301
+/tag/youtube-automation            /tag/content-creation  301
+/tag/youtube-shorts                /tag/content-creation  301
 
 # A third batch, found 2026-11-16 while reading Search Console. The earlier
 # sweeps that produced the blocks above missed these because they only
@@ -180,3 +182,36 @@
 /tag/student-ai-2026               /tag/free-ai-tools 301
 /tag/what-is-chatgpt               /tag/chatgpt      301
 /tag/write-blog-with-ai            /tag/blogging     301
+
+# Tag-target audit, 2026-12-08. Every rule in this file was re-checked against
+# the current post frontmatter, because two comments above promise that each
+# target was "indexable (3+ posts)" when written and that promise had quietly
+# expired. Tag pages here are generated from frontmatter and noindexed below 3
+# posts, so a target stops being indexable the moment posts drop its tag, with
+# nothing failing loudly when it happens.
+#
+# 21 of 138 rules were landing on a noindex target. 12 of them are re-pointed
+# above to the nearest tag that is both indexable and topically honest:
+#   /tag/youtube (1 post)   -> content-creation, 5 rules
+#   /tag/ai-music (1 post)  -> elevenlabs for voice, content-creation for audio
+#   /tag/students (1 post)  -> free-ai-tools, matching the existing
+#                              /tag/ai-tools-for-students rule
+#   /tag/ai-video (1 post)  -> content-creation
+#   /tag/grammarly (2 posts)-> ai-writing, matching the existing
+#                              /tag/grammarlygo rule
+#
+# The remaining 9 are deliberately left pointing at noindex targets, because
+# every available indexable target was either semantically wrong or so broad it
+# would serve a reader worse than the thin page does. A 301 to a noindex page
+# still renders correctly for anyone who clicks it; the only cost is the search
+# signal, and that is the cheaper thing to lose here.
+#   /tag/seo (2 posts), 6 rules: ai-citations, ai-search, ai-search-visibility,
+#     geo, perplexity-seo, seo-tools. The only indexable tag holding both SEO
+#     posts is blogging, and sending generative-engine-optimization traffic to
+#     a blogging tag is worse than leaving it.
+#   /tag/gemini (2 posts), 2 rules: google, google-gemini. Only shared
+#     indexable tag is ai-tools at 53 posts, which is not a Gemini page.
+#   /tag/ai-detector (2 posts), 1 rule: fact-checking. Same problem.
+#
+# All three fix themselves if one more post legitimately carries the tag. None
+# of them should be fixed by tagging a post that is not actually about it.
