@@ -1100,3 +1100,38 @@ the image, nothing important near the top or bottom edge,
 no text, no numbers, no letters, no currency symbols, no logos, no faces,
 no price figures, no question marks, no padlocks, no magnifying glass
 ```
+
+**Who Owns Your AI Productivity Tools** - `who-owns-your-ai-productivity-tools-cover.webp`
+Style A, same run. Third cover in a row for this cluster, so the layout has to
+break from both of the ones above it: not four cards in a row, and not four
+hanging tags. The argument is that seven things that look independent turn out
+to be one thing, so the composition is seven visibly different outlined objects
+standing apart on a shared baseline, with a single continuous amber shadow
+underneath joining all seven into one shape. The separateness is above the line
+and the unity is below it, which is the whole post in one image. Make the seven
+silhouettes genuinely different from each other or the point collapses into a
+pattern. Keep everything inside the central 68 percent of the height, because
+the top and bottom 16 percent are cropped away on the post page, and check the
+crop band before shipping rather than after. The shadow sits low in the frame
+and is the element most at risk of being cropped, so leave real clearance.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, front view, generous negative space,
+seven small upright objects of clearly different silhouettes standing in a
+single evenly spaced horizontal row on one shared invisible baseline, each
+object drawn as a plain charcoal outline with an empty interior, the seven
+shapes distinctly different from one another in outline so no two read as the
+same object, small gaps of background visible between every pair of objects so
+they clearly stand apart, directly beneath them one single continuous solid
+amber shape running unbroken from below the leftmost object to below the
+rightmost object like one merged shadow pooled under all seven, the amber shape
+touching the base of every object so the seven separate outlines sit on one
+shared solid form, a thin soft teal line running along the lower edge of the
+amber shape, the contrast between seven separate outlines above and one
+unbroken solid below the clear focal point, the whole arrangement held within
+the middle band of the image with clear space beneath the amber shape,
+no text, no numbers, no letters, no logos, no faces, no arrows, no connecting
+lines between the objects, no chains, no corporate symbols, no org chart
+```
