@@ -1068,3 +1068,35 @@ of the image, nothing important near the top or bottom edge,
 no text, no numbers, no letters, no dates, no logos, no faces, no calendars,
 no clocks, no tick marks, no crosses, no magnifying glass
 ```
+
+**AI Meeting Note Taker Pricing in December 2026** - `ai-meeting-note-taker-pricing-2026-cover.webp`
+Style A, same run. The argument here is not that three claims were wrong, which
+is what the previous cover said. It is that three of the four pricing pages will
+not tell you the price at all. So the composition has to show concealment rather
+than emptiness: four hanging price tags, three of them turned away so you see
+only the blank reverse, one facing you with its figure area filled solid. Do not
+reuse the four-cards-in-a-row layout from the post above it, the two covers will
+sit near each other in the Guides listing and they should not read as the same
+image twice. Keep all four tags inside the central 68 percent of the height,
+because the top and bottom 16 percent are cropped away on the post page, and
+check the crop band before shipping rather than after.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, front view, generous negative space,
+four swing price tags hanging in a single evenly spaced horizontal row across
+the centre of the frame, each tag the classic rectangle with one angled corner
+and a small round hole with a short charcoal string, all four hanging from the
+same invisible line at the same height and the same size, the three tags on the
+left turned away from the viewer showing only their plain blank reverse side
+drawn as bare charcoal outlines with nothing on the face, one of those three
+twisting slightly on its string so it reads as deliberately turned rather than
+accidentally blank, the fourth tag on the right facing the viewer square on with
+its central figure area filled solid amber and a soft teal band across its lower
+edge, the contrast between the three blank reversed tags and the single frontal
+filled tag the clear focal point, all four tags held within the middle band of
+the image, nothing important near the top or bottom edge,
+no text, no numbers, no letters, no currency symbols, no logos, no faces,
+no price figures, no question marks, no padlocks, no magnifying glass
+```
