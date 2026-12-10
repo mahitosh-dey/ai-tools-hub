@@ -1,7 +1,11 @@
 # Newsletter 001, drafted 10 December 2026
 
-Status: **draft, not sent.** Needs your approval, then you send it from
-MailerLite. I have no access to your MailerLite account and cannot send it.
+Status: **SENT 10 December 2026.** Queued in MailerLite as "Newsletter 001".
+
+The text that actually went out is `2026-12-10-PASTE-THIS.txt`, not this file.
+This one keeps the subject options and the notes, and its body is hard wrapped
+for reading in the repo. Pasting from here is what put the notes section into
+the first test send.
 
 Audience: 4 subscribers, all with Sent = 0, read from the MailerLite
 dashboard on 10 December 2026.
