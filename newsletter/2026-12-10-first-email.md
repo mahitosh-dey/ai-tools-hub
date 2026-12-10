@@ -3,8 +3,18 @@
 Status: **draft, not sent.** Needs your approval, then you send it from
 MailerLite. I have no access to your MailerLite account and cannot send it.
 
-Audience: 4 subscribers, all with Sent = 0. Earliest signup July 2026, most
-recent 4 December 2026.
+Audience: 4 subscribers, all with Sent = 0, read from the MailerLite
+dashboard on 10 December 2026.
+
+| Subscribed | Who |
+|---|---|
+| 2026-06-10 | your own address, so you will receive this yourself |
+| 2026-07-30 | a real subscriber, waiting 4 months |
+| 2026-07-30 | a real subscriber, waiting 4 months |
+| 2026-12-04 | a real subscriber, waiting 6 days |
+
+So three strangers and you. The line "Some of you did that in July" is
+accurate: two of them did, on the same day.
 
 ---
 
