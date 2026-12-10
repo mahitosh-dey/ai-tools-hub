@@ -129,3 +129,61 @@ number to keep in mind if the newsletter ever works.
 I have no access to your MailerLite account and cannot send this or any other
 campaign for you. Every step above is yours to click. I can rewrite the draft,
 re-read the docs, and check anything you are unsure about.
+
+---
+
+## What actually happened on 10 December 2026, and the trap to avoid
+
+The domain authenticated on the first attempt for two records out of three.
+Writing down the third, because it will happen again.
+
+**The three records, as MailerLite gave them:**
+
+| Step | Type | Name | Value |
+|---|---|---|---|
+| 1 | CNAME | `litesrv._domainkey` | `litesrv._domainkey.mlsend.com` |
+| 2 | TXT | `@` | `v=spf1 include:_spf.mlsend.com include:_spf.mx.cloudflare.net ~all` |
+| 3 | TXT | `@` | `mailerlite-domain-verification=b20126f6ef4047707e85e80ed2486d9abb1ff655` |
+
+**MailerLite merged the SPF record itself.** It detected the existing
+Cloudflare Email Routing include and handed over a combined value. Its own
+Cloudflare help page says to delete other SPF records because theirs "will
+cover all of your services", which would have broken Cloudflare Email
+Routing. The product did the right thing and the documentation did not. Trust
+the value on screen, not that page.
+
+**The trap: pasting the DKIM name silently fails.**
+
+The DKIM CNAME was added, appeared in the Cloudflare record list, survived a
+page refresh, and was still never published. Both of Cloudflare's own
+authoritative nameservers returned NXDOMAIN for it, as did 1.1.1.1, 8.8.8.8
+and 9.9.9.9. Deleting and re-adding it by pasting again changed nothing.
+
+The cause was almost certainly an invisible character arriving with the
+pasted value from MailerLite's Copy button. The Name column in Cloudflare's
+list truncates to `litesrv._domainkey.aivault...`, so a corrupted name looks
+identical to a correct one. **Typing both fields by hand fixed it
+immediately.**
+
+So: type the DKIM name and target by hand. Do not use the Copy button for
+those two fields.
+
+**How to check it worked, without trusting any dashboard:**
+
+```sh
+dig +short CNAME litesrv._domainkey.aivaultblog.com @evan.ns.cloudflare.com
+dig +short TXT aivaultblog.com @1.1.1.1 | grep -c "v=spf1"   # must print 1
+dig +short TXT aivaultblog.com @1.1.1.1 | grep -i mailerlite
+```
+
+The green ticks beside each step in MailerLite only record that you clicked
+"I added the record". They are not a check of anything. The real check is the
+status badge, which went from "Needs authentication" to "Authentication in
+process" to "Authenticated".
+
+**Leftovers found in the DNS while doing this.** Not blocking, worth cleaning
+up one day: Brevo (`brevo-code` TXT, `brevo1` and `brevo2` DKIM CNAMEs, `img`
+and `r` CNAMEs), Resend and Amazon SES (`resend._domainkey`, and `send`
+carrying both an MX and its own SPF), and two `_vercel` verification records
+from the host the site left in November. The DMARC record still mails its
+reports to Brevo.
