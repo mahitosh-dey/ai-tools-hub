@@ -53,8 +53,9 @@ export default function NewsletterSignup() {
         Stay Ahead of AI
       </h2>
       <p style={{ color: "#94a3b8", marginBottom: "1.5rem", fontSize: "0.95rem" }}>
-        Get weekly reviews of the hottest AI tools, exclusive tutorials, and
-        affiliate deals, straight to your inbox. No spam, unsubscribe anytime.
+        One email a week: the posts I published, the vendor prices I checked,
+        and anything I got wrong. Every claim carries the date I read it. No
+        spam, unsubscribe any time.
       </p>
 
       {status === "success" ? (

@@ -3,7 +3,7 @@ import NewsletterSignup from "@/components/NewsletterSignup";
 
 export const metadata: Metadata = {
   title: "Newsletter",
-  description: "Subscribe to the AI Vault newsletter for weekly AI tool reviews, tutorials, and honest comparisons. Free. No spam.",
+  description: "One email a week from AI Vault: the week's posts, the vendor prices I checked, and the corrections. Every claim dated. Free, unsubscribe any time.",
   alternates: { canonical: "https://www.aivaultblog.com/newsletter" },
   openGraph: {
     type: "website",
@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     siteName: "AI Vault",
     url: "https://www.aivaultblog.com/newsletter",
     title: "Newsletter | AI Vault",
-    description: "Subscribe to the AI Vault newsletter for weekly AI tool reviews, tutorials, and honest comparisons. Free. No spam.",
+    description: "One email a week from AI Vault: the week's posts, the vendor prices I checked, and the corrections. Every claim dated. Free, unsubscribe any time.",
   },
 };
 
@@ -36,9 +36,9 @@ export default function NewsletterPage() {
           The AI Vault Newsletter
         </h1>
         <p style={{ color: "#94a3b8", fontSize: "1.1rem", lineHeight: 1.7 }}>
-          Every week, get the best AI tool discoveries, honest reviews, and
-          exclusive affiliate deals, curated for makers, marketers, and
-          developers.
+          One email a week. What I published, what I checked, and what I got
+          wrong. Every price and claim carries the date I read it, because most
+          AI tool articles carry none.
         </p>
       </div>
 
@@ -52,10 +52,10 @@ export default function NewsletterPage() {
         }}
       >
         {[
-          { icon: "⭐", title: "Weekly Reviews", desc: "Deep-dives on the hottest new AI tools" },
-          { icon: "💡", title: "Tutorials", desc: "Step-by-step guides to get more from AI" },
-          { icon: "💰", title: "Deals & Discounts", desc: "Exclusive affiliate deals for subscribers" },
-          { icon: "🚀", title: "What's New", desc: "Early access to trending AI tool launches" },
+          { icon: "📄", title: "The week's posts", desc: "Links to what went up, usually two" },
+          { icon: "🔍", title: "What I checked", desc: "Vendor pricing pages read that week" },
+          { icon: "✏️", title: "Corrections", desc: "When I get something wrong, you hear it" },
+          { icon: "📅", title: "Dated sources", desc: "Every claim says when I read the page" },
         ].map((item) => (
           <div
             key={item.title}
