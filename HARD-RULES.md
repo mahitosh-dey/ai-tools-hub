@@ -129,6 +129,20 @@ If a content type is not in this list but is user-facing writing, apply humanize
   8.6 refreshes a week. One post per day on weekdays gives 5, which sustains an
   archive of roughly 32. The old rule could not hold the target and the gap grew
   with every post published. Full arithmetic in `PLAN-MONTH.md`.
+- **One newsletter a week.** Added 2026-12-10, when the user chose the weekly
+  cadence over a fortnightly one. The site now promises weekly in two places,
+  the signup component and `/newsletter`, so this is a published claim rather
+  than an intention, on a site whose whole argument is that published claims
+  should be true. Log every send in `newsletter/LOG.md`, which has a gap column
+  for exactly this reason. Keep the email cheap so the cadence survives: the
+  week's posts, the vendor pricing pages read while writing them, and anything
+  that turned out wrong. No separate research. No deals or discount codes,
+  because there are no vendor arrangements to offer, and the first email says
+  so in as many words.
+  **Paste from the generated `*-PASTE-THIS.txt`, never from the draft file.**
+  The first test send carried the internal notes section into the email,
+  including a line naming which paragraph was strongest. Hard-wrapped markdown
+  also keeps every line break in MailerLite's editor and breaks on a phone.
 - Humanizer rules auto-apply to new posts without asking.
 
 **Why this exists.** Between 2026-09-14 and 2026-10-08 the site published zero new
