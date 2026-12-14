@@ -235,8 +235,23 @@ itself about Perplexity.
 
 Read the experiment, then act on what it says.
 
-- **Check `how-to-use-midjourney-beginners` in Search Console.** Indexed or
-  still refused. Write the answer down here.
+- **Check `how-to-use-midjourney-beginners` in Search Console.** Done on
+  2026-12-14. **It is indexed.** Search Console reports "URL is on Google" and
+  "Page is indexed". It was sitting in "Crawled, currently not indexed" when it
+  was refreshed on 2 December, so the refresh is what moved it, twelve days.
+
+  **The experiment answers yes, and the recipe matters more than the answer.**
+  That refresh was not a date bump. Commit `5c9db2d` relabelled every price in
+  the post as unverified, added a paragraph explaining that Midjourney returns
+  HTTP 403 to automated reads so the figures are third-party reporting, and
+  deleted the empty "Check midjourney.com for current pricing" line. It made
+  the page more specific and more honest, and it recomputed readTime because
+  the word count genuinely changed.
+
+  So refreshing works when it adds something true that was not there before.
+  There is no evidence here that touching `updatedAt` alone does anything, and
+  that experiment is not worth running: it would mean publishing a lie about
+  when a page was last checked.
 - **If indexed:** refresh two of the remaining five refused posts, starting
   with the two that are also over 60 days.
 - **If still refused:** stop refreshing for indexing reasons, record that,
