@@ -7,12 +7,12 @@ useless. 25 working days before holidays.
 Review date: **Friday 2027-01-08**. Measure against the targets honestly,
 including what missed.
 
-**Open question for you, before week 3.** Two of these weeks contain
-Christmas and New Year. The standing rule is two new posts a week and I am
-not going to quietly lower it in a plan file. Tell me which days you are
-actually working and I will write the cadence around them. Until you do, the
-plan below assumes a normal five-day week throughout, which is probably
-wrong.
+**Answered on 14 December 2026: normal five-day weeks throughout.** Monday to
+Friday every week, including 21 to 25 December and 28 December to 1 January.
+The standing rule of two new posts a week holds for all five weeks, with no
+holiday allowance. That is ten new posts across the plan. Weeks 3 and 4 below
+are written on that basis, and the risk note at the bottom has been rewritten
+because the thing it was hedging against is no longer the plan.
 
 ---
 
@@ -263,10 +263,10 @@ Read the experiment, then act on what it says.
 
 ## Week 3: 2026-12-21 to 2026-12-25
 
-Holiday week. Scope depends on your answer to the question at the top.
+Normal working week, confirmed 14 December.
 
-- **Two new posts** if you are working a normal week. If not, say so now and
-  this becomes one.
+- **Two new posts.** Confirmed on 14 December as a normal working week, so
+  this is not reduced for Christmas.
 - Second fact sweep.
 - Mid-plan numbers from you: Search Console, Bing, Ahrefs. **On a 28 day
   window this time**, so the rows that went unmeasured this month can
@@ -276,9 +276,9 @@ Holiday week. Scope depends on your answer to the question at the top.
 
 ## Week 4: 2026-12-28 to 2027-01-01
 
-Holiday week, and 1 January is a Friday.
+Confirmed as a normal working week, and 1 January is a Friday.
 
-- **Two new posts**, same caveat as week 3.
+- **Two new posts.** No holiday allowance here either.
 - Refresh whatever the week 2 experiment justified.
 - Do not schedule the review here. It is in week 5 for a reason.
 
@@ -320,10 +320,13 @@ every approval is per post and there are eight of them. If it is not clear by
 12 December, the honest move is to batch the approval rather than keep
 re-asking, and to say so here.
 
-**The holiday weeks will miss two posts a week.** Almost certainly. Better to
-write that down now and plan around it than to record a miss in January for
-something foreseeable in December. Answer the question at the top of this file
-and I will rewrite weeks 3 and 4.
+**The Christmas and New Year weeks are now the main delivery risk.** You
+confirmed normal five-day weeks on 14 December, so weeks 3 and 4 each carry two
+new posts with no allowance. That is the right call for the cadence promise and
+it is also the hardest four weeks to hold. The specific failure mode to watch
+is a week that ends with two half-researched posts rather than one finished
+one. If a week is going to miss, publish one good post and record the miss here
+on the day it happens, rather than shipping two thin ones to make the number.
 
 **The citation share will move and nobody will know why.** It is a sampled
 metric on somebody else's platform, reported as "a sample of overall

@@ -1,0 +1,294 @@
+---
+title: "Four AI Support Agents, Four Definitions of the Thing You Pay For"
+seoTitle: "AI Support Agent Pricing Per Resolution, December 2026"
+date: "2026-12-14"
+updatedAt: "2026-12-14"
+excerpt: "Intercom, Zendesk, Gorgias and Salesforce all charge roughly a dollar or two per resolved customer conversation. The price is not the problem. Each one defines the billable unit differently, and one of them bills you when the customer gives up."
+metaDescription: "Per-resolution pricing for Intercom Fin, Zendesk, Gorgias and Salesforce Agentforce, read from the vendors' own pages on 14 December 2026. The definitions differ more than the prices do."
+category: "Guides"
+tags:
+  - "ai-tools"
+  - "ai-agents"
+  - "ai-comparison"
+  - "productivity"
+coverImage: "/images/ai-support-agent-pricing-per-resolution-2026-cover.webp"
+readTime: "10 min read"
+author: "Mahitosh Dey"
+faqs:
+  - q: "What does Intercom Fin cost per resolution in December 2026?"
+    a: "Fin is $0.99 per outcome, printed on every plan card on Intercom's pricing page and repeated in the FAQ. Fin Voice is $1.99 per voice outcome. You are charged at most once per conversation even if Fin answers several questions or takes several actions. If you run Fin on a helpdesk that is not Intercom, a minimum monthly commitment applies, given on the page as an example of 50 outcomes, with no seat costs and no setup or platform fees. Seats on Intercom itself are separate, at $19 per seat per month on Essential with a new-customer discount applied, $85 on Advanced and $132 on Expert. Read 14 December 2026."
+  - q: "Does Intercom charge you if Fin fails to help the customer?"
+    a: "This is the part worth reading twice, because the page says two things that sit oddly together. It says Never pay if Fin can't answer, and separately that if Fin cannot answer or fails to perform an action you pay nothing. But the FAQ also lists three ways an outcome gets counted, and the second is that the customer does not ask for more help after Fin responds. So a customer who reads an answer, finds it useless and closes the tab has not asked for more help, and that is one of the three listed triggers. Intercom is not hiding this. It is printed in its own FAQ. I am flagging it because a billing rule that counts silence as success is the single most important thing to understand before you forecast this bill, and none of the comparison articles mention it."
+  - q: "What does Gorgias charge per AI resolution?"
+    a: "$0.90 per automated interaction on annual plans, $1.00 on monthly, and $1.50 for each interaction above your plan allowance. The catch is where those numbers live. They are not in the visible text of the pricing page. The page a human reads says only that you pay only when it resolves a conversation, with no figure attached. The figures exist in the page's embedded structured data, which is what search engines and AI assistants read. So an AI assistant asked about Gorgias pricing can quote a number that a person visiting the same page cannot find. Read 14 December 2026."
+  - q: "What does Zendesk charge per automated resolution?"
+    a: "Zendesk prints two rates in the same comparison table and they are in two different currencies. Committed automated resolutions read £1.30 across all three plan columns. Pay-as-you-go resolutions read US$ 2.00 across the same three columns. There is no US dollar figure for the committed rate anywhere in the page text. The seat prices in that same table are in US dollars, at US$ 19, US$ 55 and US$ 115 per agent per month on annual billing. Plans include a small allowance first, listed as 5 automated resolutions per agent per month on Support Team and Suite Team and 10 on Suite Professional. I read the page from India on 14 December 2026 and it served as the India locale, so the currency mix may be regional rather than universal. The page's own dateModified is 2026-11-19."
+  - q: "What does Salesforce Agentforce cost per conversation?"
+    a: "$2 per conversation, printed as $2 USD per conversation on the pricing page. There is also an Agentforce User License at $5 per user per month, which the page notes requires Flex Credits, and Flex Credits at $500 per 100,000 credits, where an Agentforce action costs 20 credits and a Voice action costs 30. What the page never does is define what a conversation is. I looked for a definition and there is none. It defines an action in detail, giving examples like updating a record or summarising a case, but the unit you are actually billed $2 for goes undefined. A separate row in the comparison table reads Help Agent Resolutions $2 with no explanation of how that differs from a conversation. Unused Flex Credits do not roll over into the next subscription term."
+  - q: "Which AI support agent is cheapest per resolution?"
+    a: "On list price, Gorgias at $0.90 on an annual plan, then Intercom Fin at $0.99, then Zendesk at £1.30 committed, then Salesforce at $2.00. That ranking is close to useless on its own and I would not buy from it. The units are not the same thing. Gorgias counts an interaction fully resolved without a human, and credits it back as a cheaper helpdesk ticket if a human replies within 72 hours. Intercom counts an outcome, which includes the customer going quiet. Zendesk counts a resolution with no escalation to a human. Salesforce counts a conversation and does not say what that is. Comparing $0.90 against $2.00 across four different definitions is arithmetic without meaning. Work out your own volume against each definition instead."
+  - q: "Why do articles about per-resolution pricing disagree with each other?"
+    a: "Because most of them are copying each other rather than reading the pages. The figure circulating for Zendesk committed resolutions is usually given as $1.20 to $1.50 in US dollars. The page I read prints £1.30, and no US dollar committed figure appears on it at all. The Gorgias figure gets quoted confidently by articles whose authors cannot have seen it on the visible page, because it is not there. And the Salesforce $2.00 gets presented as a cost per resolution when the page calls it a cost per conversation, which is a different and worse deal whenever your agent fails to resolve. A dated claim can be checked and can go stale. An undated one never looks wrong, which is why so few of these articles carry a date."
+  - q: "Is per-resolution pricing better than per-seat pricing for support teams?"
+    a: "It depends entirely on your resolution rate, and that is the number nobody selling you this will forecast honestly. Per-resolution looks good when the agent resolves a high share of tickets, because you pay only for wins. It gets worse as the resolution rate falls, and it gets worst of all under per-conversation billing like Salesforce's, where you pay the same $2 whether the agent solved the problem or handed it straight to a human. Note also that none of these four replace seat costs. Intercom, Zendesk and Salesforce all charge per-seat or per-user fees on top. The honest framing is that per-resolution pricing is an additional usage bill layered on a subscription, not a replacement for one."
+---
+
+Ten articles rank for AI support agent pricing right now. All ten answer the same
+question: what does it cost. Roughly a dollar, sometimes two. You can get that
+answer in one line and most of them take two thousand words to give it.
+
+Not one of them answers the question that decides your actual bill, which is what
+counts as the thing you are paying for.
+
+So I read the four vendor pricing pages on 14 December 2026 and wrote down the
+definitions instead of the prices. The prices turned out to be the boring part. The
+definitions are where the money is, and they are four different definitions wearing
+similar labels.
+
+## The short version
+
+| Vendor | Printed rate | What the unit is called | Is it defined? |
+| --- | --- | --- | --- |
+| Intercom Fin | $0.99 | outcome | Yes, and the definition includes the customer going quiet |
+| Gorgias | $0.90 annual, $1.00 monthly | automated interaction | Yes, but not where a human can read it |
+| Zendesk | £1.30 committed, US$ 2.00 pay as you go | automated resolution | Yes, briefly |
+| Salesforce Agentforce | $2.00 | conversation | No |
+
+Four labels, four meanings. Comparing the numbers in column two across those four
+rows is arithmetic without meaning, and I will come back to why at the end.
+
+## Intercom bills you when the customer gives up
+
+Fin is the clearest pricing page of the four. $0.99 per outcome, printed on every
+plan card and repeated in the FAQ. No hunting required.
+
+The page also says, twice and prominently, that you do not pay when Fin fails.
+"Never pay if Fin can't answer" is the headline version. The longer version adds
+that if Fin cannot answer or fails to perform an action, you pay nothing.
+
+Then the FAQ lists how an outcome gets counted. There are three triggers, and here
+is the second one, quoted exactly:
+
+> They don't ask for more help after Fin responds
+
+Read that against the promise above it. A customer asks a question. Fin answers
+badly. The customer reads the answer, decides this is going nowhere, and closes the
+tab without replying. They did not ask for more help. That is a counted outcome and
+you are billed $0.99 for it.
+
+I want to be fair to Intercom here, because this is not buried. It is in their own
+FAQ, in plain language, on the public pricing page. Nobody is hiding anything. And
+there is a real argument for the rule: a support team cannot distinguish a satisfied
+customer who left happy from a frustrated one who gave up, and most people who get a
+good answer do simply stop replying. Charging for silence is a reasonable proxy for
+charging for success, most of the time.
+
+But it is a proxy, and the failure mode points one way. Every ambiguous ending
+resolves in the vendor's favour. If your customers are the sort who abandon a chat
+rather than argue with a bot, your bill will read like a success story.
+
+The cap helps. You are charged at most once per conversation no matter how many
+questions Fin answers or actions it takes, which is more generous than it sounds and
+better than per-conversation billing elsewhere in this post. Fin Voice is separate,
+at $1.99 per voice outcome.
+
+If you run Fin on top of a helpdesk that is not Intercom, the page gives a minimum
+monthly commitment, with 50 outcomes as its stated example, and explicitly no seat
+costs, no setup fees and no platform fees. On Intercom itself, seats are extra:
+$19 per seat per month on Essential with a new-customer discount applied, $85 on
+Advanced, $132 on Expert.
+
+## Gorgias prints its price for machines and not for people
+
+This is the finding I did not expect.
+
+Open the Gorgias pricing page and look for what an AI resolution costs. The visible
+text tells you this:
+
+> AI Agent on every plan, pay only when it resolves a conversation.
+
+That is the whole of it. No figure. A reader comes away knowing the billing model
+and not the price.
+
+The price does exist on that page. It sits in the embedded structured data, the
+machine-readable block that search engines and AI assistants parse and browsers do
+not display. In there you find $0.90 per automated interaction on annual plans,
+$1.00 on monthly, and $1.50 per interaction above your plan allowance.
+
+So ask an AI assistant what Gorgias charges and it will tell you, accurately,
+quoting a page where a human being cannot find the same number. That is a strange
+place for the web to have arrived at, and it is worth saying out loud: the
+structured data and the visible page are no longer telling the same story.
+
+I do not know whether this is deliberate. It may be the residue of a redesign that
+dropped a pricing block and left its markup behind. Either way, the practical
+consequence holds. Every confident article quoting Gorgias at $0.90 was written by
+someone reading the markup, or more likely by someone copying someone else who did.
+
+The definition, also from the embedded data, is the tightest of the four:
+
+> An automated interaction is a customer request that's fully resolved without a
+> human agent
+
+And it has a clawback that none of the others offer. If a human agent replies within
+72 hours of an AI resolution, that interaction is billed as a cheaper helpdesk ticket
+instead of an AI interaction. That is the only mechanism in this entire comparison
+that corrects a billing decision after the fact when the resolution turns out not to
+have been one. It deserves more credit than it gets.
+
+## Zendesk prints two currencies in one table
+
+Zendesk publishes its per-resolution rates in the plan comparison table. Both rates,
+in the same table, in the same three plan columns.
+
+Committed automated resolutions: **£1.30**.
+
+Pay-as-you-go resolutions: **US$ 2.00**.
+
+Pounds in one row, dollars in the row directly beneath it. The seat prices in that
+same table are in US dollars, at US$ 19, US$ 55 and US$ 115 per agent per month on
+annual billing. There is no US dollar figure for the committed rate anywhere in the
+page text.
+
+The two rows are the committed and uncommitted versions of the same purchase. They
+are the comparison a buyer is meant to make, which is presumably why they were put
+next to each other, and they are printed in units that cannot be compared without
+opening a currency converter and guessing which day's rate Zendesk had in mind.
+
+One honest caveat, and it matters. I read this page from India and it served as the
+India locale: the embedded data names the page Zendesk India and the call-to-action
+links point at India paths. The FAQ says Zendesk supports USD, EUR, GBP and BRL, and
+I saw no currency selector in the page text. So the specific mix of pounds and
+dollars may be a regional artefact rather than what you would see from New York or
+London. If you check from elsewhere and see something different, that difference is
+itself worth knowing, and I would rather tell you where I was standing than present
+one locale's page as the page.
+
+The definition is short and reasonable:
+
+> Automated resolutions: the unit of measurement used for calculating and billing
+> your account for AI agent usage
+
+With the clarification that you pay only for requests resolved by the AI agent
+without any escalation to a human. Plans include a small allowance before the meter
+starts: 5 automated resolutions per agent per month on Support Team and Suite Team,
+10 on Suite Professional. The page's own dateModified reads 2026-11-19.
+
+Almost every article I found quotes Zendesk's committed rate as $1.20 to $1.50 in US
+dollars. I cannot find a US dollar committed figure on the page at all.
+
+## Salesforce charges $2 per conversation and will not say what a conversation is
+
+Agentforce prints $2 USD per conversation. Clear enough.
+
+Then I went looking for what a conversation is, because at $2 a go the boundary
+matters enormously. Is a conversation one customer contact? One session? One thread
+that might span three days? If a customer comes back twice in an afternoon, is that
+one or two?
+
+There is no definition on the page.
+
+This is not an oversight born of carelessness about definitions generally, which is
+what makes it conspicuous. The same page defines an action in careful detail, calling
+it a specific function an agent executes on the platform and giving examples:
+updating a record, summarising a complex case, answering a product inquiry, running a
+custom prompt or flow. Actions get a definition and a price in credits, 20 per action
+and 30 per voice action, with credits at $500 per 100,000.
+
+The unit you are actually billed two dollars for gets a price and no definition.
+
+There is also a row in the comparison table reading "Help Agent Resolutions" at $2,
+with nothing explaining how a resolution differs from a conversation or when you are
+charged for which. Two different words, the same price, no stated distinction.
+
+And unlike the others, Salesforce charges per conversation rather than per
+resolution. That difference is the whole ballgame. Under per-resolution billing, a
+failed interaction is free. Under per-conversation billing, you pay the same $2
+whether the agent solved the problem or immediately handed it to a human who then
+solved it for them. Your cost per actual resolution is $2 divided by your resolution
+rate, so it climbs exactly when the product is performing worst. That is the opposite
+shape from every other vendor here.
+
+On top of that sits an Agentforce User License at $5 per user per month, which the
+page notes requires Flex Credits, and the note that unused Flex Credits do not roll
+over into the next subscription term. The page also carries the line that it is
+provided for information purposes only and is subject to change.
+
+## Why the cheapest list price is the wrong thing to look at
+
+Rank the four on printed rate and you get Gorgias at $0.90, Intercom at $0.99,
+Zendesk at £1.30, Salesforce at $2.00.
+
+Now rank them on what you are buying for that money.
+
+Gorgias charges for a request fully resolved without a human, and refunds the
+difference if a human turns up within 72 hours. Intercom charges for an outcome,
+which includes a customer who stopped replying for any reason including despair.
+Zendesk charges for a resolution with no escalation. Salesforce charges for a
+conversation and declines to say what that is.
+
+Those are not four prices for one thing. They are four prices for four things, and
+the spread between the definitions is wider than the spread between the numbers. A
+Gorgias interaction and an Intercom outcome are not interchangeable units, so
+$0.90 against $0.99 is a comparison of nothing.
+
+What I would actually do before signing anything:
+
+Take your own ticket volume and your own best guess at what share the bot will
+genuinely resolve. Then run that volume against each vendor's definition rather than
+against each vendor's number. Count your abandoned chats, because under Intercom
+those are billable and under Gorgias they are not. Count how often a human ends up
+replying anyway, because Gorgias credits that back inside 72 hours and nobody else
+does. Count how often the bot hands off immediately, because under Salesforce you pay
+full freight for a conversation the bot never resolved.
+
+Then add the seats back. None of these four replace per-seat pricing. Intercom,
+Zendesk and Salesforce all charge per-seat or per-user fees on top of the usage bill.
+Per-resolution pricing is a second bill layered on a subscription, not an alternative
+to one, and the articles presenting it as per-seat versus per-resolution are
+presenting a choice that is not on offer.
+
+## What I could not work out
+
+Gorgias's embedded data contains two separate plan-price blocks that disagree with
+each other. One gives Basic at $50 on annual billing and $60 monthly. Another gives
+Basic at $77 per month. Pro appears as $300 annual in one and $471 monthly in the
+other. I cannot reconcile them from the page, and I am not going to pick whichever
+one suits the argument. If you are evaluating Gorgias, get the plan price confirmed
+in writing rather than trusting either figure, including mine.
+
+I also did not read Intercom's dedicated Fin page. It redirects to a different
+domain, fin.ai, and I stopped at the redirect rather than following it, so everything
+above for Intercom comes from intercom.com/pricing.
+
+## The bottom line
+
+The price of an AI support agent is approximately one dollar and the industry has
+agreed on that. What it has not agreed on is what a dollar buys, and that is the
+part your finance team will care about in month three.
+
+Read the definition before the price. If a vendor prints a rate without defining the
+unit, as Salesforce does for conversations, treat the rate as provisional. If a
+vendor defines the unit in a way that bills you for customer silence, as Intercom
+does, forecast your abandoned chats before you forecast your savings. And if the
+number is not on the page at all, as with Gorgias, ask why the markup knows something
+the page will not tell you.
+
+## Sources
+
+All four pages read on 14 December 2026, from India, on desktop. Figures quoted are
+what the vendor's own page printed on that date.
+
+- [Intercom pricing](https://www.intercom.com/pricing). HTTP 200. Fin at $0.99 per outcome, the three-part outcome definition, and the seat tiers.
+- [Zendesk pricing](https://www.zendesk.com/pricing/). HTTP 200, served as the India locale, page dateModified 2026-11-19. The £1.30 committed and US$ 2.00 pay-as-you-go rows.
+- [Gorgias pricing](https://www.gorgias.com/pricing). HTTP 200. Visible text carries no figure; $0.90, $1.00 and $1.50 appear in the page's embedded structured data.
+- [Salesforce Agentforce pricing](https://www.salesforce.com/agentforce/pricing/). HTTP 200. $2 per conversation, Flex Credits at $500 per 100,000, no definition of conversation.
+- Intercom's [fin.ai](https://www.intercom.com/fin) page was not read. The URL returns a 308 redirect to a different domain and I stopped there.
+
+If a figure here does not match what the vendor shows you, trust the vendor and tell
+me. Pricing pages change without announcement, and a locale other than mine may show
+you different currencies.
+
+{/*
+COVER IMAGE PROMPT: see COVER-IMAGES.md
+*/}

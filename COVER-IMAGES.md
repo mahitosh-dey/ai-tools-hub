@@ -1194,3 +1194,49 @@ no text, no numbers, no letters, no logos, no faces, no arrows, no connecting
 lines between the objects, no chains, no org chart, no clock hands, no tick
 marks, no shopping bags, no cups, no clothing, no gift boxes
 ```
+
+---
+
+**Four AI Support Agents, Four Definitions of the Thing You Pay For** - `ai-support-agent-pricing-per-resolution-2026-cover.webp`
+
+Style A, same run. This is the third pricing post to sit in the Guides listing in
+two weeks, so the layout has to avoid both of the earlier ones. It cannot be four
+cards in a row, which is the productivity updates cover, and it cannot be four
+hanging price tags, which is the meeting note taker pricing cover. Three
+four-objects-in-a-row covers near each other would read as one image repeated.
+
+The argument is not that one vendor is cheaper. It is that four vendors print
+nearly the same number while selling four different quantities, because each
+defines the billable unit differently. So the composition is four containers of
+visibly different widths, each filled with amber to exactly the same height. The
+fill line is the printed price, identical across all four. The amber volume is
+what you actually get, and it is obviously unequal. A reader should see four
+different amounts of amber under one shared level before reading a word.
+
+Containers rather than cards or tags for a second reason: a container implies a
+quantity you receive, which is the subject, where a card or a tag implies a
+document or a label, which is not.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, front view, generous negative space,
+four upright open-topped containers in a single evenly spaced horizontal row
+across the centre of the frame, all four standing on one shared invisible
+baseline and all four exactly the same height, but each a clearly different
+width from the others so one is narrow, one medium, one wide and one very wide,
+each container drawn as a plain charcoal outline with an open top and no lid,
+every container filled from its base with solid amber up to exactly the same
+level as the others so the four amber surfaces form one continuous horizontal
+line straight across the whole row, the amber volumes therefore obviously
+unequal because the containers differ in width, one thin soft teal horizontal
+line extending across the full row at the shared amber fill level and continuing
+a little way into the negative space at both ends, the contrast between the one
+shared level and the four unequal amber volumes the clear focal point, all four
+containers held within the middle band of the image, nothing important near the
+top or bottom edge,
+no text, no numbers, no letters, no measurement marks, no scale markings, no
+tick marks, no logos, no faces, no price tags, no cards, no sheets of paper, no
+coins, no currency symbols, no bottles, no cups, no lids, no liquid droplets, no
+pouring, no arrows
+```
