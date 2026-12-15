@@ -1240,3 +1240,49 @@ tick marks, no logos, no faces, no price tags, no cards, no sheets of paper, no
 coins, no currency symbols, no bottles, no cups, no lids, no liquid droplets, no
 pouring, no arrows
 ```
+
+---
+
+## how-long-a-wrong-fact-lives-cover.webp
+
+For: `/blog/how-long-a-wrong-fact-lives` (published 15 December 2026)
+Save to: `public/images/how-long-a-wrong-fact-lives-cover.webp`
+
+Style A, same run. Deliberately not a table, not cards, not tags and not
+containers, because the last four Guides covers used those. This one is a single
+long seam running across the frame.
+
+The argument of the post is that one wrong sentence survived 28 edits to the
+same file while everything around it was maintained. So the composition is a
+long line of identical stitches, every one of them filled in, except one near
+the start that was never filled and sits slightly out of line. The line carries
+on past it to the right edge. Nobody has to read a date to see that the seam was
+worked on repeatedly and that one stitch was missed every time.
+
+An empty outline rather than a differently coloured mark, because the subject is
+a sentence nobody read rather than a sentence someone got wrong.
+
+The seam sits on the centre line, which keeps the detail that carries the
+argument inside the central 68 percent of the height, per the cropping note in
+Known issues.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, front view, generous negative space,
+one long horizontal seam running the full width of the frame across the exact
+vertical centre, drawn as a single thin soft teal guideline with many short
+upright stitches crossing it at an even regular rhythm from the left edge to
+the right edge, every stitch the same height and the same weight and filled
+solid amber, except one stitch near the left end which is drawn as an empty
+charcoal outline with no amber fill at all and sits slightly below the
+guideline, out of alignment with every other stitch, the unfilled stitch small
+and quiet rather than emphasised, no break or gap in the rhythm around it, the
+amber stitches continuing evenly past it all the way to the right edge, the
+contrast between one hollow misaligned stitch and a long unbroken run of filled
+ones the clear focal point, nothing important near the top or bottom edge,
+no text, no numbers, no letters, no dates, no calendars, no clocks, no
+timeline arrows, no tick labels, no axis, no ruler markings, no measurement
+marks, no tables, no cards, no grids, no logos, no faces, no cursors, no
+magnifying glass, no needles, no thread spools, no tools
+```

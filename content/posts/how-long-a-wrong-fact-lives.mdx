@@ -1,0 +1,168 @@
+---
+title: "I Measured How Long a Wrong Sentence Lives on This Site. The Average Was 144 Days."
+seoTitle: "Does a Last Updated Date Mean Anything? I Measured Mine"
+date: "2026-12-15"
+updatedAt: "2026-12-15"
+excerpt: "This morning I corrected six claims about free AI tiers. Then I went into the git history to find out when each wrong sentence was written. They had been live for 82 to 188 days, and the files they sat in were edited constantly the whole time."
+metaDescription: "Six wrong claims on this site lived an average of 144 days. The files were edited 91 times in that window and published 44 fresh update dates over them."
+category: "Guides"
+tags:
+  - "ai-tools"
+  - "free-ai-tools"
+  - "reviews"
+coverImage: "/images/how-long-a-wrong-fact-lives-cover.webp"
+readTime: "10 min read"
+author: "Mahitosh Dey"
+faqs:
+  - q: "How long did the wrong claims stay on the site?"
+    a: "Between 82 and 188 days, with an average of 144 days and the middle pair at 141 and 147. The oldest was a line saying Perplexity's free plan gives you about five Pro searches a day, written on 10 June 2026 and corrected on 15 December 2026, 188 days later. Perplexity's own plan comparison prints 3 a day. The newest was a claim that Microsoft Copilot's free chat has generous limits with no daily cap, written on 24 September 2026 and corrected 82 days later. Microsoft publishes no free-tier figure at all."
+  - q: "Were the posts just abandoned?"
+    a: "No, and that is the finding. Those three files were edited 91 times between the wrong sentences being written and being found, counting each file once per claim it carried. One of them, best-free-ai-tools, was edited 28 times while the Perplexity line sat in it untouched. Every one of those edits was a real change to the page, and every one of them republished a newer updated date over a sentence nobody had read."
+  - q: "Does a last updated date tell you an article was checked?"
+    a: "It tells you somebody opened the file. It does not tell you that anybody read the sentence you are reading. On this site the two are completely disconnected: a post carrying 15 December in its byline can contain a figure written in June that no edit since has looked at. I am not describing a loophole I found in someone else's publishing. I am describing what my own update dates mean, which is less than I thought they meant when I was putting them there."
+  - q: "Did Google change its guidance on article dates in December 2026?"
+    a: "Search Engine Journal reported on 11 December 2026 that a new version of Google's Search Quality Rater Guidelines, dated 10 December and running to 189 pages, adds a section on pages with outdated content, and that the examples of low quality now include pages with fake dates that trick readers into thinking old content is new. The article also quotes the guidelines saying that updating a page often does not make a page high quality. I have not read the guidelines document itself, so those quotations are Search Engine Journal's reporting rather than something I verified at source. Search Engine Land's guide to byline dates returned HTTP 403 to my request and I did not read it either."
+  - q: "Would that new guidance have caught these errors?"
+    a: "No, not one of the six. The rule as reported targets fake dates, meaning a date moved to make unchanged content look new. Every date on this site was earned by a real edit on the day it says. I passed that test six times out of six while publishing a page that told readers ChatGPT's free plan runs GPT-5. The failure is not dishonest dating. It is that an honest date certifies the file and says nothing about the claim."
+  - q: "Which was the worst one?"
+    a: "The Microsoft Copilot claim, because a correction introduced it. On 24 September 2026 I edited that post specifically to fix Copilot's model name, which was two generations out of date. The commit is titled Copilot was two models out of date. In the same edit I wrote that the free tier has generous limits, a phrase that appeared in the section heading and the body. Microsoft has never published a number for its free allowance. Its pricing FAQ offers a limited free version of Copilot subject to available capacity and limits, and the AI credits support page uses the words standard usage and extensive usage where a figure would go. I improved the page by one fact and degraded it by another in a single session, then graded the session on the fact I came to fix."
+  - q: "Were all six claims stale, or were some wrong from the start?"
+    a: "Three of the six were never true. The two GPT-5 lines were correct when written and went wrong when OpenAI moved its free tier to GPT-6, reported by several secondary sources as 8 October 2026, though they disagree with each other and I found no primary OpenAI announcement giving that date. But the free message caps I quoted for ChatGPT and Claude, and the generous limits I attributed to Microsoft, were never on any vendor page. Anthropic prints limited usage every 5 hours and every week with no number attached. Those claims were as wrong on the day I published them as they were six months later, and no freshness check at any interval would ever have found them."
+  - q: "What should a reader check instead of the date?"
+    a: "Take the most specific number in the article, the one that sounds most researched, and search for that exact figure on the vendor's own pricing page. Specific numbers are where invention hides, because a writer who is guessing reaches for a plausible figure rather than a vague phrase. If the number is not on the vendor's page, it does not matter how recent the article's date is or how carefully everything around that number is written. The claim came from somewhere else, possibly from another article doing the same thing."
+---
+
+This morning I corrected six claims on this site about what free AI tiers give you. Two invented a number, one named a model nobody publishes, and the rest were a generation behind.
+
+Then I did the part that was actually worth doing, which was to find out how long each of those sentences had been sitting there.
+
+## What I measured and how
+
+If you write in a git repository, you can ask it when any sentence was born. Copy the wrong sentence out of the old version of the file and run `git log -S "the sentence"` against that path. Git prints the commit that introduced it. The command is called the pickaxe and it was already on your machine.
+
+That gives you a birthday for a claim. The correction gives you a death date. Everything else is subtraction.
+
+I also counted two things that turned out to matter more than the lifespan. First, how many times I edited that file between those two dates. Second, how many different `updatedAt` values the file published in the same window, because that is the date a reader sees under the headline.
+
+Nobody runs this on anyone else's site, which is why you will not find this number in the field. You cannot see when a sentence appeared on a page you do not have the repository for. You can only do it to yourself.
+
+## The six sentences
+
+| What the page said | Written | Days live | Edits it survived | Fresh dates published over it |
+|---|---|---|---|---|
+| Perplexity free gives about five Pro searches a day | 10 Jun | 188 | 28 | 8 |
+| ChatGPT's free plan gives you GPT-5 | 17 Jun | 181 | 18 | 8 |
+| Prices last checked in August 2026 | 10 Aug | 127 | 9 | 5 |
+| ChatGPT runs GPT-5 by default | 21 Jul | 147 | 7 | 4 |
+| Four figures for free message caps | 27 Jul | 141 | 21 | 14 |
+| Copilot free chat has generous limits | 24 Sep | 82 | 8 | 5 |
+
+Average 144 days, with the middle two at 141 and 147.
+
+The edit counts overlap, because three of these lived in the same file and share its history. Counted per claim they come to 91. Counted per file, the honest version is that `best-free-ai-tools` was edited 28 times while the Perplexity line sat in it, `best-ai-tools-under-20-dollars-2026` 21 times, and `what-is-chatgpt-beginners-guide` 7 times.
+
+Not one of those edits was neglect. They were tag consolidations, humanizer passes, internal link repairs, a sweep that removed a dead product name from nine posts, a sweep that corrected the Claude context window in seven, and a correction made four days ago about a voice tool retirement on the day it landed. Every one of them was work I would do again.
+
+Every one of them also stamped a newer date on a page containing a figure nobody had looked at since June.
+
+## The one that is pure arithmetic
+
+The third row is the one I would most like to delete rather than explain.
+
+`best-free-ai-tools` contained the line "last checked in August 2026". That sentence was written on 10 August 2026, and on that day it was true.
+
+The file was then edited nine more times. On 15 December, the day I finally read the line, the page carried an update date of 11 December and a sentence in its own body saying the prices had last been checked four months earlier. Both were technically defensible and the pair of them was absurd.
+
+This site has published an audit finding that [six of seven ranking articles name a superseded model](/blog/ai-model-articles-stale-audit), and one of its findings was that most of those articles do not show a visible date a reader would notice. I was running the opposite failure. I showed two dates, both accurate, that contradicted each other.
+
+## Every one of those dates was honest
+
+Here is the part that took me a while to accept.
+
+Google's guidance on this is nine years old and perfectly clear. Its 2019 post for publishers says, in its own words, that "If an article has been substantially changed, it can make sense to give it a fresh date and time", and tells publishers not to "artificially freshen a story without adding significant information or some other compelling reason for the freshening". A best practices line adds: "If you update a page significantly, also update the visible date".
+
+I did that. Six times out of six. The changes were substantial, the dates moved on the day the work happened, and nothing was redated to look fresh.
+
+The guidance appears to have tightened five days ago. Search Engine Journal reported on 11 December 2026 that a new version of the Search Quality Rater Guidelines, dated 10 December and grown to 189 pages, adds a section on pages with outdated content whose low quality examples now include "Pages with fake dates that trick readers into thinking old content is new". The same article quotes the guidelines saying that "Updating a page often does not make a page High Quality". I should be clear that I have not read that document. Those are Search Engine Journal's quotations of it, and Search Engine Land's guide on byline dates returned HTTP 403 to my request, so I did not read that either.
+
+Taken at face value, that rule would have cleared all six of my pages without comment. The dates were not fake. The target of the rule is a page that was not edited pretending it was, and my pages were edited constantly. What they were not was read.
+
+So the test everyone in this field argues about, including me until this morning, is whether a date was earned. The test that would have caught any of this is whether a human eye passed over the specific sentence, and no date in any format records that.
+
+## The correction that introduced an error
+
+On 24 September 2026 I sat down to fix `best-free-ai-tools` because it described Microsoft Copilot as "GPT-4 class", which was two generations behind. The commit message is titled "Copilot was two models out of date". It was the sixth drift check that month and the sixth to find something real.
+
+In the same edit, I wrote that Copilot's free tier offers "free frontier-class chat with generous limits", and put it in the section heading.
+
+Microsoft has never printed a number for its free allowance. Its pricing FAQ says it offers "a limited free version of Copilot subject to available capacity and limits". There is no free plan card. The paid tiers are described against free only as "Higher than free". The AI credits support page, updated this month, has no free column at all and uses "Standard usage" and "Extensive usage" where a figure would go. Nobody can state Copilot's free cap, Microsoft included, and I had just stated it.
+
+That claim then lived 82 days through eight further edits to the same file.
+
+The uncomfortable shape of this is not that I made a mistake. It is that the session which produced it was a careful session doing good work, and it closed with a commit message describing an improvement, because I measured the session against the fact I had arrived to fix. The one I introduced was not on the list, so it was not on the scorecard.
+
+## Why editing by grep cannot find this
+
+There is a rule in this project that says when a fact turns out to be wrong, grep the whole content directory for the claim rather than relying on memory of where it appears. It exists because memory found two posts and grep found three. It works, and I would not drop it.
+
+It is also structurally blind, and these six sentences are what the blindness looks like.
+
+A grep-scoped edit reads exactly the lines matching a string you already suspect. Everything else in the file is as unread when you close it as it was when you opened it. Twenty-eight consecutive editing sessions touched `best-free-ai-tools` without once searching for Perplexity, because not one of them was about Perplexity. There was no reason for any of them to be. The line was never suspected, so it was never matched, so it was never read, and the file came out of each session wearing a date that implied otherwise.
+
+A method that finds known errors well will find unknown errors never. That is not a flaw in the method, it is the definition of it. The gap has to be covered by something else, and on this site it was covered by nothing.
+
+## Three of the six were never true at all
+
+Lumping these together as stale would be the comfortable version, so it is worth separating them.
+
+The two GPT-5 lines were correct when written. OpenAI's free tier does run GPT-6 now, listed on its pricing page as GPT-6.1 Terra, GPT-6 Luna and GPT-5 Thinking Mini. Several secondary sources put the free-tier rollout at 8 October 2026, but they disagree with one another on naming and sequence and I found no primary OpenAI announcement fixing that date, so I will say the claim went wrong around October and not pretend to a day. Those two were genuine decay. The fact aged out from underneath a sentence that had been accurate.
+
+The other three were wrong on the day they were published.
+
+OpenAI does not cap free users at roughly ten messages per five hours, and never announced that it did. It grants free users "Unlimited text chats with GPT-6", footnoted against abuse guardrails, and puts the real squeeze on the context window, printed as 27K for GPT Instant. Anthropic prints "Limited usage every 5 hours and every week" for Claude Free and attaches no number to it, so the five-hour window I quoted was real as a structure and invented as a quantity. Microsoft prints nothing.
+
+Those three had no shelf life to run down. They were as wrong in July as they were last week, and a date check on any schedule, run by anyone, would have passed them every single time. Freshness is a measure of age, and half my errors had nothing to do with age.
+
+This is the distinction I missed when I wrote about [my own price claims](/blog/my-own-price-claims-audit) two weeks ago. That audit found eight wrong prices and concluded that the cause was pricing page layout, four annual figures copied as monthly ones. That diagnosis was right about those eight. It let me believe the problem was reading vendor pages badly. Three of these six never involved a vendor page at all.
+
+## What an updated date actually tells you
+
+If you are reading any article to decide what to pay for, including this one, the honest value of its update date is this: someone opened the file. It does not promise that anyone read the sentence you are standing on.
+
+The check that works takes twenty seconds. Find the most specific number in the piece, the one that sounds most researched, and search for that exact figure on the vendor's own page. Specificity is where invention hides. A writer who is guessing reaches for a plausible number rather than a vague phrase, because the plausible number is what makes the paragraph sound finished. "Roughly 10 messages per five hours" reads like somebody counted. Nobody counted.
+
+If the figure is not on the vendor's page, nothing else about the article matters. Not its date, not its depth, not how carefully everything around that figure is written.
+
+## What I am changing
+
+Correction sessions now end with a read of the whole post rather than the lines that matched the grep. That is the entire fix and it costs about fifteen minutes per post, which is why it had not been happening. I would rather name a dull change I will actually do than announce a system.
+
+Any figure attributed to a vendor has to carry the page it was read from, or come out. All three invented numbers existed because nothing in my process ever asked that question out loud. The sourcing sections at the bottom of these posts were doing that job for the research I remembered doing and not for the sentences I had assumed.
+
+And the staleness note itself is going. A line that says when a page was last checked becomes a lie on the next edit, whatever that edit was about. The date belongs in one place, where the build puts it.
+
+## What I cannot tell you
+
+Six claims is not an audit of this archive. There are 68 posts here and these six are what one morning's sweep of five free tiers happened to surface. The method that found them has not been pointed at the rest, and I am not going to suggest the count there is zero.
+
+The days-live figures assume each claim was wrong from the commit that wrote it, which is true for three of them and false for the two GPT-5 lines, whose wrong period is roughly 68 days rather than 181 and 147. I have left the full lifespans in the table because the thing being measured is how long an unread sentence stays unread, which does not depend on when it stopped being true.
+
+I also cannot tell you how many people read any of this. Nothing here measures harm, only exposure.
+
+## My honest take
+
+I have spent three months on this site auditing other people's stale pages, and the thing I kept concluding was that their update dates were not telling readers the truth. Mine were telling the truth and it did not help, because the truth an update date tells is about a file.
+
+The part I would change about the last six months is not the carefulness, which was real, and not the cadence, which caught things. It is that I never once opened a post I was not already suspicious of. Twenty-eight edits to one file, every one of them justified, and the oldest wrong sentence in it was the one I had written first and never gone back to.
+
+If you keep an archive of anything, run the pickaxe on your own worst sentence. It takes a minute and it will tell you something about your process that reading the post will not.
+
+## Sourcing
+
+Lifespans, edit counts and update dates were taken from this repository's git history on 15 December 2026 using `git log -S` against the exact strings as they appeared before correction, in `content/posts/best-free-ai-tools.mdx`, `content/posts/best-ai-tools-under-20-dollars-2026.mdx` and `content/posts/what-is-chatgpt-beginners-guide.mdx`. The corrections themselves were made the same morning and are documented in those three posts.
+
+Vendor claims were read from the vendors' own pages on 15 December 2026, from India, on desktop: OpenAI's pricing page, reached by a 301 from openai.com/chatgpt/pricing to chatgpt.com/pricing, Anthropic's pricing page, Microsoft's Copilot pricing page and its AI credits support page, and Perplexity's plan comparison. Microsoft's plans-and-pricing URL returned HTTP 404 and is not the page quoted here.
+
+Google's publisher guidance is quoted from "Help Google Search know the best date for your web page", posted 11 March 2019 and read on 15 December 2026, which prints no later update date. The December 2026 rater guidelines quotations come from Search Engine Journal's article of 11 December 2026 and are its reporting of a document I did not read. Search Engine Land's byline dates guide returned HTTP 403 and was not read. The date for OpenAI's free-tier move to GPT-6 is reported by secondary sources that conflict with each other, and no primary announcement was found.
+
+Related audits on this site: [my own price claims](/blog/my-own-price-claims-audit), [ten articles ranking for best AI model for coding](/blog/ai-model-articles-stale-audit), and [what free actually means across twelve tools](/blog/what-free-means-ai-tools).
