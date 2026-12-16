@@ -263,11 +263,16 @@ Read the experiment, then act on what it says.
 
 ## Week 3: 2026-12-21 to 2026-12-25
 
-Normal working week, confirmed 14 December.
+**Four working days. 25 December is off, everything else is normal.** Decided
+16 December, refining the 14 December answer. 25 December 2026 is a Friday, so
+the week runs Monday 21 to Thursday 24 and then stops.
 
-- **Two new posts.** Confirmed on 14 December as a normal working week, so
-  this is not reduced for Christmas.
+- **Two new posts, in four days instead of five.** The floor does not move for
+  a short week. Publish the second one by Thursday 24 rather than leaving it
+  to a day that no longer exists.
 - Second fact sweep.
+- **Newsletter 003 by Thursday 24.** It is due the week of 22 December and
+  Friday is gone, so Thursday is the deadline rather than the fallback.
 - Mid-plan numbers from you: Search Console, Bing, Ahrefs. **On a 28 day
   window this time**, so the rows that went unmeasured this month can
   actually be filled.
@@ -277,6 +282,11 @@ Normal working week, confirmed 14 December.
 ## Week 4: 2026-12-28 to 2027-01-01
 
 Confirmed as a normal working week, and 1 January is a Friday.
+
+**Open: is 1 January off?** The 16 December decision named 25 December and only
+25 December. New Year's Day was not mentioned either way, so this week is still
+written as five working days. Ask before week 4 is planned in detail rather
+than assuming the Christmas answer carries over.
 
 - **Two new posts.** No holiday allowance here either.
 - Refresh whatever the week 2 experiment justified.
