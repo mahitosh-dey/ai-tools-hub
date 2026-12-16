@@ -1,0 +1,53 @@
+Hello,
+
+Second one. Same format as last week: what I published, which pages I read and when, and what I got wrong.
+
+**Four AI support agents charge about the same, and bill you for four different things.**
+
+Read on 14 December. Intercom Fin is $0.99 per outcome, Gorgias $0.90 on annual billing, Zendesk £1.30 committed, Salesforce $2.00 per conversation. Close enough to look comparable. They are not comparable at all.
+
+Intercom defines its billable outcome on its own page, and one of the three conditions is this: "They don't ask for more help after Fin responds." The customer giving up and going quiet is an outcome you pay for.
+
+Salesforce charges $2 per conversation and never defines a conversation anywhere on the page. It defines an action in detail, with examples. The unit you are actually billed for goes undefined.
+
+Zendesk prints £1.30 and US$ 2.00 in the same comparison table, in two different currencies, and there is no US dollar figure for the committed rate anywhere in the page text.
+
+Gorgias prints its figures only inside the page's embedded structured data, which is what search engines and AI assistants read. The visible page says you pay only when it resolves a conversation, with no number attached. So an AI assistant asked what Gorgias costs can quote a figure from a page where a human reader finds none.
+
+If you are costing one of these, work your own volume against each definition rather than ranking them by price. Comparing $0.90 against $2.00 across four different definitions is arithmetic without meaning.
+
+https://www.aivaultblog.com/blog/ai-support-agent-pricing-per-resolution-2026
+
+**I measured how long a wrong sentence survives on my own site. 144 days.**
+
+Read 15 December. I corrected six claims about free AI tiers, then went into the git history to find out when each wrong sentence was actually written. Average 144 days live. The oldest was 188.
+
+The part worth your time is not the staleness. Those files were edited 91 times in that window, and published 44 newer "last updated" dates over sentences nobody had re-read. Every one of those dates was honest by Google's own published standard, which asks for a fresh date when a page has been substantially changed. I met that standard six times out of six while serving a page telling readers that ChatGPT's free plan runs GPT-5.
+
+So an "Updated" date tells you that someone opened the file. It does not tell you that anyone read the line you are standing on.
+
+The test that does work takes twenty seconds. Take the most specific number in an article, the one that sounds most researched, and search for that exact figure on the vendor's own page. Specific numbers are where invention hides, because a writer who is guessing reaches for a plausible figure rather than a vague phrase.
+
+https://www.aivaultblog.com/blog/how-long-a-wrong-fact-lives
+
+**What I got wrong, and it took most of yesterday.**
+
+I said that sweep covered two posts. It covered five.
+
+Perplexity's free tier gives 3 Pro Searches a day and 1 Research Query a month, printed on its help centre, read 15 December. This site said about 5 a day, in five separate posts. Two of those posts carried a correction note dated 7 December announcing that Perplexity's price had been fixed in their comparison tables, and both left the wrong figure sitting forty lines above it, in a tool entry nobody had opened.
+
+I published a post about corrections only ever reading the lines they came to fix, and then found that exact failure twice more in my own archive the same afternoon.
+
+One thing worth knowing if you check Perplexity yourself: its own two pages disagree. The help centre prints 3 a day and calls the free tier Standard. The pricing page at perplexity.ai/hub/pricing prints no number at all, only the word "Limited", and calls the tier Free. I quoted the page that publishes a figure, and said in the post which page that was.
+
+The corrected figure is in the free tools guide, with a dated note saying what it used to say.
+
+https://www.aivaultblog.com/blog/best-free-ai-tools
+
+That is the week.
+
+If a weekly email is not what you wanted, the unsubscribe link is at the bottom and it works.
+
+Mahitosh
+AI Vault
+https://www.aivaultblog.com
