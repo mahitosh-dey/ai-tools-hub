@@ -1286,3 +1286,62 @@ timeline arrows, no tick labels, no axis, no ruler markings, no measurement
 marks, no tables, no cards, no grids, no logos, no faces, no cursors, no
 magnifying glass, no needles, no thread spools, no tools
 ```
+
+---
+
+## midjourney-vs-stable-diffusion-cover.webp (Style A replacement)
+
+For: `/blog/midjourney-vs-stable-diffusion` (refreshed 17 December 2026)
+Save to: `public/images/midjourney-vs-stable-diffusion-cover.webp`
+
+Replaces the Style B prompt listed earlier in this file. That one was built for
+the old headline, "Midjourney vs Stable Diffusion Is the Wrong Question in
+2026", and drew one polished frame against a cluster of wireframe ones. The post
+is no longer about one tool against many. It is about having measured the wrong
+thing.
+
+The argument of the refreshed post is that the GitHub commit date was the wrong
+signal for whether an open model project was alive. Four of five repositories
+had taken no commit in four months, and two of those projects shipped new models
+in that window. Weights do not ship to GitHub, they ship to Hugging Face, so a
+quiet repo means the inference code is finished rather than the project.
+
+So the composition is one building with two exits. A figure stands at the front
+door with a clipboard, noting that it is shut, while the actual traffic leaves
+by a loading bay at the other end of the same building, behind them. Nobody has
+to read a date to see that the observer is watching the wrong door, and the
+single unbroken roofline is doing the real work: it has to be obviously one
+building, or the picture becomes two companies instead of one wrong measurement.
+
+The observer is the author, not the reader. That is why the figure is calm and
+diligent rather than foolish, and why the clipboard stays: the method was
+careful and still wrong, which is the point of the post.
+
+Building, both doors and all figures sit on the centre line, which keeps
+everything that carries the argument inside the central 68 percent of the
+height, per the cropping note in Known issues.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, side view, generous negative space,
+a single wide low building drawn in flat charcoal outline sitting across the
+exact vertical centre of the frame, at the left end of the building one formal
+front door with its shutter pulled fully down, drawn in flat soft teal, clearly
+shut and undisturbed, a small calm figure in charcoal and amber standing
+directly in front of that closed door facing it and holding a clipboard,
+looking only at the door, at the right end of the same building a wide loading
+bay with its shutter rolled all the way up and warm amber light spilling out of
+the opening, three simple amber crates being carried out of the bay by two
+small busy figures, the crates clearly in motion away from the building, the
+clipboard figure's back turned to the loading bay and plainly unable to see it,
+both doors belonging to one single building joined by one continuous unbroken
+roofline so it reads as the same premises rather than two separate places, the
+contrast between one person studying a shut door and a busy exit behind them
+the clear focal point, the building and both doors and every figure held inside
+the middle band of the frame, nothing important near the top or bottom edge,
+no text, no letters, no words, no numbers, no dates, no calendars, no clocks,
+no charts, no graphs, no timelines, no arrows of any kind, no signage, no
+labels, no logos, no watermarks, no code, no terminals, no screens, no cats,
+no octopus, no speech bubbles, no magnifying glass
+```
