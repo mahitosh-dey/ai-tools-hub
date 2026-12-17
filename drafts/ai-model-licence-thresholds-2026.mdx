@@ -1,0 +1,179 @@
+---
+title: "Everyone Publishes the Revenue Number. I Read Seven AI Licences to Find Out What Crossing It Does."
+seoTitle: "AI Model Licence Revenue Thresholds 2026: What They Cost"
+date: "2026-12-21"
+updatedAt: "2026-12-21"
+excerpt: "Seven open-weight licences, seven revenue thresholds, and seven completely different things that happen when you cross one. One of them just asks you to display a name. One of them ends your licence."
+category: "Guides"
+tags:
+  - "ai-tools"
+  - "free-ai-tools"
+  - "ai-comparison"
+coverImage: "/images/ai-model-licence-thresholds-2026-cover.webp"
+readTime: "9 min read"
+author: "Mahitosh Dey"
+status: "published"
+faqs:
+  - q: "What is a revenue threshold in an open-weight AI model licence?"
+    a: "It is a line in the licence that changes your rights once your business passes a stated size. Below the line you can usually use the model commercially for free. Above it something else happens, and the something else is different in every licence I read. Stability AI's Community License terminates outright at $1 million in annual revenue. Kimi K2's licence at $20 million in monthly revenue asks you to display the words Kimi K2 in your interface and nothing more. Both get described as having a revenue threshold, which tells you almost nothing useful."
+  - q: "Which open-weight model licences have no revenue threshold at all?"
+    a: "Genuine MIT and Apache-2.0 releases. DeepSeek V4 Pro is MIT. Mistral Small 3.2 is Apache-2.0. Qwen-Image, the original August 2025 checkpoint, is Apache-2.0. These impose no revenue condition, no territory limit and no attribution requirement beyond keeping the copyright notice. If you want to avoid the whole subject, those are the licences to look for, and the label on the Hugging Face model card is accurate for them in a way it is not for the modified ones."
+  - q: "What does modified MIT mean on a Hugging Face model card?"
+    a: "It means MIT with something added, and you have to read it to find out what. Both Kimi K2 and MiniMax H3 are tagged modified-mit. In Kimi's case the modification is one paragraph requiring large users to display the model name, and the licence says so plainly: its own words are Our only modification part is. In MiniMax's case the file runs to more than 17,000 characters and includes a geographic restriction. Same label, wildly different documents. Treat modified-mit as a flag that says read this one, not as a licence you already understand."
+  - q: "Is MiniMax H3 licensed for use in the United States or Europe?"
+    a: "No, not under the standard licence. The agreement limits itself to an Applicable Territory, which it defines as worldwide excluding the Excluded Territories, and it defines Excluded Territories as the European Union, the United Kingdom, the Republic of Korea and the United States of America. This has nothing to do with revenue and applies at any size. The licence does invite people in those places to contact MiniMax about obtaining a separate licence. The model was downloaded 96,009 times in the thirty days before 17 December 2026."
+  - q: "Does crossing Llama's 700 million user threshold mean I can pay Meta for a licence?"
+    a: "It means you can ask. The Llama 3.3 licence says you must request a license from Meta, which Meta may grant to you in its sole discretion, and that you are not authorized to exercise any of the rights under this Agreement unless or until Meta expressly grants them. There is no published price and no guarantee. Stability AI's licence uses almost identical sole discretion wording at its own threshold. A discretionary grant is not a purchase, and it is not something you can put in a budget."
+  - q: "Which threshold is the most generous?"
+    a: "GLM-5.3's, by a wide margin, and it is also the narrowest in scope. Its condition applies only to Model as a Service businesses whose aggregate revenue exceeds 10 billion US dollars over any consecutive twelve months. If you are not reselling the model as a hosted service, the clause does not reach you at all. For comparison, Stability's threshold is ten thousand times lower and applies to your total revenue regardless of what you do with the model."
+  - q: "What happens at the GLM-5.3 threshold if I do cross it?"
+    a: "You have to pass a security review. The licence says the Licensee must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose, and that the scope and method of the security review shall be reasonably determined by Z.AI. That is a different kind of obligation from paying a fee or displaying a name. It is a process with no published criteria, run by the company whose model you are trying to use, and you cannot estimate how long it takes or what it requires before you are in it."
+  - q: "Do these thresholds measure revenue continuously or at a point in time?"
+    a: "It varies, and Llama's is the one worth knowing about. Its clause is written as of the Llama 3.3 version release date, measuring monthly active users in the preceding calendar month. Read literally, that is a snapshot taken once rather than a line you can cross later by growing. Stability's reads the other way, applying if at any time you or your affiliates pass the figure. Two licences, two thresholds, and one of them can be crossed by growth while the other apparently cannot."
+  - q: "Are the licence trackers and comparison posts accurate?"
+    a: "More accurate than I expected on the numbers, and incomplete in the same way as each other. I checked several claims against the primary licence files and the figures for GLM, MiniMax, Kimi and Liquid all held up. What none of them do is separate the number from the consequence, so an attribution requirement and a licence termination appear in the same column. A few also list models like Mistral Medium and Qwen Max, which have no open weights published, so there is no weights licence to have a threshold in the first place."
+  - q: "What is the fastest way to check one of these licences myself?"
+    a: "Open the LICENSE file on the Hugging Face model card, not the licence tag and not the GitHub badge, and search it for four things: a currency figure, the words sole discretion, the word territory, and the word display. The figure tells you where the line is. Sole discretion tells you that crossing it puts you at the vendor's mercy rather than at a price list. Territory catches geographic limits that no revenue tracker records. Display catches attribution duties you can satisfy for free. Four searches, about five minutes, and it beats every summary including this one."
+---
+
+Seven licences. Seven revenue thresholds. Seven completely different things that happen to you when you cross one.
+
+That last part is the bit nobody writes down.
+
+I went looking for what open-weight model licences cost in 2026, expecting to find that nobody had checked. That turned out to be wrong, and I want to say so before anything else. There are licence trackers now. There are audit posts. Several of them are careful, and when I tested their figures against the primary files the numbers mostly held up.
+
+What they all share is a column headed something like "revenue threshold", with a number in it. Which makes an attribution request and a licence termination look like the same kind of event.
+
+They are not remotely the same kind of event. Here is what I found when I read the files instead of the summaries.
+
+## What the number does not tell you
+
+| Model | The number | What crossing it actually does |
+|---|---|---|
+| Stable Diffusion 3.5 | $1M annual revenue | Your licence terminates |
+| FLUX.3 Image Klein | $5M gross annualized revenue | The commercial exception stops applying |
+| Liquid LFM2 | $10M annual revenue | You need a separate commercial licence |
+| MiniMax H3 | $20M yearly revenue | You need written authorization by email |
+| Kimi K2 | $20M monthly revenue, or 100M users | You display the words Kimi K2 |
+| Llama 3.3 | 700M monthly active users | You ask Meta, and Meta decides |
+| GLM-5.3 | $10B over 12 months, hosting only | You submit to a security review |
+
+Read down the middle column and you get a tidy ladder from one million to ten billion. Read down the right column and the ladder falls apart, because those are not points on one scale. They are four or five unrelated obligations wearing the same label.
+
+Kimi K2 and MiniMax H3 both sit at twenty million dollars. At Kimi's line you add a name to your interface. At MiniMax's you stop and write an email and wait. Same number, and the practical difference between them is the difference between a styling task and a blocked launch.
+
+## The two that simply stop
+
+Stability AI's Community License is the harshest document in the set, and it is also the one most often described as generous.
+
+The licence preserves free access for organisations under one million dollars in annual revenue. Everyone reports that. What they leave out is the sentence that follows. If you or your affiliates pass that figure, in the licence's own words, "any licenses granted to You under this Agreement shall terminate as of such date". You then have to request a licence from Stability, "which Stability AI may grant to You in its sole discretion".
+
+It does not convert into a paid tier. There is no published price to convert to. It ends, and then you are asking.
+
+Meta's Llama 3.3 licence does the same thing at a vastly higher line, and in almost the same words. Cross 700 million monthly active users and "you must request a license from Meta, which Meta may grant to you in its sole discretion, and you are not authorized to exercise any of the rights under this Agreement unless or until Meta otherwise expressly grants you such rights".
+
+Those two clauses are the ones that matter most and get flattened the hardest. "Sole discretion" is not a price. You cannot budget for it, you cannot plan a migration around it, and you cannot find out in advance what it would cost, because there is no answer until you ask and they decide.
+
+I am not claiming either company would refuse. Meta's threshold is set where almost nothing on earth reaches it, and that is clearly deliberate. The point is narrower: a licence that ends at a line is a categorically different risk from a licence that gets more expensive at a line, and the trackers print them identically.
+
+## The one that only wants credit
+
+Then there is Kimi K2, which I think is the most honest document of the seven, partly because it is 1,463 bytes long.
+
+It is the actual MIT licence text, unmodified, followed by one paragraph that opens: "Our only modification part is". The modification is that if your product passes 100 million monthly active users or twenty million dollars in monthly revenue, "you shall prominently display Kimi K2 on the user interface of such product or service".
+
+That is the whole thing. No fee, no email, no review, no discretion. If you grow into it, you add a label.
+
+I want to be fair to the trackers here, because one of the summaries I read suggested Moonshot also requires a separate agreement for large Model as a Service businesses. I did not find that in this file, and this file says it is the only modification. It is possible another Moonshot model carries different terms. What I can report is what the Kimi K2 licence on that model card says, which is attribution and nothing else.
+
+Put Kimi next to Stability and the absurdity of the shared column is obvious. One of them asks a company doing $240 million a year to write two words on a screen. The other removes a company's right to use the model at one million.
+
+## The one you cannot plan for
+
+GLM-5.3 has the highest threshold I found and the strangest consequence.
+
+Its clause applies only if you operate a Model as a Service business and your aggregate revenue exceeds "10 billion US dollars" over any consecutive twelve months. If you are not reselling the model as a hosted service, it does not touch you. On the face of it this is the most permissive arrangement in the set, and for almost every reader it is.
+
+But what happens at the line is not a payment. The licensee "must pass Z.AI's security review before using the Software or its derivative works for any commercial purpose", and "the scope and method of the security review shall be reasonably determined by Z.AI".
+
+A security review with no published criteria, scoped by the vendor, standing between you and commercial use. For the handful of companies that could ever trigger it, that is a procurement problem rather than a licensing cost, and it is invisible if you only record the number.
+
+## The clause that is not a number at all
+
+Here is the finding that made me want to write this up, and it is not a revenue threshold.
+
+MiniMax H3's licence is geographically scoped. Not its export controls, not its acceptable use policy. The grant itself.
+
+The agreement says its scope "is expressly limited to the Applicable Territory". It then defines Applicable Territory as "worldwide, excluding the Excluded Territories", and defines Excluded Territories as "the European Union, the United Kingdom, the Republic of Korea and the United States of America".
+
+So the model is not licensed for use by anyone in the EU, the UK, South Korea or the United States. At any revenue. There is no threshold to stay under, because the limit is not about size.
+
+MiniMax H3 was downloaded 96,009 times in the thirty days to 17 December 2026. Hugging Face labels it `modified-mit`. The file downloads without a gate. I would be surprised if most of the people pulling it have read to the definitions section, and I would be more surprised if the figure excluded those four markets.
+
+The licence is not hiding this, to be clear. It is in the first paragraph and the definitions, and MiniMax explicitly invites people in those places to contact them about a licence "granted based on robust controls and guardrails". It is just that no revenue tracker has a column for it, so it does not appear in any summary, so it is invisible to everyone who reads summaries.
+
+That is the real failure mode. Not wrong numbers. A table shape that cannot represent the thing that would actually stop you.
+
+## Labels that are worse than no label
+
+Both Kimi K2 and MiniMax H3 carry the same Hugging Face licence tag: `modified-mit`.
+
+One is MIT plus a sentence about displaying a name. The other is a 17,604 character agreement that excludes four of the world's largest markets from its grant. The tag is accurate about both and useful about neither.
+
+This is the same trap I wrote about in [Midjourney vs Stable Diffusion](/blog/midjourney-vs-stable-diffusion), where a repository showed an Apache-2.0 badge describing its inference code while the weights sat under a non-commercial licence. The mechanism is identical. A short machine-readable field stands in for a document, readers treat the field as the answer, and the field is answering a smaller question than the one being asked.
+
+If you remember one thing: `modified-mit` means read this one. It does not mean MIT.
+
+## Models that cannot have a weights licence
+
+One thing the trackers get wrong, and it is worth naming because it is easy to repeat.
+
+Some of them list Mistral Medium and Qwen Max in open-weight licence comparisons. Neither has published weights. I looked for both on Hugging Face and found no model repository for either. They are API products.
+
+An API product has terms of service governing your use of a remote service. It does not have a weights licence, because there are no weights in your possession to license. Putting them in the same table as Llama and DeepSeek implies you could download them under some condition, and you cannot download them at all.
+
+It is a small error that points at a bigger habit: building the table first and filling the cells afterwards.
+
+## Where the line is measured from
+
+A detail I have not seen reported anywhere, and I only caught it because the wording is odd.
+
+Llama 3.3's threshold is written as applying "on the Llama 3.3 version release date", measuring your monthly active users "in the preceding calendar month". Read literally, that is a photograph rather than a tripwire. If you were under 700 million on the day Meta shipped that version, growing past it afterwards does not appear to trigger the clause for that version.
+
+Stability's is written the other way: "If at any time You or Your Affiliate(s), either individually or in aggregate, generate more than USD $1,000,000 in annual revenue". That one you can grow into, and the licence terminates when you do.
+
+I am not a lawyer and I am not going to tell you how a court would read either sentence. What I will say is that "has a user threshold" and "has a revenue threshold" are doing an enormous amount of work in these summaries, and underneath them sit two clauses that behave in opposite ways over time.
+
+## What I would actually check
+
+If you are picking a model to build on, four searches in the LICENSE file will tell you more than any comparison table, including this one.
+
+Search for a currency figure. That gives you the number everyone else reports, and it is the least important of the four.
+
+Search for "sole discretion". If it appears near your threshold, you are not looking at a price, you are looking at a request. Budget accordingly, which mostly means do not build a business that depends on the answer being yes.
+
+Search for "territory". This catches the MiniMax case and anything like it. No revenue tracker I found has this column, and it is the clause most likely to stop you outright rather than cost you money.
+
+Search for "display" or "attribution". This catches the obligations you can satisfy for free, like Kimi's. Worth separating from the ones you cannot, so you do not treat a styling change as a legal risk.
+
+Open the file on the Hugging Face model card rather than the GitHub repository, because the repository licence usually describes inference code and not weights. If the model is gated, read the card, which normally summarises the terms even when the file itself sits behind the agreement form.
+
+## My honest take
+
+The thresholds themselves do not bother me much. A company spending millions on training runs and then handing the weights out is entitled to ask something of the businesses that get rich on them, and most of these lines are set high enough that they never touch an individual or a small studio.
+
+What bothers me is that the ecosystem has standardised on reporting the one field that varies least in meaning and most in appearance. Seven numbers between one million and ten billion look like a spectrum. They are not a spectrum. They are a name badge, a fee, an email, a review, and two licences that simply stop, and you cannot tell which is which from the number.
+
+And the single most consequential clause I found this week has no number in it at all.
+
+Sources, all read 17 December 2026:
+
+- Stability AI Community License, from the `LICENSE.md` file on [stabilityai/stable-diffusion-3.5-large](https://huggingface.co/stabilityai/stable-diffusion-3.5-large). Termination and sole discretion wording quoted from it
+- Llama 3.3 Community License, from the `LICENSE` file on [meta-llama/Llama-3.3-70B-Instruct](https://huggingface.co/meta-llama/Llama-3.3-70B-Instruct). The 700 million figure and the release-date wording are quoted from section 2
+- MiniMax H3 licence, from the `LICENSE` file on [MiniMaxAI/MiniMax-H3](https://huggingface.co/MiniMaxAI/MiniMax-H3). Applicable Territory and Excluded Territories definitions quoted verbatim
+- Kimi K2 licence, from the `LICENSE` file on [moonshotai/Kimi-K2-Instruct](https://huggingface.co/moonshotai/Kimi-K2-Instruct). The file is 1,463 bytes and I read all of it
+- GLM-5.3 licence, from the `LICENSE` file on [zai-org/GLM-5.3](https://huggingface.co/zai-org/GLM-5.3). Security review wording quoted from it
+- Liquid LFM licence, from the `LICENSE` file on [LiquidAI/LFM2-2.6B](https://huggingface.co/LiquidAI/LFM2-2.6B). The defined Threshold of $10,000,000 is quoted from the definitions
+- FLUX Kommunity License v1.0 terms, from the [flux-3-image-klein model card](https://huggingface.co/black-forest-labs/flux-3-image-klein). **The licence file itself returns HTTP 401 because the repository is gated**, so the $5M figure is as the card states it rather than verified against the agreement
+- Licence tags, gating status and 30 day download counts via the Hugging Face API
+- Mistral Medium and Qwen Max: no model repository found on Hugging Face under the vendor organisations, which is the basis for saying they have no published weights

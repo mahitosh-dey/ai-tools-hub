@@ -1345,3 +1345,60 @@ no charts, no graphs, no timelines, no arrows of any kind, no signage, no
 labels, no logos, no watermarks, no code, no terminals, no screens, no cats,
 no octopus, no speech bubbles, no magnifying glass
 ```
+
+---
+
+## ai-model-licence-thresholds-2026-cover.webp
+
+For: `/blog/ai-model-licence-thresholds-2026` (scheduled 21 December 2026)
+Save to: `public/images/ai-model-licence-thresholds-2026-cover.webp`
+
+Style A. The argument of the post is that seven licences publish a revenue
+number, the numbers look like one ladder, and what happens when you cross each
+line is seven unrelated things: a name badge, a fee, an email, a security
+review, and two licences that simply end.
+
+So the composition is a wall seen in cross section with five identical
+doorways cut into it. Same width, same height, same spacing, perfectly
+regular. That regularity is the table everyone publishes. Behind each doorway
+is something different: open ground, a step down, a sheer drop, and one that
+is bricked solid a few inches back. From the near side you cannot tell them
+apart, which is the whole point.
+
+Five rather than seven, because seven openings at 16:9 turns into a texture
+and stops reading as individual choices.
+
+No figures. An earlier draft of this brief had a person walking through one of
+the doorways, which forces the viewer to pick that doorway as the subject and
+turns the picture into a story about one outcome. The post is about not being
+able to tell which outcome you are walking into.
+
+The wall runs along the centre line and the differences behind the doorways
+sit at the same height as the openings, which keeps everything that carries
+the argument inside the central 68 percent of the height, per the cropping
+note in Known issues.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, side view cross section, generous
+negative space, one long horizontal wall drawn in flat soft teal running the
+full width of the frame across the exact vertical centre, five identical
+rectangular doorways cut through the wall at even regular spacing, every
+doorway exactly the same width and the same height so the near face of the
+wall looks completely uniform and orderly, behind each doorway a different
+condition drawn in charcoal and amber, the first opening onto flat clear
+open ground continuing to the right, the second onto a single shallow step
+down, the third onto a sheer vertical drop falling away below the floor line,
+the fourth onto flat ground again, the fifth bricked up solid with flat
+charcoal blocks just a short distance behind the opening so it is only
+visible by looking straight into it, the uniform near face of the wall and
+the five completely different conditions behind it the clear focal point,
+no people, no figures, no doors or gates in the openings, the wall and all
+five openings and everything behind them held inside the middle band of the
+frame, nothing important near the top or bottom edge,
+no text, no letters, no words, no numbers, no digits, no currency symbols,
+no price tags, no signage, no labels, no charts, no graphs, no arrows,
+no ladders, no staircases, no logos, no watermarks, no scales of justice,
+no gavels, no contracts, no paperwork, no padlocks, no keys
+```
