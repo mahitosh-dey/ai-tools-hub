@@ -1,9 +1,9 @@
 ---
-title: "Midjourney vs Stable Diffusion Is the Wrong Question in 2026"
-seoTitle: "Midjourney vs Stable Diffusion 2026: Read This First"
+title: "I Judged Open Image Models by Their GitHub Commits. The Signal Was Wrong Twice."
+seoTitle: "Midjourney vs Stable Diffusion 2026: Check the Licence"
 date: "2026-08-04"
-updatedAt: "2026-08-31"
-excerpt: "Stable Diffusion's reference repo has not been touched since January 2025, and the free alternative everyone names is licensed non-commercial only."
+updatedAt: "2026-12-17"
+excerpt: "I rechecked this article 135 days after writing it. The licence findings held. The method did not, and the model I recommended for commercial work is now licensed non-commercial."
 category: "Comparisons"
 tags:
   - "midjourney"
@@ -11,26 +11,30 @@ tags:
   - "ai-comparison"
   - "free-ai-tools"
 coverImage: "/images/midjourney-vs-stable-diffusion-cover.webp"
-readTime: "13 min read"
+readTime: "18 min read"
 author: "Mahitosh Dey"
 status: "published"
 faqs:
   - q: "Is Stable Diffusion still the best free alternative to Midjourney in 2026?"
-    a: "Not on quality. FLUX.2 and Qwen-Image both produce better output than Stable Diffusion 3.5, and Qwen-Image is far better at rendering readable text inside an image. Stable Diffusion still wins on ecosystem, because ControlNet, LoRAs and years of community checkpoints are built around it, and that tooling depth is a real advantage for repeatable production work. But if you are choosing purely on image quality, the honest answer in 2026 is that Stable Diffusion is no longer the frontier. Its reference repository, Stability-AI/sd3.5, last received a commit on January 8, 2025."
+    a: "Not on quality. FLUX.2 and Qwen-Image both produce better output than Stable Diffusion 3.5, and Qwen-Image is far better at rendering readable text inside an image. Stable Diffusion still wins on ecosystem, because ControlNet, LoRAs and years of community checkpoints are built around it, and that tooling depth is a real advantage for repeatable production work. But if you are choosing purely on image quality, the honest answer in 2026 is that Stable Diffusion is no longer the frontier. Its reference repository, Stability-AI/sd3.5, last received a commit on January 8, 2025, and Stability has released no new image model since Stable Diffusion 3.5 in October 2024. Their 2026 output has been Stable Audio 3 and NPU conversions of older models."
   - q: "Can I use FLUX.2 commercially for free if I self-host it?"
-    a: "No, not the dev model. FLUX.2 [dev] is covered by the FLUX [dev] Non-Commercial License v2.0, which names FLUX.2 [dev] directly and defines non-commercial to exclude revenue-generating activity, use that has direct impact on end users, and training or fine-tuning models for commercial purposes. Selling images made with a self-hosted FLUX.2 [dev], or using it in client work, falls outside that. Commercial routes exist: Black Forest Labs sells licence tiers, its API output is licensed for commercial use, and licensed providers like Replicate, fal.ai and Together include commercial rights in their terms."
+    a: "No, not the dev model. FLUX.2 [dev] is covered by the FLUX [dev] Non-Commercial License v2.0, which names FLUX.2 [dev] directly and defines non-commercial to exclude revenue-generating activity, use that has direct impact on end users, and training or fine-tuning models for commercial purposes. Selling images made with a self-hosted FLUX.2 [dev], or using it in client work, falls outside that. Commercial routes exist: Black Forest Labs sells licence tiers, its API output is licensed for commercial use, and licensed providers like Replicate, fal.ai and Together include commercial rights in their terms. There is also one Black Forest Labs model you can self-host commercially for free, which is FLUX.2 [klein] 4B under Apache-2.0, and a newer one, FLUX.3 Image Klein, which permits commercial output if your gross annualized revenue is under $5 million."
   - q: "Why does the FLUX GitHub page say Apache-2.0 if the model is non-commercial?"
     a: "Because the repository licence covers the inference code, not the weights. GitHub reads the top-level licence file and reports Apache-2.0, while the model weights are licensed separately in files inside the repo called LICENSE-FLUX-DEV and LICENSE-FLUX-NON-COMMERICAL. The licence text says as much, noting that certain elements such as the inference code may be made available under a separate licence. So checking the GitHub badge gives you the opposite of the answer you need. Hugging Face is more honest about it and tags FLUX.2-dev simply as other."
   - q: "Which open image models are actually free for commercial use?"
-    a: "Qwen-Image is the clearest case: Apache-2.0, which permits commercial use, modification and redistribution with no fee. Stable Diffusion 3.5 is free to self-host commercially only while your organisation is under $1 million in annual revenue, under the Stability AI Community License, and above that you need a paid licence. HunyuanImage 3.0 ships a custom licence that GitHub cannot categorise, so read it. For anything else, open the weights licence on the model card rather than the repository badge."
+    a: "Three of them, and you have to name the version. The original Qwen-Image checkpoint is Apache-2.0, but Qwen-Image-2.1, the current model under that name, moved to the Qwen Research License and is non-commercial only. FLUX.2 [klein] 4B is Apache-2.0 and ungated, which makes it the one freely licensed model Black Forest Labs publishes. Sana is Apache-2.0 on the checkpoint card itself, not only on the repository. Beyond those, Stable Diffusion 3.5 is free to self-host commercially only under $1 million in annual revenue and the licence terminates if you cross it, FLUX.3 Image Klein permits commercial output under $5 million in gross annualized revenue, and HunyuanImage 3.0 ships custom terms you need to read. Open the weights licence for the exact checkpoint you are downloading rather than the repository badge."
   - q: "Do I own the images an open-source model generates?"
     a: "Under the FLUX licences, yes. The text is explicit that outputs are not considered derivatives of the model, and Black Forest Labs states users retain ownership of generated outputs. The restriction is on what you may do with the model, not on who owns the picture. That distinction catches people out in both directions: owning the output does not grant you the right to have run a non-commercial model to produce it commercially, and a restrictive model licence does not mean the vendor claims your images."
   - q: "What GPU do I need to run these models at home?"
     a: "More than most articles admit. Qwen-Image wants about 40GB of VRAM at BF16 precision, around 16GB at FP8, and roughly 14GB as a Q4 GGUF quantisation. Sana is the outlier that produces sharp output on an 8GB card, which makes it the realistic pick for consumer hardware. FLUX.2 targets native 4MP-plus generation and is correspondingly heavy. The phrase run it free on your own hardware assumes you own a 16GB or better GPU, which is a real cost that never appears in the free column of a comparison table."
   - q: "How much does Midjourney cost in 2026?"
-    a: "Third-party sources consistently report four tiers: Basic at $10, Standard at $30, Pro at $60 and Mega at $120 a month, with roughly 3.3, 15, 30 and 60 fast GPU hours respectively and about 20 percent off for annual billing. I have to label those as unverified, because midjourney.com returns HTTP 403 to my requests, so I could not read the pricing page first-hand. Check the site yourself before subscribing. Any article quoting Midjourney prices as confirmed is either using a different method than mine or is not checking."
+    a: "Third-party sources consistently report four tiers: Basic at $10, Standard at $30, Pro at $60 and Mega at $120 a month, with roughly 3.3, 15, 30 and 60 fast GPU hours respectively and about 20 percent off for annual billing. I have to label those as unverified, because midjourney.com returns HTTP 403 to my requests, so I could not read the pricing page first-hand. I rechecked on 17 December 2026 and both the pricing page and Midjourney's own plan comparison documentation still returned 403, so these remain unverified rather than confirmed by waiting. Check the site yourself before subscribing. Any article quoting Midjourney prices as confirmed is either using a different method than mine or is not checking."
   - q: "So should I pay for Midjourney or run an open model?"
-    a: "Pay for Midjourney if you want good images with no setup, no GPU and unambiguous commercial rights, which covers most people. Run Qwen-Image if you need commercial-safe generation at volume, own suitable hardware, and want no per-image cost. Run Sana if your GPU is modest. Stay on Stable Diffusion if your work depends on ControlNet or a specific LoRA ecosystem. Use FLUX.2 through a licensed provider rather than self-hosting if you want its quality for paid work without buying a licence tier."
+    a: "Pay for Midjourney if you want good images with no setup, no GPU and unambiguous commercial rights, which covers most people. Run the original Apache-2.0 Qwen-Image checkpoint, not 2.1, if you need commercial-safe generation at volume and own suitable hardware. Run FLUX.2 [klein] 4B if you want current FLUX quality under a permissive licence. Run Sana if your GPU is modest. Stay on Stable Diffusion if your work depends on ControlNet or a specific LoRA ecosystem. Use FLUX.2 [dev] through a licensed provider rather than self-hosting if you want its quality for paid work without buying a licence tier."
+  - q: "Can a model's licence change after I start using it?"
+    a: "The licence on a checkpoint you already downloaded does not change, which is one of the real arguments for self-hosting. What changes is the licence on the next version. Qwen-Image is Apache-2.0 and Qwen-Image-2.1, released roughly a year later under the same brand, is governed by the Qwen Research License and permits non-commercial use only. Nothing about the name warns you. If you upgrade a model as a matter of routine, you are accepting new terms each time, so pin the exact checkpoint you verified and recheck the licence before you move off it."
+  - q: "Why can I not read the licence on some Hugging Face models?"
+    a: "Because the repository is gated, which means you have to accept an agreement form before you can download any file, including the licence file. Stable Diffusion 3.5 large, FLUX.2 [dev], FLUX.2 [klein] 9B and FLUX.3 Image Klein are all gated as of December 2026. Requesting the FLUX Kommunity License file directly returns HTTP 401. The model card is usually readable and usually summarises the terms, so read the card first. The gate on FLUX.3 Image Klein also collects an email address and says Black Forest Labs may contact you about commercial licensing."
 ---
 
 I opened the licence file, which is apparently an unusual thing to do.
@@ -39,23 +43,41 @@ The plan was a straightforward comparison: Midjourney against Stable Diffusion, 
 
 Over 1.2 million people have downloaded that model from Hugging Face. I have no idea how many read the licence.
 
+## What I got wrong in August
+
+I rechecked every fact in this article on 17 December 2026, 135 days after writing it. The licence findings held. The method did not.
+
+In August I used one signal to decide which open image models were still alive: the date of the last commit to the project's GitHub repository. It is a tidy signal. It is public, it is dated, and the GitHub API hands it over in a single request. I built a table on it and drew conclusions from it.
+
+Here is the same query, run again in December.
+
+| Repo | Stars, August to December | Last commit | Days cold | What the project actually did |
+|---|---|---|---|---|
+| NVlabs/Sana | 8,668 to 10,040 | 2026-12-09 | 7 | Still shipping |
+| QwenLM/Qwen-Image | 8,200 to 8,540 | 2026-02-10 | 309 | Released two new image models |
+| black-forest-labs/flux2 | 2,594 to 2,941 | 2026-03-12 | 279 | Released a new generation |
+| Tencent-Hunyuan/HunyuanImage-3.0 | 3,214 to 3,320 | 2026-06-23 | 176 | No new image model |
+| Stability-AI/sd3.5 | 1,526 to 1,549 | 2025-01-08 | 707 | Stopped making image models |
+
+Four of the five repositories have not taken a single commit in the four months since I wrote this. Read that column on its own and you would conclude the open image field had stalled. It did close to the opposite.
+
+The signal was wrong about two of the five, and wrong in the expensive direction, because it marked live projects as dead. Qwen's repository has been cold for 309 days, during which Qwen released Qwen-Image-2.1 in September and Qwen-Image-2.1-Turbo in October. The first of those now pulls 325,127 downloads a month, more than the original. Black Forest Labs has not touched the flux2 repository since March, and shipped FLUX.3 Image Klein in October.
+
+The reason is structural and I should have seen it in August. Weights do not ship to GitHub. They ship to Hugging Face. The GitHub repository holds inference code, and inference code stops changing once it works. A quiet repo means the plumbing is finished, not that the project is.
+
+Which is the same mistake this article was written to warn about. I spent two thousand words explaining that the repository badge describes the code and not the weights, and then measured the project's health on the code as well.
+
+The fix is to read the model's Hugging Face page instead, where the upload dates, the download counts and the licence all sit on the same screen. That is one page per model rather than one API call for all of them, which is presumably why I reached for the tidier number.
+
+Stability is the one case where the cold repository told the truth, and checking it properly makes the point harder than the commit date did. Stability has released no new image model since Stable Diffusion 3.5 in October 2024. What they have published in 2026 is Stable Audio 3 in May, and a run of NPU conversions of models they first released in 2023 and 2024. The company is busy. It is not busy making image models.
+
 ## The comparison is pointed at the wrong model
 
 Every article on this topic frames it as Midjourney, polished and paid, against Stable Diffusion, free and do-it-yourself. That framing was accurate in 2023. It is now aimed at a model that has fallen behind the open-weight frontier.
 
-Rather than repeat what articles say about these projects, I read the repositories on August 4, 2026.
+Rather than repeat what articles say about these projects, I read the repositories directly, first on August 4, 2026 and again on December 17. Those numbers are in the table above. What follows is what the models do, which is the part a commit date was never going to tell me.
 
-| Repo | Stars | Repo licence | Last commit |
-|---|---|---|---|
-| NVlabs/Sana | 8,668 | Apache-2.0 | 2026-08-04 |
-| QwenLM/Qwen-Image | 8,200 | Apache-2.0 | 2026-02-10 |
-| Tencent-Hunyuan/HunyuanImage-3.0 | 3,214 | NOASSERTION | 2026-06-23 |
-| black-forest-labs/flux2 | 2,594 | Apache-2.0 | 2026-03-12 |
-| Stability-AI/sd3.5 | 1,526 | MIT | 2025-01-08 |
-
-Sana received a commit the day I wrote this. The Stable Diffusion 3.5 repository has been quiet for nineteen months.
-
-On capability, the current picture is that FLUX.2, released by Black Forest Labs on November 25, 2025, set the open-weight quality benchmark and targets native 4MP-plus output where older architectures topped out near 1MP. Qwen-Image is the one to use when the image has to contain readable text, which used to be the reliable giveaway of AI generation. HunyuanImage 3.0 is the largest of them at 80 billion parameters. Sana is the practical one, producing sharp images on an 8GB card.
+On capability, FLUX.2, released by Black Forest Labs on November 25, 2025, set the open-weight quality benchmark and targets native 4MP-plus output where older architectures topped out near 1MP. FLUX.3 Image Klein has since replaced it as the model Black Forest Labs is actively promoting, released in October 2026 under licence terms I come back to below. Qwen-Image is the one to use when the image has to contain readable text, which used to be the reliable giveaway of AI generation. HunyuanImage 3.0 is the largest of them at 80 billion parameters. Sana is the practical one, producing sharp images on an 8GB card, and it is now the only one of the five whose repository is under active development.
 
 Stable Diffusion still has the deepest ecosystem, and that matters more than benchmark scores for some work. ControlNet for pose and composition, LoRA fine-tuning, textual inversion, and years of community checkpoints are all built around it. If your pipeline depends on that tooling, the newer models do not replace it yet. Just do not confuse ecosystem depth with being the best model, which is the conflation every comparison makes.
 
@@ -82,20 +104,59 @@ Commercial routes for FLUX.2 do exist, and I want to be fair about that. Black F
 
 ## What each model actually permits
 
-This table is the thing I could not find published anywhere, which is why I built it.
+This table is the thing I could not find published anywhere, which is why I built it. It is rebuilt here from the model cards as they read on 17 December 2026, and it is longer than the August version because the August version was missing rows that mattered.
 
-| Model | Free commercial self-hosting? | Basis |
-|---|---|---|
-| Qwen-Image | Yes | Apache-2.0 |
-| Stable Diffusion 3.5 | Only under $1M annual revenue | Stability AI Community License |
-| FLUX.2 [dev] | No | FLUX [dev] Non-Commercial License v2.0 |
-| FLUX.2 [klein] 9B | Not automatically | BFL lists it under paid tiers, commercial use within licensed scope |
-| HunyuanImage 3.0 | Read the licence | Custom terms, GitHub reports NOASSERTION |
-| Sana | Verify the weights licence | Repo code is Apache-2.0, which tells you nothing about the checkpoint |
+| Model | Free commercial self-hosting? | Basis | Gated |
+|---|---|---|---|
+| Qwen-Image, the August 2025 checkpoint | Yes | Apache-2.0 | No |
+| Qwen-Image-2.1, the current one | No | Qwen Research License, non-commercial only | No |
+| FLUX.2 [klein] 4B | Yes | Apache-2.0 | No |
+| FLUX.2 [klein] 9B | No | FLUX Non-Commercial License | Yes |
+| FLUX.2 [dev] | No | FLUX [dev] Non-Commercial License v2.0 | Yes |
+| FLUX.3 Image Klein | Only under $5M annual revenue | FLUX Kommunity License v1.0 | Yes |
+| Stable Diffusion 3.5 | Only under $1M annual revenue | Stability AI Community License | Yes |
+| HunyuanImage 3.0 | Read the licence | Custom Tencent community terms | No |
+| Sana | Yes | Apache-2.0, on the checkpoint card and not only the repo | No |
 
-That last row is deliberate. Sana's repository is Apache-2.0, and after everything above I am not going to tell you the weights are therefore free for commercial use, because I did not open that model card. The whole point of this article is that the repo badge and the weights licence are different facts. It would be strange to make the exact mistake I am describing in the row below the one describing it.
+Three of those rows are new and two of them correct an error rather than record a change.
 
-If you take one thing from this piece: open the weights licence on the model card, not the licence badge on the repository.
+The Sana row is a resolution. In August I wrote that the repository being Apache-2.0 told you nothing about the checkpoint, and refused to guess. That was the right call and I can now close it: the model card for `Efficient-Large-Model/Sana_1600M_1024px` carries `apache-2.0` on the card itself, ungated. The answer is yes, and it took opening the one page I was telling everyone else to open.
+
+The FLUX.2 [klein] 4B row is the error. In August I looked at klein 9B, found it was not free for commercial use, and wrote a single row covering klein. The 4B sibling, uploaded the same day, is Apache-2.0 and not gated. It pulls 493,486 downloads a month. I judged a model family on one member and missed the one genuinely free Black Forest Labs image model in the process, in an article whose entire argument is that you have to check each licence individually.
+
+If you take one thing from this piece: open the weights licence on the model card, not the licence badge on the repository. And open it for the exact checkpoint you are about to download, which is the part I learned the hard way between August and December.
+
+## The licence my own recommendation walked into
+
+In August this article told you that if you wanted commercial work at volume on your own GPU, the answer was Qwen-Image, on the basis that it is Apache-2.0. That was true when I wrote it and it is still true of the checkpoint I checked.
+
+It is not true of the model that now carries the name. Qwen released Qwen-Image-2.1 on 14 September 2026 under the Qwen Research License. I read the licence file rather than the card summary. It grants rights "FOR NON-COMMERCIAL PURPOSES ONLY", defines non-commercial as "for research or evaluation purposes only", and directs commercial users to email for a separate licence. The agreement is dated 20 September 2026, six weeks after this article published.
+
+So a reader who took the advice, came back in the autumn, and upgraded to the current version of the model I named would have moved from an Apache-2.0 licence to a research licence without anything on the page telling them so. The brand did not change. The permissions reversed underneath it.
+
+The original Apache-2.0 Qwen-Image is still up and still Apache-2.0, and at 395,823 downloads a month it is still the most downloaded image model of the set. The recommendation survives. It just has to name a checkpoint rather than a brand, which is what the table above now does.
+
+This is the same argument the article already made about reproducibility, arriving from a direction I did not expect. I wrote that open weights are worth having because a file on your disk does not get quietly upgraded. The licence is part of what you are pinning. Upgrade the checkpoint and you have accepted new terms.
+
+## The licences are moving one way
+
+The August version of this article described a binary: a model was either Apache-2.0 or it was non-commercial. That is no longer the shape of it. The dominant pattern now is a revenue threshold, and three of the models in the table use one.
+
+Stability was first, and its terms are stricter than I credited in August. The Stability AI Community License preserves free access for organisations under "US $1,000,000" in annual revenue, and I had that much right. What I did not say is what happens at the line: if you or your affiliates pass a million in annual revenue, "any licenses granted to You under this Agreement shall terminate as of such date", and you have to request a new one that Stability "may grant to You in its sole discretion". It does not degrade into a paid tier. It ends. Commercial use below the line also requires registering with Stability, which most write-ups omit.
+
+Black Forest Labs has since adopted the same shape at a higher number. FLUX.3 Image Klein ships under the FLUX Kommunity License v1.0, which the model card describes as "non-commercial use, plus commercial output generation by Qualifying Users with less than US$5M in gross annualized revenue, including affiliates". That is a real loosening compared with FLUX.2 [dev], which has no revenue exception at all. It also comes with conditions the headline does not carry: the commercial exception covers generating output and is not blanket permission for commercial fine-tuning or distribution, and the licence separately forbids using the model or its outputs to improve a competing model.
+
+Put those together and "is this model free for commercial use" has stopped being a property of the model. It is now a question about your own revenue, your affiliates' revenue, and which specific thing you intend to do with the output. Two companies can download the same file and get different answers.
+
+## You have to accept the licence to read the licence
+
+Something else changed that no comparison article mentions, including mine. Four of the models in the table are now gated on Hugging Face: Stable Diffusion 3.5 large, FLUX.2 [dev], FLUX.2 [klein] 9B and FLUX.3 Image Klein.
+
+I went to read the FLUX Kommunity License in full and could not. The licence file returns HTTP 401 to an unauthenticated request, because the repository is gated behind an agreement form. The terms I have quoted come from the model card, which is readable, and from reporting. The licence file itself sits behind a gate that asks you to agree to it first.
+
+The gate on FLUX.3 Image Klein also collects contact details and says Black Forest Labs "may email you about our models, products and commercial licensing", with an unsubscribe. That is an ordinary trade and I am not objecting to it. I am noting that the step between you and the terms is no longer just a click, and that "read the licence before you download" now requires handing over an email address to find out what the licence says.
+
+One more detail worth having, because it is this article's thesis one layer down. FLUX.3 Image Klein ships with a text encoder under a different licence from the model: the card puts Qwen3-VL-4B-Instruct under Apache-2.0 while the weights sit under the Kommunity License. A single download, two licences, and the permissive one is the component you were not asking about.
 
 ## What free actually costs
 
@@ -112,6 +173,8 @@ There is also a time cost nobody prices. ComfyUI workflows, model downloads meas
 Third-party sources agree closely on four tiers: Basic at $10 a month, Standard at $30, Pro at $60, Mega at $120, with about 3.3, 15, 30 and 60 fast GPU hours respectively, and roughly 20 percent off for annual billing.
 
 I could not verify any of that first-hand. midjourney.com returns HTTP 403 to my requests, the same behaviour I hit when compiling [every 2026 AI pricing change](/blog/ai-pricing-changes-2026), so these figures are third-party consensus rather than checked facts and I am labelling them accordingly. Read the pricing page yourself before you subscribe.
+
+I tried again on 17 December 2026. Both `midjourney.com/pricing` and the plan comparison page in Midjourney's own documentation returned 403. Four months on, nothing about this paragraph has changed, and I am leaving the figures labelled as unverified rather than letting them harden into facts because they have been sitting here a while. One blog in the current top results refers to a Midjourney V8.1 that I could not confirm from any source, which is roughly the failure mode this caveat exists to avoid.
 
 What Midjourney gives you that no open model does is the absence of all of the above. No GPU, no licence research, no workflow debugging, and commercial rights that come with the subscription rather than requiring a legal opinion. For a working creator that bundle is worth considerably more than $10.
 
@@ -145,16 +208,20 @@ The honest summary is that these tools have stopped being substitutes. Midjourne
 
 ## So which one should you use
 
+Every row that names an open model now names a version, because that turned out to be the load-bearing part.
+
 | Your situation | Use | Why |
 |---|---|---|
 | Want good images, no setup | Midjourney | No hardware, no licence homework, clear commercial rights |
-| Commercial work at volume, own a GPU | Qwen-Image | Apache-2.0, no per-image cost, strongest at in-image text |
-| Modest GPU, 8GB class | Sana | The only one designed to be sharp at that size |
-| Need ControlNet or specific LoRAs | Stable Diffusion 3.5 | Ecosystem depth the newer models lack, free under $1M revenue |
-| Want FLUX.2 quality for paid work | A licensed provider | Replicate, fal.ai or Together carry commercial rights; self-hosting dev does not |
-| Hobby project, no revenue | FLUX.2 [dev] | Genuinely free for this, which is what the licence is for |
+| Commercial work at volume, own a GPU | Qwen-Image, the original Apache-2.0 checkpoint | Apache-2.0, no per-image cost, strongest at in-image text. Not 2.1, which is research-licensed |
+| Commercial work, want current FLUX quality | FLUX.2 [klein] 4B | Apache-2.0, ungated, and the one freely licensed model Black Forest Labs publishes |
+| Modest GPU, 8GB class | Sana | The only one designed to be sharp at that size, and Apache-2.0 on the checkpoint |
+| Need ControlNet or specific LoRAs | Stable Diffusion 3.5 | Ecosystem depth the newer models lack, free under $1M revenue, licence terminates above it |
+| Under $5M revenue, want the newest open model | FLUX.3 Image Klein | The Kommunity License permits commercial output at your size. Read the conditions on fine-tuning |
+| Want FLUX.2 [dev] quality for paid work | A licensed provider | Replicate, fal.ai or Together carry commercial rights; self-hosting dev does not |
+| Hobby project, no revenue | Any of them | Every model here permits non-commercial use, which is what these licences are for |
 
-The last row matters. FLUX.2 [dev] is not a trap if you are experimenting, learning, or making pictures for your own amusement. That is precisely the use the licence grants. It becomes a problem at the moment money changes hands, which is also the moment the comparison articles stop being any help.
+The last row matters. None of these models are a trap if you are experimenting, learning, or making pictures for your own amusement. That is precisely the use every one of these licences grants. It becomes a problem at the moment money changes hands, which is also the moment the comparison articles stop being any help.
 
 If you are earlier in this than the table assumes, my [Midjourney beginners guide](/blog/how-to-use-midjourney-beginners) covers prompting from scratch, [Midjourney vs DALL-E, and what replaced DALL-E now it is gone](/blog/midjourney-vs-dalle3) explains what replaced the OpenAI half, and [best free AI image generators](/blog/best-free-ai-image-generators) covers the browser-based tools that need no hardware at all.
 
@@ -166,16 +233,25 @@ Go to the model card on Hugging Face, not the GitHub repository, and read the li
 
 Then find the actual licence file and search it for the word commercial. In the FLUX case the relevant definition is one paragraph long and unambiguous once you are looking at it.
 
-Check whether code and weights are licensed separately. If the repo has a `model_licenses/` directory, or a licence file whose name mentions the model rather than the project, the badge at the top of the page is not describing the weights.
+Check whether code and weights are licensed separately. If the repo has a `model_licenses/` directory, or a licence file whose name mentions the model rather than the project, the badge at the top of the page is not describing the weights. Check the components too, since a model can ship its text encoder under a different licence from its weights.
+
+Check the version, not the model name. This is the step I did not have in August and it is the one that caught me. Qwen-Image is Apache-2.0 and Qwen-Image-2.1 is research-licensed, and they are the same project. Write down the exact checkpoint you verified, because that is the only thing your answer applies to.
+
+If the model is gated, read the card before you accept the gate. The card usually summarises the licence, which matters when the licence file itself is behind the agreement form, as it is for FLUX.3 Image Klein.
 
 If you are using a hosted provider instead of self-hosting, read that provider's terms rather than the model's, since providers such as Replicate and fal.ai negotiate commercial rights that self-hosters do not get. This is the step that lets you use a restrictively licensed model for paid work legitimately.
 
 None of this is legal advice, and if real money depends on the answer, pay a lawyer rather than trusting a blog. The point is narrower: the two-minute version is enough to notice that the free alternative everyone recommends is not licensed the way they say it is. Nobody in the top twenty results appears to have spent those two minutes.
 
-Sources, checked August 4, 2026:
+Sources, originally checked August 4, 2026 and rechecked December 17, 2026:
 
 - [FLUX [dev] Non-Commercial License v2.0](https://raw.githubusercontent.com/black-forest-labs/flux2/main/model_licenses/LICENSE-FLUX-DEV), read directly from the repository
 - [black-forest-labs/flux2](https://github.com/black-forest-labs/flux2) and [Black Forest Labs licensing tiers](https://bfl.ai/licensing)
 - [FLUX.2-dev on Hugging Face](https://huggingface.co/black-forest-labs/FLUX.2-dev), licence field and download count via the HF API
-- Repository stars, licences and commit dates via the GitHub API for [Sana](https://github.com/NVlabs/Sana), [Qwen-Image](https://github.com/QwenLM/Qwen-Image), [HunyuanImage-3.0](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) and [sd3.5](https://github.com/Stability-AI/sd3.5)
-- Midjourney pricing: third-party consensus only, unverified, midjourney.com returned HTTP 403
+- Repository stars, licences and commit dates via the GitHub API for [Sana](https://github.com/NVlabs/Sana), [Qwen-Image](https://github.com/QwenLM/Qwen-Image), [HunyuanImage-3.0](https://github.com/Tencent-Hunyuan/HunyuanImage-3.0) and [sd3.5](https://github.com/Stability-AI/sd3.5), run twice four months apart
+- Qwen Research License, read from the `LICENSE` file on [Qwen/Qwen-Image-2.1](https://huggingface.co/Qwen/Qwen-Image-2.1). The quoted non-commercial clauses are from that file, agreement dated September 20, 2026
+- Stability AI Community License, read from the `LICENSE.md` file on [stabilityai/stable-diffusion-3.5-large](https://huggingface.co/stabilityai/stable-diffusion-3.5-large). The $1,000,000 threshold and the termination clause are quoted from it
+- FLUX Kommunity License v1.0 terms, quoted from the [flux-3-image-klein model card](https://huggingface.co/black-forest-labs/flux-3-image-klein). **The licence file itself I could not read**: it returns HTTP 401 because the repository is gated. Treat the $5M threshold as reported by the card rather than verified against the agreement
+- Licences, gating status and download counts for every model in the permission table via the Hugging Face API, read December 17, 2026
+- Stability's 2026 release history via the Hugging Face API, sorted by creation date, which is the basis for the claim that they have shipped no new image model since SD 3.5
+- Midjourney pricing: third-party consensus only, still unverified, midjourney.com returned HTTP 403 on both August 4 and December 17
