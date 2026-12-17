@@ -281,15 +281,17 @@ the week runs Monday 21 to Thursday 24 and then stops.
 
 ## Week 4: 2026-12-28 to 2027-01-01
 
-Confirmed as a normal working week, and 1 January is a Friday.
+**Four working days. 1 January is off.** Decided 17 December, in answer to the
+question week 4 was left open on. 1 January 2027 is a Friday, so the week runs
+Monday 28 to Thursday 31 and then stops. This is the same shape as week 3 and
+it was a separate decision, not the Christmas answer carrying over.
 
-**Open: is 1 January off?** The 16 December decision named 25 December and only
-25 December. New Year's Day was not mentioned either way, so this week is still
-written as five working days. Ask before week 4 is planned in detail rather
-than assuming the Christmas answer carries over.
-
-- **Two new posts.** No holiday allowance here either.
-- Refresh whatever the week 2 experiment justified.
+- **Two new posts, in four days instead of five.** The floor does not move for
+  a short week, the same way it did not move for week 3. Publish the second one
+  by Thursday 31.
+- Refresh whatever the week 2 experiment justified. It justified refreshing:
+  `how-to-use-midjourney-beginners` was indexed twelve days after its
+  2 December refresh.
 - Do not schedule the review here. It is in week 5 for a reason.
 
 ---
