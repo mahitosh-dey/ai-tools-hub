@@ -361,6 +361,86 @@ async function checkUI() {
   return rows.length;
 }
 
+/**
+ * Typographic tells that the humanizer rules forbid outright: em and en
+ * dashes, curly quotes, emoji.
+ *
+ * Added 2026-12-17 after discovering the check had never actually run. The
+ * command being retyped from memory each session was
+ *
+ *   grep -c $'\u2014\|\u2013\|[\u201c\u201d\u2018\u2019]' file
+ *
+ * which is a GNU grep idiom. BSD grep, which is what macOS ships, does not
+ * treat \| as alternation in a basic regex, so that pattern searched for one
+ * long literal string and returned 0 against every file it was ever pointed
+ * at, including a control file built to contain an em dash. Months of clean
+ * reports meant nothing.
+ *
+ * The content turned out to be clean anyway, which is the uncomfortable part:
+ * a broken check and a passing check look identical until the day they do not.
+ * Hence this, in a file that runs the same way on every machine.
+ *
+ * Newsletters are scanned too. They are the one surface that cannot be
+ * corrected after the fact.
+ */
+async function checkHumanizer(posts) {
+  const CLASSES = [
+    ["em dash", /\u2014/g],
+    ["en dash", /\u2013/g],
+    ["curly quote", /[\u2018\u2019\u201c\u201d]/g],
+    ["emoji", /[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/gu],
+  ];
+
+  const targets = posts.map((p) => ({ name: `${POSTS_DIR}/${p.slug}.mdx`, lines: p.lines }));
+
+  // Sent newsletters and their paste files. Drafts count: the paste file is
+  // generated from the draft, so a stray character in the draft ships.
+  try {
+    for (const f of (await readdir("newsletter")).sort()) {
+      if (!/\.(md|txt)$/.test(f)) continue;
+      targets.push({
+        name: `newsletter/${f}`,
+        lines: (await readFile(join("newsletter", f), "utf8")).split("\n"),
+      });
+    }
+  } catch {
+    // No newsletter directory on this checkout. Not an error.
+  }
+
+  const rows = [];
+  let total = 0;
+  for (const { name, lines } of targets) {
+    const hits = new Map();
+    lines.forEach((ln, i) => {
+      for (const [label, re] of CLASSES) {
+        const n = (ln.match(re) || []).length;
+        if (!n) continue;
+        const prev = hits.get(label) || { n: 0, at: [] };
+        prev.n += n;
+        if (prev.at.length < 8) prev.at.push(i + 1);
+        hits.set(label, prev);
+      }
+    });
+    if (hits.size) {
+      const n = [...hits.values()].reduce((a, h) => a + h.n, 0);
+      total += n;
+      rows.push({ name, n, hits });
+    }
+  }
+  rows.sort((a, b) => b.n - a.n);
+
+  console.log("\n=== Forbidden characters (em/en dash, curly quote, emoji) ===");
+  if (!rows.length) console.log(`  none in ${targets.length} files`);
+  for (const { name, n, hits } of rows) {
+    console.log(`  ${pad(name, 52)} ${String(n).padStart(3)}`);
+    for (const [label, h] of hits) {
+      const where = h.at.map((l) => `L${l}`).join(",");
+      console.log(`      ${pad(label, 12)} ${String(h.n).padStart(3)}  ${where}`);
+    }
+  }
+  return total;
+}
+
 const posts = await loadPosts();
 console.log(`Auditing ${posts.length} posts in ${POSTS_DIR}`);
 checkStale(posts);
@@ -368,6 +448,7 @@ checkInternalLinks(posts);
 checkFreshness(posts);
 checkPrices(posts);
 await checkUI();
+await checkHumanizer(posts);
 if (arg("--links")) await checkExternalLinks(posts);
 else console.log("\n(skipping external link check; pass --links to include it)");
 console.log("");
