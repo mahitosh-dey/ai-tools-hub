@@ -1,0 +1,232 @@
+---
+title: "I Tested All 137 Sources This Site Cites. Nineteen Had Moved and Nothing Was Deleted."
+seoTitle: "Link Rot in AI Tool Writing: 137 Citations Tested"
+date: "2026-12-24"
+updatedAt: "2026-12-24"
+excerpt: "Every external link in seventy posts, checked against the live web. No dead pages. Nineteen that quietly resolve somewhere else, five of them because a company I reviewed stopped existing under that name three weeks ago."
+category: "Guides"
+tags:
+  - "ai-tools"
+  - "ai-coding"
+  - "cursor"
+coverImage: "/images/ai-citation-link-rot-audit-cover.webp"
+readTime: "10 min read"
+author: "Mahitosh Dey"
+status: "published"
+faqs:
+  - q: "How many of this site's citations still work?"
+    a: "All of them, in the sense that nothing returns a dead page. Of 137 distinct external URLs cited across seventy posts, 84 serve a page at the exact address written in the post, 24 return HTTP 403 to an automated request while remaining readable in a browser, 7 redirect for cosmetic reasons like a trailing slash, and 19 resolve to a genuinely different address. One domain does not connect at all, and two are placeholder examples inside a prompt, not sources. There are no real 404s. That surprised me, because deleted pages are what people mean by link rot and deleted pages are not what I found."
+  - q: "What is the difference between link rot and a moved citation?"
+    a: "Link rot is when the page is gone and the link breaks, which is loud and easy to catch with any automated checker. A moved citation is when the link still resolves, often with an HTTP 301 or 308, and lands on a page at a different address. Nothing breaks, so nothing alerts you. The citation can still be correct, or it can now point at a page that says something different, and the only way to tell is to read the destination. Every tool I know of checks for the first problem. The second is the one that actually happened to me."
+  - q: "Why did Cursor's documentation links move to Grok?"
+    a: "Because Cursor is now called Grok Build. SpaceX completed its acquisition of Anysphere, Cursor's maker, on 14 August 2026, and on 30 November 2026 the product was folded into the Grok brand. Cursor's own homepage now carries the line Cursor is now Grok Build. Five URLs I cited on cursor.com return HTTP 308 to grok.com or docs.grok.com. The documentation itself is intact and the prices in it have not changed, so the citations are still accurate. They just live under a different company's name now."
+  - q: "Did any of this site's prices turn out to be wrong?"
+    a: "No, and I want to be careful not to claim more than I checked. This audit tested where each cited URL leads, not whether every figure on the destination page still matches what the post says. I did re-read Cursor's migrated pricing and billing documentation in full, because five citations moved at once, and every number in the Cursor review still holds: $8, $30, $100 and $200 monthly, $80, $300, $1,000 and $2,000 annually, and the legacy plan mapping table. A separate audit of my own price claims is linked at the end of this post."
+  - q: "What does an HTTP 403 on a vendor page actually mean?"
+    a: "It means that vendor's server refused this particular automated request, and nothing more. Twenty-four of the URLs here return 403, including Midjourney, Canva, Gamma, Perplexity and Leonardo. Those pages load normally for a person in a browser. A 403 is a bot wall, not a dead site and not a broken citation. The practical cost is that I cannot re-verify those figures on a schedule the way I can for the other 113, so anything sourced from them carries a read date and a quote in the post rather than a link I can recheck cheaply."
+  - q: "Which moved citation was the most serious?"
+    a: "Zapier's. A post cites zapier.com/blog/updates, checked on 3 December 2026 specifically to record that the page carried no dated 2026 entries. That URL now returns HTTP 308 to zapier.com/apps, a product directory. The claim was about what a blog page did not contain, and the blog page is no longer at that address, so a reader cannot check my work by following the link. The claim itself is still true as of the date I read it, but the evidence for it is no longer where I said it was."
+  - q: "Does a redirect mean the cited page changed its content?"
+    a: "Not necessarily, and conflating the two would be sloppy. Most of the nineteen moves land on the same content at a new address, which is a vendor tidying its own URLs. Three land somewhere meaningfully different: Zapier's blog page became a product directory, bfl.ai/licensing became bfl.ai/open-weights, and two separately cited Cursor documentation pages now collapse onto one single page. For the rest, the destination still carries what the post says it carries. I checked rather than assumed, because the status code alone does not tell you."
+  - q: "What is the most common reason an AI tool citation moves?"
+    a: "A company changing or consolidating its brand. Eleven of the nineteen moves are that, and they are not subtle: anthropic.com to claude.com, docs.anthropic.com to code.claude.com, openai.com to chatgpt.com, copilot.microsoft.com to copilot.com, notion.so to notion.com, intercom.com/fin to fin.ai, and five Cursor URLs to Grok. In every case the company moved its product onto the product's own domain, away from the corporate one. That is a pattern worth knowing if you cite vendor pages, because it means the company name in your source list has a shelf life."
+  - q: "Is tome.com really dead?"
+    a: "It still does not connect, which is what I reported in August and what I found again running this audit. There is no DNS record for tome.com and no page to read. I am describing what the domain does rather than announcing a shutdown, because the company published no notice I could cite. Four months on, the finding has held. It is the only genuinely unreachable source in the whole set, and it is the one the site already called."
+  - q: "How should I cite a vendor page so it survives a rename?"
+    a: "Write down four things, not one. The URL, the date you read it, the exact sentence you are relying on, and the figure itself. If you have the quote and the date, a rename cannot take your evidence away, because the claim stands on what you read rather than on whether the address still resolves. The habit costs about twenty seconds per citation. I started doing it for unrelated reasons, and it is the only reason this audit found moved links rather than claims I could no longer defend."
+---
+
+Seventy posts. One hundred and thirty-seven external links. I tested every one of them against the live web this week, expecting to find dead pages.
+
+There were none.
+
+What I found instead was nineteen links that still work perfectly and no longer point where I sent you. Five of them belong to a company that stopped existing under the name I reviewed it by, three weeks ago, and I had not noticed.
+
+## What I actually tested
+
+I pulled every external URL out of `content/posts`, which is seventy published articles, and deduplicated them. Twenty-nine of those posts cite something external; the rest are explainers that cite nothing. That gave 137 distinct addresses.
+
+For each one I recorded two things: the status code it returns on the first request, and the address I land on after following any redirects. The first number tells you whether the link works. The second tells you whether it still means what it meant.
+
+Here is the whole result.
+
+| What happened | Count |
+|---|---|
+| Serves a page at the exact address cited | 84 |
+| Returns HTTP 403 to an automated request | 24 |
+| Redirects to a genuinely different address | 19 |
+| Redirects for cosmetic reasons only | 7 |
+| Does not connect at all | 1 |
+| Placeholder examples, not sources | 2 |
+
+No 404s. Not one. Every page I have ever cited is still published somewhere.
+
+That is the opposite of what the phrase link rot describes, and it took me a while to accept the number rather than go looking for the result I expected.
+
+## Nothing gets deleted. Things get renamed.
+
+The failure mode in AI tool writing is not that pages disappear. Vendors are far too invested in their own documentation to delete it. The failure mode is that a page moves to a new address and the old one keeps working, so nothing alerts you and nothing breaks.
+
+Eleven of the nineteen real moves are one company changing or consolidating its brand:
+
+| Cited address | Now resolves to |
+|---|---|
+| www.anthropic.com/pricing | claude.com/pricing |
+| docs.anthropic.com/en/docs/claude-code | code.claude.com/docs/en/overview |
+| openai.com/chatgpt/pricing | chatgpt.com/pricing |
+| copilot.microsoft.com | copilot.com |
+| www.notion.so | www.notion.com |
+| www.intercom.com/fin | fin.ai |
+| cursor.com/pricing | grok.com/pricing |
+| cursor.com/docs/models-and-pricing | docs.grok.com |
+| cursor.com/docs/account/pricing | docs.grok.com |
+| cursor.com/help/account-and-billing/pricing | docs.grok.com |
+| cursor.com/help/security-and-privacy/privacy | docs.grok.com |
+
+Every single one moves a product off the corporate domain and onto the product's own. Anthropic's pricing now lives at claude.com. OpenAI's consumer pricing now lives at chatgpt.com. Microsoft's Copilot has its own domain. Intercom's Fin has its own domain.
+
+If you cite vendor pages, the company name in your source list has a shelf life. That is the useful finding here, and I would not have predicted it.
+
+GitHub did the same thing twice in the other direction, pulling `education.github.com` into `github.com/education` and moving `github.blog` to `blog.github.com`. Same instinct, opposite arrow.
+
+## The whole Cursor rename, visible in one domain
+
+Five of the nineteen moves are Cursor, and the split inside those five is the sharpest thing in this audit.
+
+Cursor was acquired by SpaceX, completed 14 August 2026 according to Cursor's own announcement. On 30 November the product was folded into the Grok brand. Cursor's homepage now carries the line "Cursor is now Grok Build." From 7 December, teams tagging `@Cursor` in Slack, GitHub, Linear or Jira use `@Build` instead.
+
+I cited eight cursor.com URLs, across the Cursor review and the under-$20 roundup. Here is what happened to them.
+
+| Cited URL | Status |
+|---|---|
+| cursor.com/pricing | 308 to grok.com |
+| cursor.com/docs/models-and-pricing | 308 to docs.grok.com |
+| cursor.com/docs/account/pricing | 308 to docs.grok.com |
+| cursor.com/help/account-and-billing/pricing | 308 to docs.grok.com |
+| cursor.com/help/security-and-privacy/privacy | 308 to docs.grok.com |
+| cursor.com/blog/composer-2 | 200, unchanged |
+| cursor.com/blog/cursor-3 | 200, unchanged |
+| cursor.com/blog/cursor-start-india | 200, unchanged |
+
+Every pricing, billing, docs and privacy URL moved to Grok. All three blog posts stayed on cursor.com. I checked the changelog and the acquisition announcement separately while researching this, and both of those are still on cursor.com too.
+
+They moved the money and kept the story. The homepage still says "Cursor is your coding agent" in its hero and "© 2026 Anysphere, Inc." in its footer, while carrying a banner announcing the rename. Grok's footer says "© 2026 SpaceX Super Intelligence LLC." Two surfaces, one company, two different answers about what the product is called and who owns it.
+
+There is a smaller detail I liked. On the migrated documentation, the word Cursor survives only inside URLs: `trust.cursor.com/subprocessors`, `cursor.com/terms/pricing`, path segments reading `legacy-cursor-plans` and `cursor-router`. The prose says Grok Build throughout. The old name persists in the plumbing and nowhere a reader looks.
+
+## The citations are still correct, which I had to go and check
+
+Five pricing citations moving at once is the kind of thing that should worry you if your posts quote prices off those pages, so I read the migrated documentation in full rather than assume the redirect was harmless.
+
+Everything in the Cursor review still holds. Plus at $8, Premium at $30, Super at $100, Ultra at $200. Annual billing at $80, $300, $1,000 and $2,000. The legacy plan mapping table, with Pro at $20 mapping to Premium at $30 and Pro+ at $60 mapping to Super at $100. The statement that switching off a legacy plan is permanent. All of it is on the Grok docs exactly as it was on the Cursor docs when I read them on 4 November.
+
+So the rename changed the address and not the facts. Worth saying plainly, because the interesting version of this story would be that the numbers moved too, and they did not.
+
+One thing did break in a way worth recording. I cited `cursor.com/docs/account/pricing` and `cursor.com/docs/models-and-pricing` as two separate sources on two different dates, for two different things. Both now redirect to the same page. Two citations collapsed into one, which means a reader following my source list sees one page where my post describes two.
+
+## Three that land somewhere different
+
+Most of the nineteen moves are a vendor tidying URLs, and the destination still carries what the post says it carries. Three do not.
+
+**Zapier is the bad one.** A post cites `zapier.com/blog/updates`, read on 3 December 2026, specifically to record that the page carried no dated 2026 entries. That URL now returns 308 to `zapier.com/apps`, a product directory. My claim was about what a blog page did not contain, and the blog page is no longer at that address. The claim is still true as of the date I read it. The evidence is not where I said it was, and a reader checking my work arrives at a list of app integrations.
+
+**bfl.ai/licensing became bfl.ai/open-weights.** That citation supports a licence argument in the Midjourney comparison, about which Black Forest Labs models you can use commercially. The page is still about licensing and the argument still holds, but a page renamed from "licensing" to "open-weights" has narrowed its own scope, and a licence claim resting on a renamed licence page deserves a re-read rather than a shrug.
+
+**vidiq.com/pricing became vidiq.com/plans.** Harmless, and included because I said I would name all of them.
+
+Two more are pure reorganisation: `bing.com/images/create` now appends `/ai-image-generator`, and Resemble dropped `/learn/` from its model paths.
+
+## Every moved citation, and where it lives
+
+Here is the complete list, with the post each one sits in. If you want to check any claim on this site against its source, this table tells you where the source actually is now.
+
+| Cited address | Resolves to | In which post |
+|---|---|---|
+| cursor.com/pricing | grok.com/pricing | [Cursor review](/blog/cursor-ai-review-2026), [under $20](/blog/best-ai-tools-under-20-dollars-2026) |
+| cursor.com/docs/models-and-pricing | docs.grok.com | [Cursor review](/blog/cursor-ai-review-2026) |
+| cursor.com/docs/account/pricing | docs.grok.com, same page as above | [Cursor review](/blog/cursor-ai-review-2026) |
+| cursor.com/help/account-and-billing/pricing | docs.grok.com | [Cursor review](/blog/cursor-ai-review-2026) |
+| cursor.com/help/security-and-privacy/privacy | docs.grok.com | [Cursor review](/blog/cursor-ai-review-2026) |
+| docs.anthropic.com/en/docs/claude-code | code.claude.com/docs/en/overview | [Cursor review](/blog/cursor-ai-review-2026) |
+| www.anthropic.com/pricing | claude.com/pricing | [under $20](/blog/best-ai-tools-under-20-dollars-2026) |
+| openai.com/chatgpt/pricing | chatgpt.com/pricing | [under $20](/blog/best-ai-tools-under-20-dollars-2026) |
+| copilot.microsoft.com | copilot.com | [for students](/blog/best-ai-tools-for-students), [free tools](/blog/best-free-ai-tools) |
+| www.notion.so | www.notion.com | [for freelancers](/blog/best-ai-tools-for-freelancers), [for students](/blog/best-ai-tools-for-students) |
+| www.intercom.com/fin | fin.ai | [support agent pricing](/blog/ai-support-agent-pricing-per-resolution-2026) |
+| education.github.com | github.com/education | [for students](/blog/best-ai-tools-for-students) |
+| github.blog research paper | blog.github.com | [productivity tools](/blog/best-ai-tools-for-productivity-2026) |
+| zapier.com/blog/updates | zapier.com/apps | [tool updates](/blog/ai-productivity-tool-updates-2026) |
+| bfl.ai/licensing | bfl.ai/open-weights | [Midjourney vs Stable Diffusion](/blog/midjourney-vs-stable-diffusion) |
+| vidiq.com/pricing | vidiq.com/plans | [YouTube automation](/blog/how-to-use-ai-for-youtube-automation) |
+| www.bing.com/images/create | /create/ai-image-generator | [image generators](/blog/best-free-ai-image-generators), [free tools](/blog/best-free-ai-tools) |
+| www.resemble.ai/learn/models/chatterbox | /models/chatterbox | [ElevenLabs alternatives](/blog/best-elevenlabs-alternatives) |
+| try.elevenlabs.io/r84pm19p62n8 | elevenlabs.io with tracking parameters | [free tools](/blog/best-free-ai-tools), [make money](/blog/how-to-make-money-with-ai-tools) |
+
+That last row deserves a note rather than a shrug. It is an ElevenLabs referral link from before this site had a written policy on them, and it now bounces to the bare domain carrying tracking parameters. It earns nothing and tracks the click anyway, which is the worst of both arrangements. It is going, and the [disclosure page](/disclosure) covers how links are handled here now.
+
+Thirteen posts are affected in total, and four of them carry most of it: the Cursor review with six moved citations, then the under-$20 roundup, the students roundup and the free tools roundup with three each. The remaining nine have one apiece. Those four are among the oldest heavily sourced posts on the site, which is the pattern you would expect and the reason I went looking.
+
+## What the twenty-four blocked pages are, and are not
+
+Twenty-four URLs return HTTP 403. Midjourney, Canva, Gamma, Perplexity and Leonardo are the vendors involved.
+
+Those pages load fine for a person in a browser. A 403 is a bot wall. It describes a server's policy about automated requests, not whether a business exists or a citation is good.
+
+The practical cost is real but narrow: I cannot re-verify those figures cheaply or on a schedule the way I can for the other 113. Anything sourced from a blocked page carries a read date and a quoted sentence in the post rather than a link I can recheck, which is the only reason those claims are still defensible.
+
+Perplexity is the one that changed. Its pricing page was readable on 15 December and returns 403 now. Six days.
+
+## The one source that is genuinely gone
+
+`tome.com` does not connect. No DNS record, no page, nothing to read.
+
+This is not news here. I reported it in August, checked it again in September, and it has held. Tome was one of the most recommended AI presentation tools for two years and its domain stopped resolving without a notice anyone could cite.
+
+I am still describing what the domain does rather than announcing a shutdown on the company's behalf. But four months is long enough that I am comfortable calling it: if you follow a recommendation to Tome, you arrive at nothing.
+
+It is the only unreachable source in 137, and the site had already caught it. That is the system working, and it is the only part of this audit where I was ahead rather than behind.
+
+## What I got wrong while running this
+
+My first pass reported 31 moved links. The real number is 19.
+
+The script that extracted URLs stripped trailing slashes to deduplicate them, which meant I was testing `invideo.io/pricing` when the post actually cites `invideo.io/pricing/`. The version without the slash redirects. The version in the post returns 200. I had manufactured a redirect and was about to write it up.
+
+The same error inflated the count with twelve cosmetic hits: trailing slashes and `www` prefixes on async.com, grammarly.com, perplexity.ai, pictory.ai, recraft.ai, teachable.com, techcrunch.com, reddit.com and others. None of those are findings. They are my normalisation showing up in my own results.
+
+I caught it because two of the moves looked too convenient, went back to check what the posts literally say, and found the slashes. Then I re-ran everything against the URLs exactly as written.
+
+Thirty-one would have been a better headline. It would also have been a number produced by my tooling rather than by the web, which is the specific failure this site exists to complain about when vendors do it. Counting your own artifacts as discoveries is the easiest way to be wrong while appearing rigorous.
+
+## What this changes about how I cite
+
+Four things go next to every vendor claim from here: the URL, the date I read it, the sentence I am relying on, and the figure. Not the link alone.
+
+I started doing this months ago for a different reason, which was that vendors edit pages without dating the edit. It turns out to solve the rename problem too. A citation that carries its own quote and date survives the page moving, because the claim rests on what I read rather than on whether the address still resolves.
+
+The nineteen moved links here cost me nothing except a morning of checking, and that is only because the quotes were already written down. If I had cited URLs alone, five of my Cursor claims would now point at a company with a different name and I would have no way to show what the page said when I read it.
+
+Every link checker on the market tests whether a URL returns 200. All 134 real citations here pass that test. Nineteen of them still go somewhere other than where I sent you, and no tool was ever going to tell me that.
+
+## How to run this on your own posts
+
+It takes about ten minutes and one command. Pull every external URL out of your content directory, then for each one record the first status code and the final address after redirects. Compare the two hostnames. Anything where they differ is worth a look.
+
+Two warnings from doing it badly first. Do not normalise the URLs before testing them, because you will test addresses your posts do not contain. And do not treat a 403 as a problem, because it is a server declining your script, not a page that has gone.
+
+Then read the destinations. The status code tells you the link works. Only reading tells you it still says what you said it said.
+
+---
+
+### Sources and method
+
+Every URL in this audit was tested on 21 December 2026 from India, on desktop, with plain automated requests and no custom user agent. URLs were extracted from `content/posts` exactly as written, without normalisation, after the first run proved that normalising them creates false positives.
+
+- Cursor's rename announcement, [Cursor is now Grok Build](https://grok.com/news/cursor-is-now-grok-build), dated 30 November 2026, read 21 December 2026. Source for the Grok Build name, the 7 December `@Build` change and the "© 2026 SpaceX Super Intelligence LLC" line.
+- Cursor's acquisition announcement, [Cursor is now a part of SpaceX](https://cursor.com/blog/joining-spacex), dated 14 August 2026, read 21 December 2026.
+- The migrated Grok Build pricing and billing documentation, read 21 December 2026, for the confirmation that the plan prices, annual prices and legacy mapping table are unchanged from the 4 November reading in [the Cursor review](/blog/cursor-ai-review-2026).
+- Status codes and redirect destinations for all 137 URLs, collected 21 December 2026.
+
+Earlier audits of this site's own claims are in [the price claims audit](/blog/my-own-price-claims-audit) and [the stale model articles audit](/blog/ai-model-articles-stale-audit). Audits of other people's pages are in [the pricing page versus docs audit](/blog/ai-pricing-page-vs-docs-audit) and [the pricing page changes audit](/blog/ai-pricing-page-changes-audit). The Tome finding was first published in [the free AI presentation makers post](/blog/best-free-ai-presentation-makers).
+
+If you find a link in any post here that goes somewhere other than where the post says it goes, tell me and I will fix it and say so.

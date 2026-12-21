@@ -1402,3 +1402,36 @@ no price tags, no signage, no labels, no charts, no graphs, no arrows,
 no ladders, no staircases, no logos, no watermarks, no scales of justice,
 no gavels, no contracts, no paperwork, no padlocks, no keys
 ```
+
+## ai-citation-link-rot-audit-cover.webp (Style A)
+
+For "I Tested All 137 Sources This Site Cites. Nineteen Had Moved and Nothing Was Deleted."
+Target: WebP, 1672x941, under 120 KB. Remember only the middle 68% of the height
+survives the crop, so keep everything important away from the top and bottom edges.
+
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, generous negative space, a single
+old fashioned telephone switchboard patch panel seen straight on from the
+front, two neat vertical columns of identical small round sockets drawn in
+flat soft teal, one column on the left side of the frame and one column on
+the right side, every socket exactly the same size so both columns look
+completely uniform and orderly, curved patch cables drawn as smooth confident
+charcoal lines connecting a socket on the left to a socket on the right,
+most of the cables running straight across the frame horizontally to the
+socket directly opposite them, a small number of the cables instead sweeping
+in a long smooth curve to connect to a socket further up or further down the
+right hand column, those few diverted cables drawn in warm amber so they
+stand out clearly against the charcoal ones, every single cable fully intact
+and plugged in at both ends with no cable broken, frayed, hanging loose or
+unplugged anywhere in the frame, the contrast between the orderly uniform
+sockets and the few amber cables that quietly cross to the wrong row the
+clear focal point, no people, no figures, no hands, both socket columns and
+all the cables held inside the middle band of the frame, nothing important
+near the top or bottom edge,
+no text, no letters, no words, no numbers, no digits, no currency symbols,
+no labels, no signage, no charts, no graphs, no arrows, no arrowheads,
+no logos, no watermarks, no screens, no monitors, no keyboards, no padlocks,
+no keys, no chains, no broken or snapped cables
+```
