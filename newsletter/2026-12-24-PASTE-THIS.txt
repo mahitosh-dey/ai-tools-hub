@@ -1,0 +1,51 @@
+Hello,
+
+Third one. Same format: what I published, which pages I read and when, and what I got wrong.
+
+**The code editor in half my coding posts has a different name now.**
+
+Cursor is called Grok Build. The rename was announced on 30 November and I did not notice it until 21 December, which is three weeks of this site confidently naming a product that had stopped using that name. Cursor's own homepage says it plainly: "Cursor is now Grok Build." SpaceX completed its acquisition of the company on 14 August. If your team tags @Cursor in Slack, GitHub, Linear or Jira, that became @Build on 7 December.
+
+The prices did not move. Plus is still $8, Premium $30, Super $100, Ultra $200, and annual billing is still $80, $300, $1,000 and $2,000. I re-read the migrated documentation on 21 December specifically to check, because five of my pricing citations redirected to a new company on the same day and that is exactly when a number changes quietly. None did.
+
+What is worth knowing if you pay for it: the subscription is now bundled with X. The paid tiers carry a Premium checkmark, fewer timeline ads, and on the top tier ad-free scrolling, alongside the editor. You are buying a social media subscription that contains your code editor. No price tracker reports that, because every number on the page is still correct.
+
+https://www.aivaultblog.com/blog/cursor-ai-review-2026
+
+**I tested all 137 sources this site has ever cited. Nothing was deleted.**
+
+Not one real 404 in seventy posts. Deleted pages are what people mean by link rot, and deleted pages are not what I found. What I found was nineteen links that work perfectly and no longer point where I sent you.
+
+Eleven of those nineteen are a company changing its brand, and they all move the same direction: off the corporate domain and onto the product's own. anthropic.com to claude.com. openai.com to chatgpt.com. copilot.microsoft.com to copilot.com. notion.so to notion.com. intercom.com/fin to fin.ai. Five Cursor URLs to Grok.
+
+Cursor's split is the sharpest. Every pricing, billing, docs and privacy URL moved to Grok. All three blog posts stayed on cursor.com. They moved the money and kept the story.
+
+The practical part for you: every link checker on the market tests whether a URL returns 200, and all 134 of my real citations pass that test. A link that still resolves can land on a page that no longer says what it said, and nothing will tell you. If you cite a vendor page for a price, write down four things rather than one. The URL, the date you read it, the exact sentence, and the figure. Then a rename cannot take your evidence away.
+
+https://www.aivaultblog.com/blog/ai-citation-link-rot-audit
+
+**Also this week: seven AI licences with revenue limits, and seven different things that happen when you cross one.**
+
+Everyone publishes the number. Almost nobody publishes the consequence, and the consequences are not comparable. Stability AI's licence terminates outright at $1 million. Kimi K2 at $20 million a month asks you to display the words "Kimi K2" and nothing else. Llama's says you may request a licence from Meta, "which Meta may grant to you in its sole discretion."
+
+The one that is not about revenue at all: MiniMax H3's grant excludes the European Union, the United Kingdom, South Korea and the United States. Not at a threshold, at any size. It was downloaded nearly 6.9 million times in thirty days, and nothing between you and the weights checks where you are.
+
+https://www.aivaultblog.com/blog/ai-model-licence-thresholds-2026
+
+**What I got wrong, and my own script did it to me.**
+
+The first run of that link audit reported 31 moved links. The real number is 19.
+
+My extraction script stripped trailing slashes to deduplicate URLs, so it was testing invideo.io/pricing when the post actually cites invideo.io/pricing/. Those two behave differently. Twelve of the 31 were not findings at all, they were my own normalisation showing up in my own results, and I was most of the way to writing them up.
+
+Thirty-one would have been the better headline. It would also have been a number my tooling invented rather than one the web produced, which is the exact failure I spend most of this site complaining about when vendors do it. I caught it because two of the moves looked too convenient.
+
+If you run any automated check over your own work, that is the failure mode to watch. Not the tool being wrong. The tool being wrong in the direction that makes your story better.
+
+That is the week.
+
+If a weekly email is not what you wanted, the unsubscribe link is at the bottom and it works.
+
+Mahitosh
+AI Vault
+https://www.aivaultblog.com
