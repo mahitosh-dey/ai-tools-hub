@@ -1,147 +1,200 @@
 ---
-title: "Nine AI Models Retired in 2026. GPT-5.5 Goes on Wednesday"
-seoTitle: "AI Model Retirements 2026: Dates and What Breaks"
+title: "79 AI Models Were Retired in 2026. Google Didn't Tell You When Yours Changed"
+seoTitle: "AI Model Retirements 2026: Every Date From All Three Vendors"
 date: "2026-10-12"
 updatedAt: "2026-12-23"
-excerpt: "GPT-5.5 retires from ChatGPT and Codex on 14 October but stays on the API. Six models already went this year. Here is every date and what quietly breaks."
+excerpt: "Seventy-nine models across 34 dates. OpenAI and Anthropic return an error when you call a dead model. Google quietly routes your request somewhere else and bills you for it."
 category: "Guides"
 tags:
   - "ai-tools"
   - "ai-coding"
   - "ai-comparison"
 coverImage: "/images/ai-model-retirements-2026-cover.webp"
-readTime: "5 min read"
+readTime: "10 min read"
 author: "Mahitosh Dey"
 faqs:
-  - q: "When does GPT-5.5 stop working?"
-    a: "14 October 2026. OpenAI's documentation says that on that date GPT-5.5 retires from ChatGPT, ChatGPT Work, and Codex on all plans. The same page adds that this retirement does not apply to the OpenAI API, so the model stays available to code while disappearing from the product. That split catches people out, because the same name behaves differently depending on where you call it from."
-  - q: "What replaces GPT-5.5?"
-    a: "OpenAI names GPT-6 Sol (gpt-6-sol) for Plus, Pro, Business, Enterprise and Edu, and GPT-6 Luna (gpt-6-luna) in the desktop app for Free and Go. For complex work it points at GPT-6.1 Sol (gpt-6.1-sol) where available. If you only ever pick a model from a dropdown, you will see the new name and carry on. The problem is everywhere you are not looking."
-  - q: "Where does a model retirement actually break things?"
-    a: "In the places that run without you. OpenAI lists workspace defaults, saved model settings, managed configurations, custom agents, scheduled tasks and scripts as things to update. A chat window shows you a new name. A scheduled task pinned to a retired model just fails, usually at the moment you were relying on it."
-  - q: "Which AI models were retired in 2026?"
-    a: "Nine, across six separate dates, before GPT-5.5 makes it ten. Anthropic retired Claude 3.5 Haiku and Claude Sonnet 3.7 on 19 February, Claude Haiku 3 on 20 April, Claude Opus 4 and Claude Sonnet 4 on 15 June, and Claude Opus 4.1 on 5 August. OpenAI retired gpt-5.4 and gpt-5.4-mini from Codex on 31 August and GPT-5.3-Codex-Spark on 14 September. GPT-5.5 goes on 14 October and Claude Sonnet 4.5 on 30 November."
-  - q: "How much notice do AI companies give before retiring a model?"
-    a: "It varies, and only one of them publishes a commitment. Anthropic's deprecation page states it provides at least 60 days' notice before model retirement for publicly released models, and backs that with a full lifecycle table showing every model's status and retirement date. OpenAI publishes retirement dates in its documentation without a stated minimum notice period."
-  - q: "How do I find out if I am still using a retired model?"
-    a: "On Anthropic, go to the Usage page in the Claude Console, click Export, and read the CSV. It breaks usage down by API key and model, so you can see exactly where an old model is still being called. For other providers, search your own code and configuration for hardcoded model strings. The ones that bite are rarely in the file you remember writing."
+  - q: "How many AI models were retired in 2026?"
+    a: "Seventy-nine, across 34 separate shutdown dates, counting only models named by OpenAI, Anthropic and Google and collapsing each alias and its dated snapshot into one model. OpenAI accounts for 53 of them across 13 dates, Google for 18 Gemini-named models across 15 dates, and Anthropic for 8 across 6 dates. Add Imagen, Veo, Lyria and the retired embedding models and the figure reaches 88."
+  - q: "What happens when you call a retired AI model?"
+    a: "It depends on the vendor, and the difference matters more than the dates. Anthropic's Messages API returns a 404 not_found_error. OpenAI returns an error. Google, for most deprecated Gemini models, does not error at all. It routes your request to a replacement model and bills you at the replacement's rate. Your code keeps working and your outputs change without warning."
+  - q: "Which AI company gives the most notice before retiring a model?"
+    a: "OpenAI, by its published policy and by its actual record. It commits to at least six months for generally available models and its median gap between announcement and shutdown in 2026 was 183 days. Anthropic commits to at least 60 days and delivered a median of 62. Google publishes no general notice period for stable models and describes its listed shutdown dates as the earliest possible dates rather than firm ones."
+  - q: "Does Anthropic really give 60 days notice?"
+    a: "Yes, and almost never more. Seven of its eight 2026 retirements landed within two days of the 60 day floor. Claude Haiku 3 got exactly 60 days and Claude Opus 4.5 is scheduled for exactly 60. Only Claude Sonnet 3.7 got meaningfully longer at 114 days. The stated minimum is not a floor in practice, it is the schedule."
+  - q: "What replaced GPT-5 after the December 2026 retirement?"
+    a: "OpenAI's deprecations page names gpt-6.2-sol for gpt-5, o3 and o3-pro, gpt-6.1-terra for gpt-5-mini, and gpt-6-luna for gpt-5-nano. For gpt-5-pro and o3-pro it specifies gpt-6.2-sol with reasoning.mode set to pro in the Responses API, so the replacement is a parameter change and not only a string swap."
+  - q: "Is GPT-4o being retired?"
+    a: "Yes. OpenAI lists gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20, gpt-4o-mini, gpt-4.1 and gpt-4.1-mini for shutdown on 14 January 2027, with gpt-6-luna as the replacement for all of them. Notice was given on 14 October 2026. This is the single most widely deployed model family on the 2027 calendar and it is roughly three weeks away as this is written."
+  - q: "Did GPT-5.5 really retire from ChatGPT on 14 October 2026?"
+    a: "Yes, from ChatGPT, ChatGPT Work and Codex on all plans, while staying available in the API. It does not appear on OpenAI's API deprecations page, and that is by design rather than a contradiction. That page states that a retirement notice covering only ChatGPT or Codex does not set an API shutdown date, so product-only retirements are tracked elsewhere."
+  - q: "How do I find out if I am still calling a retired model?"
+    a: "On Anthropic, open the Usage page in the Claude Console, click Export, and read the CSV, which breaks usage down by API key and model. For OpenAI and Google there is no equivalent one click audit, so you are searching your own code and configuration for hardcoded model strings. On Google you should also diff your outputs, because a rerouted model returns 200 and will not show up as an error anywhere."
 ---
 
-On Wednesday, GPT-5.5 stops working in ChatGPT.
+On 1 December, Google stopped serving Gemini 2.5 Flash. Nobody's code broke.
 
-Not everywhere. OpenAI's own documentation is specific about this in a way that is easy to misread:
+That is not the happy ending it sounds like.
 
-> On October 14, 2026, GPT-5.5 will retire from ChatGPT, ChatGPT Work, and Codex on all plans.
+Anthropic retires a model and the Messages API returns a 404. OpenAI retires a model and you get an error. Google retires a model and your request quietly goes somewhere else:
 
-and then, two lines later:
+> `gemini-2.5-flash` is deprecated and is no longer available to select in Google AI Studio. API requests to `gemini-2.5-flash` automatically route to the replacement model, `gemini-3.5-flash-lite`.
 
-> This retirement does not apply to the OpenAI API.
+Your call still returns 200. The text that comes back was written by a different model, with different behaviour, different latency and different pricing. If you were not watching the billing line or diffing your outputs, the first you hear about it is a user telling you the tone changed.
 
-So the same model name keeps working in your code and stops working in the product. If you have been testing against the API and assuming the app behaves the same way, Wednesday is the day those two stop agreeing.
+A 404 ruins your afternoon. A silent substitution gives you a bug you cannot find.
 
-Nine models have already been retired this year across these two companies, on six separate dates. GPT-5.5 makes ten. I have yet to meet anyone who noticed more than one of them.
+## The retirement you cannot see
 
-## Every model retirement in 2026
+Google documents the rerouting plainly, which is to its credit. It is just that almost nobody reads a deprecation table row by row, and the behaviour is specified per row.
 
-Both of these came from the vendors' own deprecation pages, read on 12 October 2026.
+These Gemini models do not fail when you call them. They answer as something else.
 
-| Date | Model | Vendor |
+| Model you call | What answers instead | From |
 |---|---|---|
-| 19 February | claude-3-5-haiku, claude-3-7-sonnet | Anthropic |
-| 20 April | claude-3-haiku | Anthropic |
-| 15 June | claude-opus-4, claude-sonnet-4 | Anthropic |
-| 5 August | claude-opus-4-1 | Anthropic |
-| 31 August | gpt-5.4, gpt-5.4-mini (Codex) | OpenAI |
-| 14 September | GPT-5.3-Codex-Spark | OpenAI |
-| **14 October** | **GPT-5.5** (not the API) | OpenAI |
-| 30 November | claude-sonnet-4-5 | Anthropic |
+| `gemini-2.5-flash` | `gemini-3.5-flash-lite` | 1 December 2026 |
+| `gemini-2.5-pro` | `gemini-3.8-flash` | 1 December 2026 |
+| `gemini-omni-1.1-flash` | `gemini-omni-1.2-flash` | 10 December 2026 |
+| `gemini-4-argon` | `gemini-4-carbon` | 15 December 2026 |
+| `gemini-embedding-2-preview` | `gemini-embedding-2` | 6 November 2026 |
+| `gemini-3.7-flash` | `gemini-3.8-flash` | endpoint stays open |
 
-Eight dates, nine models already gone and two retirements that were still ahead of you when this was written. Claude Sonnet 4.5 went on 30 November, which was also the day Mozilla Solo deleted every website it hosted. Both happened. November was a bad month for things people assumed would still be there.
+On that last one Google is explicit that the endpoint "is not shutting down and automatically routes API requests to `gemini-3.8-flash`". The model ID outlives the model.
 
-**This table is out of date and a full rewrite is in progress.** Re-checking OpenAI's deprecations page on 23 December 2026 turned up a great deal that is not recorded below, including the retirement of GPT-5, GPT-5 mini, GPT-5 nano, GPT-5 Pro, o3 and o3-pro on 11 December 2026. Treat the table above as a record of what was known on 12 October, not as a current list.
+Then, on the same page, the opposite behaviour. Lyria was "shut down on December 15, 2026, with no automatic rerouting", and Google's changelog confirms that "REST calls to `lyria-realtime-exp` return HTTP `4xx` errors".
 
-## Where this actually hurts
+So Google does both things, and the only way to know which one applies to you is to find your model's row. There is no general rule to memorise. I went looking for one and there isn't.
 
-Nobody loses a weekend because a dropdown changed. The damage is in the places that run without you watching.
+I checked the three pages currently ranking for this topic. One of them covers the rerouting. One says nothing about it. The third states flatly that once a model is retired "the endpoint is gone and requests fail", which is simply wrong for most of Gemini, and wrong in the direction that gets someone hurt.
 
-OpenAI's migration note lists exactly where to look, and the list is worth reading slowly:
+## Seventy-nine models, thirty-four dates
 
-> workspace defaults, saved model settings, managed configurations, custom agents, scheduled tasks, and scripts
+This post used to say nine. That was wrong by a factor of nearly nine, and I will come back to how.
 
-Read that as a hierarchy of how late you find out.
+Counting distinct models from each vendor's own deprecation page, treating an alias and its dated snapshot as one model, so `gpt-5` and `gpt-5-2025-08-07` count once:
 
-**A chat window** tells you immediately. The model picker shows a new name, you shrug, you carry on.
+| Vendor | Shutdown dates in 2026 | Distinct models |
+|---|---|---|
+| OpenAI | 13 | 53 |
+| Google, Gemini-named only | 15 | 18 |
+| Anthropic | 6 | 8 |
+| **Total** | **34** | **79** |
 
-**A saved setting** tells you the next time you open that thing, which might be a month.
+Counting is a choice, so here is mine. Aliases and snapshots collapse into one. Features do not count, so the Assistants API, Agent Builder, the Evals API and `/v1/prompts` are excluded even though losing them hurts more than losing most models. Google's Imagen, Veo, Lyria and embedding retirements are excluded from the 18 because they are not Gemini, which is the only reason the Google column looks small. Put those nine back and the year's total is 88.
 
-**A scheduled task** tells you nothing. It runs at 6am, fails, and sits there failing until somebody notices the report stopped arriving. If you built something clever with a pinned model six months ago, that is the thing that breaks, and it breaks quietly.
+If you are trying to work out whether a specific tool you rely on is still alive, that is a different question and I keep [a separate running list of shutdowns](/blog/what-happened-to-ai-tools) for it. This page is about model IDs, not companies.
 
-**A script in someone else's repository** may never tell you at all.
+The heaviest single day was 23 October, when OpenAI shut down eleven models including `gpt-3.5-turbo`, `gpt-4`, `gpt-4-turbo`, `o1`, `o1-pro`, `o3-mini`, `o4-mini` and `gpt-image-1`. The most consequential was 11 December, three weeks ago, which took `gpt-5`, `gpt-5-mini`, `gpt-5-nano`, `gpt-5-pro`, `o3` and `o3-pro`.
 
-The asymmetry is the point. The cost of a retirement is not proportional to how much you used the model. It is proportional to how automated your use of it was.
+If you pinned to any of those six, the replacements are `gpt-6.2-sol` for `gpt-5`, `o3` and `o3-pro`, `gpt-6.1-terra` for `gpt-5-mini`, and `gpt-6-luna` for `gpt-5-nano`. For `gpt-5-pro` and `o3-pro` the documented replacement is `gpt-6.2-sol` with `reasoning.mode` set to `pro` in the Responses API, so that migration is a parameter change and not a string swap. People miss that and conclude the new model is worse at reasoning.
 
-## What to replace GPT-5.5 with
+## Who actually honours their own notice period
 
-OpenAI's recommendations, verbatim from their docs:
+Here is the part I could not find anywhere else, so I did the arithmetic myself. Both OpenAI and Anthropic publish the announcement date next to the shutdown date. Subtracting one from the other tells you whether the stated policy is a commitment or a formality.
 
-| Your plan | Replacement |
-|---|---|
-| Plus, Pro, Business, Enterprise, Edu | GPT-6 Sol (`gpt-6-sol`) |
-| Free and Go | GPT-6 Luna (`gpt-6-luna`), desktop app |
-| Complex work, where available | GPT-6.1 Sol (`gpt-6.1-sol`) |
+Anthropic's page says: "For publicly released models, Anthropic gives at least 60 days' notice before retirement."
 
-If you are on a paid plan and doing anything involved, the docs point at GPT-6.1 Sol rather than GPT-6 Sol, which is the kind of detail that only appears if you read past the headline replacement.
+| Model | Deprecated | Retired | Days |
+|---|---|---|---|
+| `claude-3-7-sonnet` | 28 Oct 2025 | 19 Feb 2026 | 114 |
+| `claude-3-5-haiku` | 19 Dec 2025 | 19 Feb 2026 | 62 |
+| `claude-3-haiku` | 19 Feb 2026 | 20 Apr 2026 | **60** |
+| `claude-opus-4` | 14 Apr 2026 | 15 Jun 2026 | 62 |
+| `claude-sonnet-4` | 14 Apr 2026 | 15 Jun 2026 | 62 |
+| `claude-opus-4-1` | 5 Jun 2026 | 5 Aug 2026 | 61 |
+| `claude-sonnet-4-5` | 30 Sep 2026 | 30 Nov 2026 | 61 |
+| `claude-opus-4-5` | 23 Nov 2026 | 22 Jan 2027 | **60** |
 
-## The difference between the two companies is larger than it looks
+Seven of eight landed within two days of the floor. Two landed exactly on it. The median is 62 days.
 
-This is the part I did not expect to find, and it changes how I would plan around either vendor.
+Anthropic's minimum is not a floor. It is the schedule. The policy reads as a promise and functions as a countdown.
 
-**Anthropic publishes a lifecycle.** Every model carries one of four states: Active, Legacy, Deprecated, Retired. The deprecation page lists every model, its current state, the date it was deprecated and its retirement date, including models that have not been deprecated yet, where the entry reads "not sooner than" a given date.
+OpenAI's policy is tiered and longer. Its page commits to "Generally available models: At least 6 months", "Specialized variants of generally available models and image generation models: At least 3 months", and warns that preview models "may be retired with much shorter notice, such as 2 weeks".
 
-They also commit to a minimum:
+Its 2026 record against that, measured the same way:
 
-> Anthropic notifies customers with active deployments for models with upcoming retirements, providing at least 60 days' notice before model retirement for publicly released models.
+- 11 December, the GPT-5 family and o3: **183 days**
+- 23 October, the eleven model cull: **184 days**
+- 1 December, the image models: **182 days**
+- 24 September, Sora 2: **184 days**
+- 26 March, `gpt-4-0314`: **181 days**
 
-And they tell you how to audit yourself. Go to the Usage page in the Claude Console, click Export, and the CSV shows usage broken down by API key and model. That is a direct answer to "am I still calling something that is about to die", which is the only question that matters here.
+Median across all sixteen 2026 shutdown dates: **183 days.** Six months, almost to the day, over and over.
 
-They have also committed to preserving the weights of retired models, with a public note on why retirement carries real costs for researchers and for anyone who valued a specific model.
+There is one glaring exception and I am not going to bury it. `gpt-5.4-cyber` was announced on 11 September and shut down on 1 October. **Twenty days.** Its name carries no preview label, so the two week preview tier does not obviously cover it. OpenAI's policy opens with "Unless safety or compliance concerns require a faster timeline", and a model built for cyber work is precisely where you would expect that clause to be used. I think that is what happened. It is still the shortest notice any major vendor gave all year, and it shows the carve out is real rather than decorative.
 
-**OpenAI publishes dates.** The retirement dates are in the documentation, clearly, with replacements named. What is not there is a stated minimum notice period or a single table showing the lifecycle state of everything at once.
+One smaller wrinkle, since I claimed to have checked: `codex-mini-latest` got 87 days against a three month tier, which is five days short if you count three calendar months from the announcement. That is close enough that the difference is calendar arithmetic rather than policy, but I would rather state it than have someone else find it.
 
-Neither approach is wrong. But if you are deciding where to build something that has to keep running unattended, "at least 60 days and here is a CSV of your exposure" is a materially different proposition from "check the docs".
+Google publishes no general notice period for stable models at all. Its page says the listed dates "indicate the earliest possible dates on which a model might be retired" and that it "will communicate the exact shutdown date to users with advance notice", with no figure attached. The only numbers it gives are two weeks for preview models and two weeks before the model behind a `latest` alias changes underneath you.
 
-## What to actually do this week
+So the ranking on paper is OpenAI, then Anthropic, then Google. The ranking in practice is the same. That is the opposite of what this post said for two months, and I will get to that.
 
-**If you use ChatGPT casually:** nothing. You will see a different name on Wednesday.
+## Three vendors, three ways to fail
 
-**If you have a saved default or a workspace setting:** change it now rather than Wednesday. There is no benefit to waiting and the change takes seconds.
+Strip out the dates and the real difference is what your code sees at 3am.
 
-**If you have anything scheduled, automated, or in a script:** this is your week. Search your own configuration for the string `gpt-5.5` and anywhere a model is named. The ones that catch people are custom agents set up months ago and scheduled tasks that have been quietly working ever since.
+**Anthropic.** A clean break. The documentation states that after retirement "the Messages API returns a 404 `not_found_error`". Your monitoring catches it in minutes because a 404 is an event.
 
-**If you build on Anthropic:** run the usage export. Console, Usage, Export, read the CSV. Claude Sonnet 4.5 retires on 30 November and you have the tooling to find out in two minutes whether that affects you.
+**OpenAI.** Also an error. Models disappear from `/v1/models` and calls fail. Loud, and loud is good.
 
-**If you are choosing a provider for something long-lived:** read their deprecation policy before their benchmark scores. One of these companies will tell you 60 days ahead and show you your own exposure. That is worth more than a few points on an evaluation.
+**Google.** Usually a 200 with different content. Occasionally a `4xx`. You find out which by reading the row.
 
-## Why this keeps happening
+I would rather be broken than silently redirected, and I have argued the same thing about [whether a dead tool is really dead](/blog/is-this-ai-tool-dead). soloist.ai still answers 200 today, weeks after [Mozilla Solo deleted every site it hosted](/blog/mozilla-solo-shutting-down). Its status code is useless. But the page it serves says "Solo has shut down", so the truth is one glance away. A Gemini endpoint that is no longer Gemini 2.5 Flash returns 200 and says nothing at all, then bills you at the new model's rate. The status code lies and so does the body.
 
-Anthropic is unusually direct about the reason, which I appreciated:
+## What is already scheduled
 
-> Anthropic currently deprecates and retires models to ensure capacity for new model releases.
+The 2027 calendar is published and one date on it matters far more than the rest.
 
-That is the whole thing. GPUs are finite, every serving model occupies some, and a new release needs that capacity to come from somewhere. The same page acknowledges the cost: users who valued a specific model have to migrate, researchers lose access for comparative work, and there are safety and model welfare risks in retirement.
+| Date | What goes | Replacement |
+|---|---|---|
+| 6 Jan 2027 | `tts-1`, `tts-1-hd`, `gpt-4o-mini-tts` | `gpt-realtime-2.1-mini` |
+| **14 Jan 2027** | **`gpt-4o`, `gpt-4o-mini`, `gpt-4.1`, `gpt-4.1-mini`** | **`gpt-6-luna`** |
+| 20 Jan 2027 | `gpt-realtime`, `gpt-audio` and the 4o audio family | `gpt-realtime-2.1`, `gpt-audio-1.5` |
+| **22 Jan 2027** | **`claude-opus-4-5-20251101`** | not named on the page |
+| 30 Jan 2027 | three Gemini TTS preview models | not named |
+| 1 Feb 2027 | `gpt-5.5-cyber-preview` | "the most capable cyber model available to you" |
+| 10 Feb 2027 | `gpt-image-2` | `gpt-image-2.6-sunburst` or `-flare` |
+| 26 Feb 2027 | `whisper-1`, the 4o transcribe family | `gpt-live-transcribe` or `gpt-transcribe` |
+| 15 Mar 2027 | `gemini-2.5-flash-image` | not named |
+| 1 Apr 2027 | `gpt-5.3-codex`, `gpt-5.4-nano`, `gpt-5.1` | `gpt-6.2-sol`, `gpt-6-luna` |
+| 7 May 2027 | `gemini-3.1-flash-lite` | not named |
+| 1 Jun 2027 | `gpt-realtime-2`, `gpt-live-1` | `gpt-realtime-2.1`, `gpt-live-1.1` |
 
-It is a capacity decision, not a product one, which is why it will keep happening regardless of how much people liked the model.
+The one to act on is 14 January. `gpt-4o` and `gpt-4.1` are still sitting in an enormous amount of production code, in tutorials written last year, in Stack Overflow answers, and in the default settings of tools whose authors have moved on. Notice went out on 14 October. That leaves about three weeks from today.
 
-The practical consequence for anyone building on these tools is simple and slightly uncomfortable. **A model is not a dependency you pin once.** It is closer to a hosted service with an end date you were told about in a document you did not read.
+Anthropic's 22 January entry has a trap in it. The page lists the dated ID `claude-opus-4-5-20251101`, and notes that the retirement "includes `claude-opus-4-5`, the same model's ID without a date". If you searched your codebase for the dated string you would conclude you were safe.
+
+## What to actually do
+
+Audit, then fix, then pin deliberately.
+
+On Anthropic the audit is three clicks: Usage page in the Claude Console, Export, read the CSV. It breaks usage down by API key and model, which means it finds the service you forgot about.
+
+On OpenAI and Google there is no equivalent. You are grepping your own repositories for model strings, and the ones that bite are never in the file you remember writing. Check workspace defaults, saved model settings, managed configurations, custom agents, scheduled tasks and any script that runs without a human watching. A chat window shows you a new model name and you carry on. A cron job pinned to a dead model fails at 4am on the day you needed its output.
+
+On Google, add one more step: diff your outputs. Rerouting means no error will ever appear in your logs. If your evaluation suite scores suddenly moved in late November or early December and you blamed your own prompt changes, check whether you were calling 2.5 Flash or 2.5 Pro.
+
+And when you pin, pin to a dated snapshot rather than an alias, then put the retirement date in your calendar on the day you pin. An alias gives you two weeks of notice before it changes meaning. A dated snapshot gives you the vendor's full notice period. The cost is that you have to do the migration yourself instead of having it done to you, which is the entire point.
+
+## Two things I got wrong
+
+This post launched on 12 October saying nine models had been retired in 2026. The real figure is 79, or 88 if you count Google's non-Gemini models. I had counted only the retirements I had personally noticed, which were the Claude ones and the GPT ones that made the news, and I wrote the number as though it were the result of a count rather than the result of my attention. It also missed `claude-3-opus`, retired on 5 January, which was on Anthropic's page the whole time.
+
+The second error is worse because it was an argument rather than a number. This post said that "only one of them publishes a commitment", that Anthropic's 60 day guarantee stood alone, and that OpenAI "publishes retirement dates in its documentation without a stated minimum notice period". Every part of that is false. OpenAI publishes a tiered policy committing to six months for generally available models, and its median delivery in 2026 was 183 days. Anthropic publishes 60 days and delivers 60 days. I had praised the vendor with the shorter commitment for having a commitment at all, because I found its page first and stopped looking.
+
+The thing that makes this a useful mistake rather than just an embarrassing one is that the arithmetic was sitting in public on both pages for the whole two months. Announcement date, shutdown date, subtract. Nobody needed access to anything. I just had not done it, and neither, as far as I can tell, has anyone else writing about this.
+
+One claim from the original I am keeping. GPT-5.5 did leave ChatGPT, ChatGPT Work and Codex on 14 October 2026 while remaining in the API. It does not appear on OpenAI's API deprecations page, which I briefly took as a reason to doubt it. It is not a contradiction. That page says a retirement notice covering only ChatGPT or Codex "doesn't set an API shutdown date", so a product-only retirement was never going to be listed there. The original post was right and my doubt was the error.
 
 ## Sourcing
 
-Every date and quotation here came from the vendor's own deprecation documentation, read on 12 October 2026 from India on desktop.
+Everything above comes from three vendor pages, all read on 23 December 2026.
 
-**OpenAI:** the GPT-5.5 retirement date and the wording that it does not apply to the API, the GPT-6 Sol, GPT-6 Luna and GPT-6.1 Sol replacements, the list of places to update, and the 31 August and 14 September retirements.
+OpenAI's deprecations page has moved to `developers.openai.com/api/docs/deprecations` from its old `platform.openai.com` address, which now redirects. It is around 73,000 characters and worth reading in full, because the structure buries things: past shutdowns, upcoming shutdowns, feature deprecations and the notice period policy are four separate sections.
 
-**Anthropic:** the full model status table, the 60 days notice commitment, the four lifecycle states, the Console usage export instructions, the capacity explanation, and all six Claude retirement dates including Claude Sonnet 4.5 on 30 November.
+Anthropic's is at `platform.claude.com/en/docs/about-claude/model-deprecations` and is the clearest of the three. Twenty-seven rows, every model's state, deprecation date and retirement date in one table, plus forward looking "not sooner than" dates for models that are still active.
 
-Retirement dates move occasionally, usually later rather than earlier. If you are reading this after 14 October, the table above is a record of what was announced rather than a forecast, and the vendor pages are the place to check.
+Google's has moved from `ai.google.dev/gemini-api/docs/deprecations` to `aistudio.google.com/docs/deprecations`. The rerouting behaviour is specified per row rather than stated once, so a skim will miss it.
 
-This sits alongside [what happened to these AI tools](/blog/what-happened-to-ai-tools), which tracks whole products rather than models, and [what the word free now means](/blog/what-free-means-ai-tools), which covers the other way access disappears without the product doing so.
+All three move, and not only their contents. Two of the three changed address this year, which is its own quiet way of breaking things, and I have been [tracking how often these vendor pages get edited](/blog/ai-pricing-page-changes-audit) for a while now.
+
+The counts here are as of 23 December 2026 and I will not pretend they are still exact a month from now.

@@ -349,22 +349,31 @@ Abstract mode. Three lanes, three outcomes: passes through, blocked but
 alive, actually dead. That is the article. Counted the groups before
 writing the prompt this time.
 
-**Nine AI Models Retired in 2026** — `ai-model-retirements-2026-cover.webp`
+**79 AI Models Were Retired in 2026** — `ai-model-retirements-2026-cover.webp`
+REPLACEMENT NEEDED, 23 December 2026. The post was rewritten and the old
+art is now wrong: it showed exactly nine extinguished cores, and the
+headline figure is 79. A reader who counts finds nine. Regenerate before
+or soon after this version ships.
 ```
 Cinematic 16:9 blog cover, near-black background, deep navy and black,
-a long horizontal timeline rail of glowing cyan light receding into dark
-haze, nine translucent glass model cores spaced along it already dark and
-extinguished with faint smoke still rising from them, one core near the
-right end still glowing bright violet but visibly cracking with its light
-leaking out, two more further right still intact and dim waiting their
-turn, thin wireframe connection lines running from the dead cores and
-terminating in nothing, floating light particles, volumetric haze, soft
-rim lighting, high contrast, photoreal 3D render, no text, no letters,
-no words, no numbers, no logos, no watermarks
+a dense field of dozens of small translucent glass model cores receding
+into dark haze, most of them already dark and burnt out, scattered
+irregularly rather than in a neat row so they cannot be counted, a few
+still glowing faint violet in the mid distance, one core in the centre
+foreground glowing bright cyan and apparently whole but with a second
+ghosted duplicate core overlapping it slightly offset, as though it has
+been quietly swapped for something else, thin wireframe connection lines
+running into the core and continuing out the far side unbroken, floating
+light particles, volumetric haze, soft rim lighting, high contrast,
+shallow depth of field, photoreal 3D render, no text, no letters, no
+words, no numbers, no logos, no watermarks
 ```
-Abstract mode. Reads left to right as a timeline: nine already gone, one
-cracking now, two waiting. "No numbers" kept in the negative prompt since
-a counted row invites labelling.
+Abstract mode. The centre core carries the whole argument: the connection
+survives, the model underneath has been substituted. Scattered rather
+than rowed, deliberately, so nobody can count them and catch a wrong
+number a second time. Check the crop band: the overlapping centre core
+must sit inside the middle 68% of height, since that is all that survives
+at the 2.6:1 render.
 
 **Twelve AI Tools Say Free** — `what-free-means-ai-tools-cover.webp`
 ```
