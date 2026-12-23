@@ -2,7 +2,7 @@
 title: "How to Check Whether an AI Tool Is Dead, in 60 Seconds"
 seoTitle: "Is This AI Tool Dead? How to Check It Yourself"
 date: "2026-10-15"
-updatedAt: "2026-10-15"
+updatedAt: "2026-12-23"
 excerpt: "A 403 is a bot wall. A 451 is a geo-block. A timeout is a network. Only one result actually means dead, and the lazy version of the command hides it."
 category: "Guides"
 tags:
@@ -10,7 +10,7 @@ tags:
   - "ai-comparison"
   - "free-ai-tools"
 coverImage: "/images/is-this-ai-tool-dead-cover.webp"
-readTime: "9 min read"
+readTime: "6 min read"
 author: "Mahitosh Dey"
 faqs:
   - q: "How can I tell if an AI tool has shut down?"
@@ -90,7 +90,7 @@ All checked on 15 October 2026.
 | **SERVFAIL**, no NS | tome.com, replicastudios.com | dead. Registration lapsed or broken |
 | **NOERROR**, no A | play.ht | alive, owned, no website |
 | **200** to a new brand | windsurf.com goes to devin.ai/desktop | acquired or renamed |
-| **200** | soloist.ai | running, but read the page, it carries a closing notice |
+| **200** | soloist.ai | **shut down 30 Nov 2026**. Still answers 200, still serves a tombstone |
 | **402** | lovo.ai | Payment Required. Billing suspension. LOVO filed Chapter 7 |
 | **403** | gamma.app | bot wall. Running fine in a browser |
 | **451** | capcut.com | Unavailable For Legal Reasons. Geo-block |
@@ -112,7 +112,13 @@ Companies do not maintain their own obituary pages.
 
 Cision's 2024 notice announcing the end of Connectively was still up and still read as current after the service had been bought and relaunched. If I had read the page and stopped there, I would have been wrong in exactly the way the page invited.
 
-The reverse trap exists too. A product can have a cheerful homepage and a shutdown notice two clicks away. soloist.ai returns 200 and looks alive, and its own support pages say it ceases operations on 30 November 2026 and deletes every site. I wrote that one up separately, because the export it offers you does not contain [what you would assume it contains](/blog/mozilla-solo-shutting-down).
+The reverse trap exists too, and soloist.ai has now demonstrated both halves of it.
+
+When this was written, soloist.ai returned 200 and looked alive, while its own support pages said it would cease operations on 30 November 2026 and delete every site. A cheerful homepage with a shutdown notice two clicks away.
+
+Re-checked on 23 December 2026, it still returns **200**. The product is dead. The page now reads "Solo has shut down" and says all websites, accounts and data have been deleted and cannot be recovered. The domain resolves, the server answers, the status code is the same as a healthy site, and there is nothing behind it.
+
+That is the single best argument for this whole method. A 200 told you nothing before the shutdown and it tells you nothing after it. Only the page tells you. The full account is in [the Solo post](/blog/mozilla-solo-shutting-down).
 
 **Read the live domain. Then read the live pages. Announcements are evidence of what someone intended on the day they wrote it.**
 
