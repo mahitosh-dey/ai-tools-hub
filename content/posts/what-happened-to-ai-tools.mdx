@@ -2,7 +2,7 @@
 title: "What Happened to These AI Tools: Dead, Renamed, and Still Alive"
 seoTitle: "AI Tools That Shut Down or Are Closing (2026)"
 date: "2026-08-26"
-updatedAt: "2026-12-23"
+updatedAt: "2026-12-24"
 excerpt: "Two AI tools close within eight weeks and are still running today. Four others have no working product. Every entry carries the date I checked it."
 category: "Guides"
 tags:
@@ -48,7 +48,7 @@ This section used to be the only part of this page that could still save you any
 | Tool | Date given | Status on 23 December 2026 | Anything left to do |
 |---|---|---|---|
 | **Mozilla Solo** (soloist.ai) | **30 November 2026** | **closed, confirmed on its own page** | move a Solo-bought domain, while the inbox is read |
-| **GPT-5.5 in Codex** | **14 October 2026** | **not confirmable from OpenAI's own deprecations page** | nothing, if you already moved to GPT-6 |
+| **GPT-5.5 in Codex** | **14 October 2026** | **withdrawn, and correctly absent from the API deprecations page** | nothing, if you already moved to GPT-6 |
 
 **Mozilla Solo** shut down on the announced date. soloist.ai now serves a single notice page headed "Solo has shut down", which says:
 
@@ -56,7 +56,17 @@ This section used to be the only part of this page that could still save you any
 
 One thing survives. Domains bought through Solo can still be moved by emailing your Name.com Account Code to support@soloist.ai. No deadline is published, but the page says that inbox will be monitored less often over time. That is a window closing without a date on it, and a domain is the one item on this page that cannot be rebuilt. I wrote up what happened, and what is still possible, in [the Solo post](/blog/mozilla-solo-shutting-down).
 
-**GPT-5.5** is the honest loose end here. This page said it left ChatGPT, ChatGPT Work and Codex on 14 October 2026. Re-checking on 23 December, OpenAI's deprecations page carries no GPT-5.5 retirement for ChatGPT and no 14 October date for it, and states that retirement notices covering only ChatGPT or Codex do not appear there. So I cannot confirm this one from the vendor's own page any more. I am not deleting the claim, because it may well have happened where that page does not track it. I am labelling it unconfirmed rather than leaving it looking checked.
+**GPT-5.5** needed a second look, and the second look reversed my first one. On 23 December I checked OpenAI's API deprecations page, found no GPT-5.5 retirement and no 14 October date on it, and labelled this row unconfirmed. That was the wrong conclusion from a correct observation.
+
+The row is absent from that page because that page does not cover product retirements, and it says so directly:
+
+> A retirement notice that covers only ChatGPT or Codex doesn't set an API shutdown date.
+
+GPT-5.5 left ChatGPT, ChatGPT Work and Codex on all plans on 14 October 2026 while remaining available in the API. A retirement with that exact shape is the one kind the deprecations page is built to exclude. I had treated its absence as evidence against the claim when the page itself explains the absence.
+
+The original announcement was a changelog entry dated 14 September 2026, which OpenAI's help centre article for it now returns a 404 for, so I cannot re-read the primary source. Two independent outlets reporting at the time give the same date and the same scope, including the detail that the API was unaffected. That is secondary sourcing and I am labelling it as such rather than upgrading it to first-party.
+
+So: the claim stands, the date stands, and the thing that needed correcting was my own reasoning about what a missing row means. A page that does not track something is not a page that contradicts it.
 
 **GPT-5.5** is not a product closing, it is a model being withdrawn, and the effect on anyone who pinned to it is the same. OpenAI's documentation gives 14 October 2026 as the date it leaves ChatGPT, ChatGPT Work and Codex on every plan. The replacements are the GPT-6 family. I checked this while correcting a pricing post that was still quoting GPT-5.6 Sol allowances, which is its own small lesson about how fast this moves.
 
