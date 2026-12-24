@@ -2,7 +2,7 @@
 title: "ElevenLabs Review 2026: Is It Still the Best AI Voice Generator?"
 seoTitle: "ElevenLabs Review 2026: Best AI Voice Generator?"
 date: "2026-06-30"
-updatedAt: "2026-10-15"
+updatedAt: "2026-12-24"
 excerpt: "What ElevenLabs actually does well, what the pricing adds up to, how it compares with Murf, Descript and OpenAI TTS, and who needs the paid tiers."
 category: "Reviews"
 tags:
@@ -11,22 +11,22 @@ tags:
   - "reviews"
   - "content-creation"
 coverImage: "/images/elevenlabs-review-2026-cover.webp"
-readTime: "14 min read"
+readTime: "18 min read"
 rating: 9
 author: "Mahitosh Dey"
 faqs:
   - q: "What is ElevenLabs?"
-    a: "ElevenLabs is an AI voice generator that converts text to speech using voices that sound convincingly human. It offers voice cloning from as little as one minute of audio, 29+ language support, and a library of over 3,000 community-submitted voices. It's used for podcasts, audiobooks, YouTube narration, game characters, and dubbing."
+    a: "ElevenLabs is an AI voice generator that converts text to speech using voices that sound convincingly human. It offers voice cloning from as little as one minute of audio, language support that runs from 29 to over 90 depending on which model you select, and a library of thousands of community-submitted voices. It's used for podcasts, audiobooks, YouTube narration, game characters, and dubbing."
   - q: "Is ElevenLabs free?"
     a: "Yes. The free tier gives you 10k credits per month, which is roughly 10 minutes of audio. You get access to pre-made voices and three custom voice slots. It's enough to test the quality and handle occasional short projects, but not enough for regular content production."
   - q: "How good is ElevenLabs voice cloning?"
-    a: "Instant voice cloning from a 1-minute audio sample produces convincing results for most uses. Professional voice cloning, which requires 30 or more minutes of clean audio, can be indistinguishable from the original speaker. Both are available on paid tiers starting with Creator at $22/month."
+    a: "Instant voice cloning from a 1-minute audio sample produces convincing results for most uses. Professional voice cloning, which requires 30 or more minutes of clean audio, can be indistinguishable from the original speaker. The two unlock at different prices, and this review had that wrong until 24 December 2026. Instant Voice Cloning starts at Starter, which is $6 a month. Professional Voice Cloning starts at Creator at $22. If all you want is to clone your own voice from a short sample, the entry price is $6 and not $22."
   - q: "Is ElevenLabs worth the price?"
     a: "For anyone producing regular audio content (podcasts, audiobooks, YouTube narration), yes. The Creator tier at $22/month gives 121k credits per month, roughly 100 minutes of audio. The quality difference over free TTS tools is large enough to justify it for professional use. If you only need occasional audio, the free tier may be enough."
   - q: "What languages does ElevenLabs support?"
-    a: "ElevenLabs supports 29 languages including English, Spanish, French, German, Italian, Portuguese, Polish, Chinese, Japanese, Korean, Arabic, and Hindi. The Multilingual v2 model handles cross-language generation and performs best for European languages."
+    a: "It depends entirely on which model you pick, and quoting one number for the product is how this review got it wrong. Read on 24 December 2026, ElevenLabs lists 90+ languages for Eleven v4 and v4 Turbo, 70+ for v3, 32 for Flash v2.5 and 29 for Multilingual v2. The 29 figure is real but it belongs to one older model. Multilingual v2 covers English, Spanish, French, German, Italian, Portuguese, Polish, Chinese, Japanese, Korean, Arabic and Hindi, and still performs best on European languages."
   - q: "What are the main ElevenLabs alternatives?"
-    a: "The closest live alternatives are Murf AI, Descript, and self-hosted Chatterbox. Check any list you read against reality first: Play.ht shut down on December 31, 2025 after Meta acqui-hired the team, and its domain now sits on Meta nameservers with no website behind it, while LOVO filed for Chapter 7 bankruptcy in May 2026. Both still appear in alternatives round-ups published this year. ElevenLabs generally produces more natural results than Murf or Descript but costs more. OpenAI's TTS API is cheaper for developers building apps but offers no voice cloning and fewer voice options."
+    a: "The closest live alternatives are Murf AI, Descript, and self-hosted Chatterbox. Check any list you read against reality first: Play.ht shut down on December 31, 2025 after Meta acqui-hired the team, and its domain now sits on Meta nameservers with no website behind it, while LOVO filed for Chapter 7 bankruptcy in May 2026. Both still appear in alternatives round-ups published this year. ElevenLabs generally produces more natural results than Murf or Descript but costs more. Two cautions as of 24 December 2026. OpenAI's TTS API is cheaper but tts-1, tts-1-hd and gpt-4o-mini-tts all shut down on 6 January 2027, and OpenAI's own documentation warns that the replacement cannot run on the same endpoint and that its speech \"may not match your text word for word\". Chatterbox is still MIT licensed and still works, but its README was updated on 4 November 2026 to say it is retired research and no longer maintained."
   - q: "Is it legal to clone someone's voice with ElevenLabs?"
     a: "Cloning your own voice or a voice you have explicit written permission to use is fine. Cloning a public figure or anyone who has not agreed, and using it for deceptive or commercial purposes, breaks ElevenLabs' terms of service and may break local laws (fraud, right of publicity, defamation). ElevenLabs requires an explicit consent verification for Professional voice cloning."
 ---
@@ -45,9 +45,9 @@ Before writing this I used ElevenLabs on the free tier for a week, then paid for
 
 I ran a 3-minute clean recording of my own voice through Instant Voice Cloning, then a 30-minute clean recording through Professional Voice Cloning to compare the two tiers.
 
-I also ran the same 500-word script through Murf AI, Descript Overdub, and the OpenAI TTS API, using each platform's closest equivalent voice, so the comparison later in this review is based on identical input rather than cherry-picked demos. The Chatterbox section further down is the exception: that one is built from the project's published specs and repository activity, not from my own audio test, and it says so.
+I also ran the same 500-word script through Murf AI, Descript's voice cloning (then called Overdub, now AI Speech), and the OpenAI TTS API, using each platform's closest equivalent voice, so the comparison later in this review is based on identical input rather than cherry-picked demos. The Chatterbox section further down is the exception: that one is built from the project's published specs and repository activity, not from my own audio test, and it says so.
 
-Prices, credit allowances, and voice model names in this review were re-verified against elevenlabs.io on 2026-09-14. Every tier price and credit allowance below held unchanged from the 2026-08-03 and 2026-07-29 checks. The credit rollover policy did not hold: this review had it backwards, and that is corrected below. Competitor availability was checked the same day by resolving each domain. ElevenLabs revises pricing periodically, so check elevenlabs.io for current numbers before subscribing.
+Prices, credit allowances, and voice model names in this review were re-verified against elevenlabs.io on 2026-12-24. Every tier price and credit allowance below held unchanged from the 2026-09-14, 2026-08-03 and 2026-07-29 checks, which is four checks across five months with no movement at all. Two things that were wrong were not prices. The tier at which Instant Voice Cloning unlocks was wrong, and the language count was quoted for the product when it belongs to a single model. Both are corrected below and in the questions above. Competitor availability was re-checked the same day by resolving each domain and reading each pricing page.
 
 ---
 
@@ -86,9 +86,11 @@ Verified against elevenlabs.io on 2026-09-14. Two things changed since this revi
 
 ElevenLabs renamed the unit from characters to **credits**, and rebalanced the allowances upward on several tiers. Creator went from 100,000 to 121k, Pro from 500,000 to 600k. Scale got cheaper, dropping from $330 to $299, while its allowance moved to 1.8M. Starter rose a dollar to $6. There is also a Business tier at $990 that did not exist in the earlier structure.
 
-Creator often runs a first-month discount, listed at 50 percent off at the time of writing, which brings the first payment to around $11.
+Those are the monthly-billed prices. Annual billing is a separate column this review had never mentioned, and on 24 December 2026 it is advertised as two months free: $60 a year for Starter, $220 for Creator, $990 for Pro, $2,990 for Scale and $9,900 for Business. That works out at roughly 16.7 percent off rather than a third off, so it is a real discount and a modest one.
 
-Unused credits do roll over, for up to two months. Your balance can reach at most three times your monthly quota, and that survives only while the subscription stays active and you have not downgraded or cancelled. Rollover does not apply to the Free plan, and pay-as-you-go top-up credits sit outside the cap entirely.
+Creator often runs a first-month discount. On 24 December 2026 the banner offered a first month at $1 for Starter and $11 for Creator, and dated itself as ending 12 January. I am recording the date rather than the offer, because a promotion quoted without an expiry becomes a false price the moment it lapses.
+
+Unused credits do roll over, for up to two months. The precise wording matters and this review had only half of it: credits roll over up to twice your monthly quota, and the resulting balance is capped at three times the quota. Both limits apply, and they survive only while the subscription stays active and you have not downgraded or cancelled. Rollover does not apply to the Free plan, and pay-as-you-go top-up credits sit outside the cap entirely.
 
 This review said the opposite until today. It read "unused credits do not roll over," which is wrong against both [elevenlabs.io/pricing](https://elevenlabs.io/pricing) and ElevenLabs' own help article on [how credit rollover works](https://help.elevenlabs.io/hc/en-us/articles/27561768104081-How-does-credit-rollover-work). My own [ElevenLabs alternatives](/blog/best-elevenlabs-alternatives) post had it right, so for a while these two pages contradicted each other about the same vendor's money. That is worse than either page being wrong alone, and it is fixed here rather than quietly.
 
@@ -204,29 +206,61 @@ I have left this section here rather than quietly deleting it, because Play.ht s
 
 ### ElevenLabs vs Chatterbox (self-hosted)
 
-**Chatterbox** is the option ElevenLabs comparisons skip, because nobody earns a commission recommending it. It is an open-source TTS model from Resemble AI under the MIT license, with zero-shot voice cloning and inline emotion tags. Reading the repository through the GitHub API on September 14, 2026: 26,407 stars, MIT licensed, not archived, with the most recent commit dated July 21, 2026. That commit date has not moved in eight weeks, so "actively maintained" is doing less work than it was when I first wrote it, though a mature model repository going quiet for two months is not the same signal as a hosted service going quiet. Most articles quoting star counts for it are working from numbers less than half that.
+**Chatterbox** is the option ElevenLabs comparisons skip, because nobody earns a commission recommending it. It is an open-source TTS model from Resemble AI under the MIT license, with zero-shot voice cloning and inline emotion tags.
+
+On 14 September 2026 I read the repository and reported 26,407 stars and a most recent commit of 21 July 2026, and noted that "actively maintained" was doing less work than it had been. That caution was right and understated. Re-reading on 24 December 2026, the README now opens with this:
+
+> As of August 2026, Chatterbox is retired research and is no longer maintained.
+
+It adds that Resemble "does not sell text-to-speech, voice cloning, or any other voice AI product", that the code "stays public as an archive under the MIT license, with no support, updates, or paid tier", and that the company now builds deepfake detection models instead.
+
+The date in that sentence is not the date it was written. I pulled the commit history: the notice was added on 4 November 2026, in a commit titled "Update README with new focus on deepfake detection". It backdates itself to August by three months. So the repository really did read as maintained when I checked it in September, and anyone who read it between August and November got the same impression I did.
+
+The current state is contradictory enough that flattening it into "Chatterbox is dead" would be its own error. GitHub's archive flag is not set. Stars are up to 29.2k from the 26,407 I recorded. There are 301 open issues. The same README that announces retirement calls Chatterbox Multilingual V3 the "Latest Release" and "the recommended multilingual model", and a few lines after saying there is no paid tier it links to "our competitively priced TTS service". Resemble's own page labels it a "Voice AI Research Archive" while still offering a free trial, managed hosting and enterprise support.
+
+What that means practically: the weights and the code are MIT and they still work. Nobody is improving them, nobody will fix a security issue, and no newer model is coming. That is a meaningfully different risk from a hosted service switching off, and it is not nothing either.
 
 Resemble published a blind listening study, run through Podonos, in which 65.3 percent of listeners preferred Chatterbox over ElevenLabs, against 24.5 percent for ElevenLabs and 10.2 percent neutral. Worth being clear about what that is: Resemble ran a study on Resemble's own model. It is a vendor result, not an independent benchmark, and I would treat the margin with suspicion while still taking the underlying point seriously, which is that the quality gap has narrowed a long way.
 
-The honest catch is that this is not a drop-in swap for a hosted subscription. You need a GPU, you need to set it up, and you own the reliability. What you get for that is no per-character cost and no vendor who can change pricing or shut down underneath you. Given the two shutdowns in this category, that second point is worth more than it was a year ago.
+The honest catch is that this is not a drop-in swap for a hosted subscription. You need a GPU, you need to set it up, and you own the reliability. What you get for that is no per-character cost and no vendor who can change pricing or shut down underneath you.
+
+That last point needs qualifying now rather than repeating. A vendor cannot switch off code you have already downloaded, which is exactly the protection the MIT license buys you. A vendor can stop writing it, and this one has. If you adopt Chatterbox today you are adopting a frozen model, and you should decide that deliberately instead of inheriting it.
 
 ### ElevenLabs vs Murf AI
 
 **Murf AI** (Creator $29/month, Business $99/month, or $19 and $66 if you pay annually) is aimed more at corporate voiceovers than creative content. Their studio is easy to use and their voices sound polished in a business-narration way. The catch: fewer natural conversational voices, and voice cloning is more limited than ElevenLabs. For explainer videos and internal training content, Murf is competent. For anything where you want the voice to sound like a person talking, ElevenLabs is a clear step up.
 
-A note on those Murf numbers, because I got them wrong here before. This review previously listed Murf at "$19 to $79/month". The $19 is the annual-billing rate printed as though it were the monthly one, and $79 did not match any tier. Murf's pricing page renders entirely in JavaScript and serves a six-kilobyte shell with no prices in it to anything that is not a browser, which is how the error survived. Confirm the current figures in a real browser on murf.ai/pricing before you budget against them.
+A note on those Murf numbers, because I got them wrong here before. This review previously listed Murf at "$19 to $79/month". The $19 is the annual-billing rate printed as though it were the monthly one, and $79 did not match any tier.
+
+Re-reading murf.ai/pricing on 24 December 2026, the page now does serve prices to a non-browser client, which it did not in September. It showed me Creator at "$19 / month, $228 Billed Annually" and Business at "$66 / month, $792 Billed Annually", and the strings $29 and $99 appeared nowhere on it. Taken literally that would mean Murf had cut its monthly prices by a third.
+
+I do not believe that, and I am not changing the numbers above on the strength of it. The page also carries a "Save 33%" toggle, and $66 against $99 is exactly a 33 percent saving while $228 is exactly twelve times $19. Both facts fit a page rendering only its yearly view, showing the annual per-month equivalent as the headline figure. They do not fit a genuine price cut, because a cut would leave the discount claim with nothing to discount.
+
+So the monthly figures here stand unverified rather than corrected. I could not read the monthly view, and the specific way this review was wrong last time was printing an annual rate as a monthly one. Doing that again in reverse would be a worse outcome than saying plainly that I could not tell. Switch the toggle yourself in a browser before you budget against either number.
 
 ### ElevenLabs vs Descript
 
-**Descript** (Overdub feature) is different in that voice generation is bundled inside a full video and podcast editor. Overdub only clones your own verified voice (you cannot clone others), which is a deliberate choice for safety. Quality is good but not quite at ElevenLabs' level. Descript is the right choice if you want the editor bundled and you only need to fill gaps in your own recorded audio. It is the wrong choice if you need multiple distinct voices or the highest possible quality.
+**Descript** is different in that voice generation is bundled inside a full video and podcast editor. I tested it as Overdub, which was the feature's name at the time. Reading descript.com/pricing on 24 December 2026 the name is gone: the product is listed as AI Speech, and the cloning row is called "Custom voice clones". The page does not say when or why it was renamed, so I am recording that the name changed rather than guessing at the story. The feature still clones only your own verified voice rather than anyone else's, which is a deliberate safety choice. Quality is good but not quite at ElevenLabs' level. Descript is the right choice if you want the editor bundled and you only need to fill gaps in your own recorded audio. It is the wrong choice if you need multiple distinct voices or the highest possible quality.
 
 ### ElevenLabs vs OpenAI TTS
 
-**OpenAI TTS** is API-first, aimed at developers. Six preset voices, no voice cloning, roughly $15 per 1 million characters (much cheaper than ElevenLabs at scale). Quality is solid but the preset voices are limited. For an app that needs voice output at low cost and does not need cloning or specific voice characteristics, OpenAI TTS is often the better economic choice. For content creators who need specific voices and cloning, it is not really in the same category.
+**OpenAI TTS** is API-first, aimed at developers. No voice cloning, a small set of preset voices, and `tts-1` is still listed at $15.00 per 1M characters on 24 December 2026, with `tts-1-hd` at $30.00. Much cheaper than ElevenLabs at scale, and for a long time that made it the obvious economic answer for an app that just needs speech.
+
+Do not start a new project on it.
+
+`tts-1`, `tts-1-hd` and `gpt-4o-mini-tts` all shut down on **6 January 2027**, roughly two weeks from this update. Notice went out on 1 October 2026. The recommended replacement is `gpt-realtime-2.1-mini`, and OpenAI's deprecations page is unusually candid about what that migration costs you:
+
+> The listed text-to-speech replacement can't run on `/v1/audio/speech`. If you choose this replacement, use the Realtime API.
+
+> The generated speech may not match your text word for word. If you need an exact reading, compare the complete recording with the source text.
+
+Read that second quote twice. The documented replacement for a text-to-speech model is not guaranteed to say what you typed, and the vendor's own advice is to check the recording against your script afterwards. For an audiobook, a narration track or anything with an accessibility requirement, that is not a migration, it is a different product.
+
+The replacement is also priced in tokens rather than characters, at $20.00 per 1M audio output tokens, so the clean per-character comparison that made OpenAI TTS easy to budget against disappears along with the endpoint. If you need a file that reads your text exactly, ElevenLabs and self-hosted options are now the realistic choices, which is not a sentence I expected to write about this comparison.
 
 ### The short answer
 
-If quality and voice cloning matter, ElevenLabs. If you are building an app and cost matters more than voice variety, OpenAI TTS. If you want an editor bundled with voice generation, Descript. If you have a GPU and object to paying per character forever, Chatterbox. Murf is worth a free-tier test to see whether the cheaper price justifies the quality gap for your use case.
+If quality and voice cloning matter, ElevenLabs. If you want an editor bundled with voice generation, Descript. Murf is worth a free-tier test to see whether the cheaper price justifies the quality gap for your use case. The two entries on this list that were straightforward a month ago both now need an asterisk: OpenAI TTS is being switched off on 6 January 2027 with no verbatim replacement, and Chatterbox still runs but is no longer maintained. Neither is disqualified. Both need you to know before you commit.
 
 ---
 
@@ -264,7 +298,9 @@ The thing that stays with me: how casually convincing the voice cloning is. That
 
 **Rating: 9/10**
 
-The pacing quirks and occasional technical pronunciation issues are real but manageable. The core quality is good enough that I cannot justify recommending anything else for general AI voice generation, with the caveat that OpenAI TTS is often a better economic fit if you are building an app at scale.
+The pacing quirks and occasional technical pronunciation issues are real but manageable. The core quality is good enough that I cannot justify recommending anything else for general AI voice generation.
+
+The caveat that used to sit here said OpenAI TTS was often a better economic fit for an app at scale. As of this update that caveat has an expiry date on it of 6 January 2027, and no replacement that returns your text verbatim. The cheap alternative to ElevenLabs for developers is in the middle of disappearing, which strengthens a recommendation I would rather have seen strengthened by ElevenLabs getting better.
 
 [Try ElevenLabs free](https://elevenlabs.io) with 10k credits per month, no credit card required.
 
