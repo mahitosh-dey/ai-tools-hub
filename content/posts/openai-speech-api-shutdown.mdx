@@ -1,0 +1,199 @@
+---
+title: "OpenAI Is Switching Off Every Model On Its Speech Endpoint. The Replacement Might Not Read Your Script"
+seoTitle: "OpenAI TTS Shutdown 6 January 2027: What Replaces tts-1"
+date: "2026-12-28"
+excerpt: "On 6 January, tts-1, tts-1-hd and gpt-4o-mini-tts all shut down. The endpoint that served them is not being deprecated. It is just being emptied. And OpenAI's own documentation says the replacement may not read your text word for word."
+category: "Guides"
+tags:
+  - "ai-tools"
+  - "chatgpt"
+  - "ai-coding"
+coverImage: "/images/openai-speech-api-shutdown-cover.webp"
+readTime: "9 min read"
+author: "Mahitosh Dey"
+faqs:
+  - q: "Is the OpenAI /v1/audio/speech endpoint being shut down?"
+    a: "Not formally. The endpoint itself has no deprecation notice. What it has is a shutdown date for every model that runs on it. On 6 January 2027 OpenAI switches off tts-1, tts-1-hd, gpt-4o-mini-tts and its two dated snapshots, which are the only models its own text-to-speech guide documents for that endpoint. The URL stays live with nothing to serve."
+  - q: "What replaces tts-1 and gpt-4o-mini-tts?"
+    a: "OpenAI names gpt-realtime-2.1-mini as the replacement for all five retiring speech models. It cannot be called on /v1/audio/speech. The deprecations page says so directly: the listed replacement can't run on that endpoint, and if you choose it you use the Realtime API instead. That turns a single HTTP POST into a WebSocket session, which is why this is a rewrite rather than a model string swap."
+  - q: "Does gpt-realtime-2.1-mini read text word for word?"
+    a: "OpenAI does not guarantee that it does. The deprecations page tells migrating developers that the generated speech may not match their text word for word, and that if they need an exact reading they should compare the complete recording against the source. Developers testing the replacement in October reported it altering narrated text. As of late December there is no documented setting that guarantees verbatim output."
+  - q: "Which OpenAI voices disappear after the TTS shutdown?"
+    a: "Three. The Speech API documents 13 voices and the Realtime API documents 10, and the difference is fable, nova and onyx. All three are supported by tts-1 and tts-1-hd today, so a third of the nine voices available to tts-1 users do not exist on the replacement. OpenAI's own guide tells anyone using them to choose a different voice before migrating."
+  - q: "How much notice did OpenAI give for the tts-1 shutdown?"
+    a: "Notice went out on 1 October 2026 for a 6 January 2027 shutdown, which is 97 days. That is short of the six month minimum OpenAI publishes for generally available models and closer to the three month tier it publishes for specialized variants. Developers also received the email before the deprecations page carried any entry for these models."
+  - q: "What is the cheapest alternative to OpenAI text to speech?"
+    a: "On published per character rates, AWS Polly Standard and Google Cloud Standard or WaveNet both sit at $4.00 per million characters against the $15.00 OpenAI charged for tts-1. For quality closer to tts-1, AWS Polly Neural and Google Neural2 are both $16.00 per million characters, roughly what OpenAI was charging, and both still return a complete audio file from one request."
+  - q: "Is Google Gemini TTS a good replacement for OpenAI TTS?"
+    a: "It is a reasonable option, but check the date before you commit. Google's Gemini TTS preview prices double on 1 January 2027. Gemini 3.8 Flash TTS goes from $0.50 and $9.00 to $1.00 and $18.00 per million input and output tokens, and Flash-Lite TTS goes from $0.50 and $6.00 to $1.00 and $12.00. Anyone migrating off OpenAI this week onto Gemini TTS is moving to a service that costs twice as much within days."
+  - q: "Do I have to migrate to the Realtime API?"
+    a: "No. OpenAI names one replacement, but nothing stops you leaving for a provider that still sells single request speech synthesis. If your workload is one shot narration from a fixed script, a session based realtime model is a poor shape for the job, and AWS Polly, Google Cloud Text-to-Speech and the standalone voice vendors all still return a finished file from one call."
+---
+
+On 6 January, OpenAI switches off `tts-1`. It also switches off `tts-1-hd`, `gpt-4o-mini-tts`, and both of that model's dated snapshots.
+
+That is the whole list of models its text-to-speech guide documents for `/v1/audio/speech`.
+
+The endpoint is not deprecated. It does not appear anywhere in OpenAI's table of retiring features and endpoints. It will still be there on 7 January, accepting your requests, with nothing behind it to answer them.
+
+Most coverage of this is filed as "tts-1 is going away", which is true and misses the shape of it. The sharper version: if you took OpenAI's advice at some point in the last eighteen months and moved from `tts-1` to the newer, better `gpt-4o-mini-tts`, you did that work for nothing. Both die on the same day, with the same replacement.
+
+## Nothing survives on the endpoint
+
+Here is the list, as OpenAI publishes it.
+
+| Model shutting down | Replacement named | Notice given | Shutdown |
+|---|---|---|---|
+| `tts-1` | `gpt-realtime-2.1-mini` | 1 October 2026 | 6 January 2027 |
+| `tts-1-hd` | `gpt-realtime-2.1-mini` | 1 October 2026 | 6 January 2027 |
+| `gpt-4o-mini-tts` | `gpt-realtime-2.1-mini` | 1 October 2026 | 6 January 2027 |
+| `gpt-4o-mini-tts-2025-03-20` | `gpt-realtime-2.1-mini` | 1 October 2026 | 6 January 2027 |
+| `gpt-4o-mini-tts-2025-12-15` | `gpt-realtime-2.1-mini` | 1 October 2026 | 6 January 2027 |
+
+OpenAI defines what shutdown means on the same page: "The model no longer accepts requests through the standard API."
+
+Now read the replacement column against this line, also from OpenAI's deprecations page:
+
+> The listed text-to-speech replacement can't run on `/v1/audio/speech`. If you choose this replacement, use the Realtime API.
+
+The text-to-speech guide repeats it in a note at the top:
+
+> This is a change of API workflow: `gpt-realtime-2.1-mini` isn't a supported model for `/v1/audio/speech`. Existing integrations can use the Speech API workflows shown below until shutdown.
+
+So the migration path is not a string swap. You are moving from one HTTP POST that returns an audio file to a WebSocket session you open, configure, feed, and tear down. Everything downstream of that call changes with it.
+
+The notice arithmetic is also worth doing, because I have [been counting notice periods across all three vendors](/blog/ai-model-retirements-2026) and this one is short. 1 October to 6 January is 97 days. OpenAI's published policy promises at least six months for generally available models and at least three months for specialized variants. `tts-1` has been generally available since 2023. It got 97 days.
+
+## What "might not read your script" actually means
+
+This is the part that should decide whether you migrate to the named replacement or leave.
+
+From OpenAI's deprecations page, in the guidance for developers moving off these models:
+
+> Check the voice, audio format, and data retention requirements. The generated speech may not match your text word for word. If you need an exact reading, compare the complete recording with the source text.
+
+A text-to-speech model that may not say what you gave it is not a text-to-speech model. It is a speech model that has read your text and formed an opinion.
+
+The useful thing is that this did not arrive as one sentence in a doc. It has a timeline, and the timeline is in OpenAI's own community forum, where the thread about this shutdown ran from 1 October to 22 December.
+
+On 1 October, a developer posts that they have received an email naming all three models. The deprecations page has no entry for any of them yet.
+
+On 6 October, an account named OpenAI_Support replies that the page now confirms the change.
+
+On 8 October, the same account says the documentation does not guarantee verbatim reading.
+
+On 13 October, a developer reports that in their own testing both `gpt-audio-1.5` and `gpt-realtime-2.1-mini` changed the text they were asked to narrate.
+
+On 17 November, OpenAI_Support mentions that there is a mode which guarantees the model will read new text word for word. It has not been announced. It is not in the guide.
+
+On 22 December, the same account says the documentation has now been updated to clarify that the recommended replacement may change the wording of the supplied text.
+
+That is the state of things nine days out from the shutdown. The vendor has said in writing that a guaranteed verbatim mode exists, and the public documentation still tells you to diff your audio against your script.
+
+One caveat on attribution, because it matters. OpenAI_Support writes in the first person plural and answers like staff, but I could not confirm a staff badge on the account from the thread itself. So the above is what an account called OpenAI_Support said in OpenAI's forum, not a statement I can attribute to OpenAI.
+
+## Three voices do not exist on the other side
+
+This one is checkable from the documentation and nobody seems to have checked it.
+
+The Speech API documents 13 voices: alloy, ash, ballad, coral, echo, fable, nova, onyx, sage, shimmer, verse, marin and cedar.
+
+The Realtime API documents 10. Verbatim: "Current voice options are alloy, ash, ballad, coral, echo, sage, shimmer, verse, marin, and cedar."
+
+Subtract. The ones that do not cross over are fable, nova and onyx.
+
+Now narrow it to the models actually being switched off. `tts-1` and `tts-1-hd` support nine voices: alloy, ash, coral, echo, fable, onyx, nova, sage and shimmer. Three of those nine are the three that do not exist on the replacement.
+
+A third of the voices available to `tts-1` users are not available anywhere on the thing they are being told to move to. OpenAI's guide says it plainly enough, telling anyone on those voices to choose a different voice before migrating, but "choose a different voice" is a strange thing to read if your product has a voice. If your app sounds like nova, your app does not sound like anything after 6 January.
+
+There is no separately documented voice list for `gpt-realtime-2.1-mini` specifically, so whether that model supports all ten Realtime voices is something you will have to establish by calling it.
+
+While you are checking, check the rest of the call shape too. The Speech API takes up to 4,096 characters of input, a speed between 0.25 and 4.0, and six output formats: mp3, opus, aac, flac, wav and pcm. Some of that survives the move and some does not, and the `instructions` parameter never worked on `tts-1` or `tts-1-hd` in the first place.
+
+## What this breaks, in the words of the people it breaks for
+
+The forum thread is more useful than any summary of it, because the complaints are specific and they cluster.
+
+One developer generates compliance messages, disclaimers and fixed IVR prompts. Those have to be read exactly, every time, because the wording is the point. A model that paraphrases is not a smaller version of a model that does not. It is unusable.
+
+Another produces prerecorded language lessons from scripts, in several languages. They did the sums: about 3.6 cents for a 90 second lesson on the replacement against about 2.25 cents today. That is roughly 60 percent more for the same output, and it multiplies by every lesson in the catalogue.
+
+A third described the engineering cost without any numbers at all, which is somehow worse: a few lines of code became more than 250 for an async WebSocket connection.
+
+The cleanest statement of the problem came from a fourth, who pointed out that a session based Realtime model makes no sense for single turn speech generation. That is the whole objection in one line. Realtime exists for conversation, where latency and interruption and turn taking are the hard parts. Turning a finished script into an audio file is none of those things. It is a batch job with an HTTP request in front of it, and OpenAI's answer is to open a socket.
+
+A fifth has had `tts-1` in production for more than two years.
+
+A sixth is already moving to Gemini 3.8 Flash TTS, which brings us to the thing that is actually urgent.
+
+## What it costs to go somewhere else
+
+Everything in this table was read from the vendors' own pricing pages on 28 December 2026, per million characters.
+
+| Service | Tier | Per 1M characters |
+|---|---|---|
+| OpenAI | `tts-1` (shutting down) | $15.00 |
+| OpenAI | `tts-1-hd` (shutting down) | $30.00 |
+| AWS Polly | Standard | $4.00 |
+| Google Cloud | Standard / WaveNet | $4.00 |
+| AWS Polly | Neural | $16.00 |
+| Google Cloud | Neural2 | $16.00 |
+| AWS Polly | Generative | $30.00 |
+| Google Cloud | Chirp 3: HD | $30.00 |
+| AWS Polly | Long-Form | $100.00 |
+| Google Cloud | Studio | $160.00 |
+
+Microsoft Azure is missing from that table because I could not read it. Every price on its Speech service pricing page renders as "$-" rather than a number. I am not going to quote a figure I could not see.
+
+The shape of the table is the useful part. AWS Polly Neural and Google Neural2 both sit at $16.00, within a dollar of what OpenAI was charging for `tts-1`, and both still take one request and hand back one finished file. The nearest like-for-like replacement for `/v1/audio/speech` is not OpenAI's named replacement. It is somebody else's endpoint.
+
+### The Gemini price doubles on Thursday
+
+This is the finding I would most want a developer reading this on 28 December to see, and I have not found it mentioned in any coverage of the shutdown.
+
+Google's Gemini TTS preview prices double on 1 January 2027.
+
+| Model | Now, per 1M tokens | From 1 January |
+|---|---|---|
+| Gemini 3.8 Flash TTS | $0.50 in, $9.00 out | $1.00 in, $18.00 out |
+| Gemini 3.8 Flash-Lite TTS | $0.50 in, $6.00 out | $1.00 in, $12.00 out |
+| Gemini 3.1 Flash TTS | $1.00 in, $20.00 out | unchanged |
+| Gemini 2.5 Pro TTS | $1.00 in, $20.00 out | unchanged |
+
+Google bills speech in tokens, not characters, so those numbers do not compare to the table above until you convert them. Google documents the rate: 25 audio tokens per second of audio. One million output tokens is therefore 40,000 seconds, or about 11 hours and 6 minutes of speech.
+
+Gemini 3.8 Flash TTS output at $9.00 per million tokens works out at about 81 cents per hour of audio. From Thursday, about $1.62.
+
+For comparison, OpenAI's $15.00 per million characters needs a speaking rate before it converts, so I will state mine: 15 characters per second, which is roughly 150 words a minute, normal narration pace. On that assumption `tts-1` also lands at about 81 cents per hour.
+
+The two are the same price today and one of them is twice the price on Thursday. There is also no free tier on Gemini TTS, so this is the real rate from the first request.
+
+None of that makes Gemini a bad choice. It makes 28 December a bad week to pick it without looking, which is exactly what a developer under a 6 January deadline is most likely to do. Vendor pricing pages change more often and more quietly than anyone budgets for, which is why I [keep an audit of when they get edited](/blog/ai-pricing-page-changes-audit).
+
+## Which replacement fits which job
+
+The honest answer depends on one question: does your text have to be read exactly as written?
+
+If it does, and that covers compliance text, disclaimers, legal notices, IVR prompts, anything scripted and signed off, then do not move to the named replacement. OpenAI's own documentation currently tells you to verify the output against the source, which is a quality control process you did not have before and should not have to build. Go to AWS Polly or Google Cloud Text-to-Speech, both of which still do the thing you were paying OpenAI to do.
+
+If your volume is high and the quality bar is ordinary, Polly Standard and Google Standard are $4.00 against OpenAI's $15.00. That is not a lateral move, it is a cut, and the only reason more people have not made it is that `tts-1` was easy and nobody had to think about it.
+
+If you need voice cloning or production narration rather than functional speech, you are in a different market and it is worth saying so. I have written up [what ElevenLabs actually costs and whether it is worth it](/blog/elevenlabs-review-2026), and separately [the alternatives that are still alive](/blog/best-elevenlabs-alternatives), because that field has lost more tools this year than it has gained.
+
+If you are genuinely building conversation, where the user interrupts and the model has to respond mid sentence, then the Realtime API is the right tool and always was. This shutdown is the API catching up with the fact that OpenAI would rather sell you that.
+
+Whatever you pick, pick it this week. A 6 January shutdown in the first week of January means the people who planned to deal with it in the new year have four working days, and two of those are the Monday and Tuesday that most teams spend reading email.
+
+## Sourcing
+
+OpenAI's model deprecations page, at `developers.openai.com/api/docs/deprecations`, read on 28 December 2026. This is where the five shutdown rows, the replacement column, the "can't run on `/v1/audio/speech`" line, the word for word warning and the definition of shutdown all come from.
+
+OpenAI's text-to-speech guide, read the same day, for the voice list, the parameter limits, the migration note and the instruction to users of fable, nova and onyx to choose something else.
+
+The OpenAI Realtime API documentation for the 10 voice list, quoted verbatim above.
+
+The OpenAI developer community thread on this shutdown, read on 28 December, which runs from 1 October to 22 December and is the source for the timeline and for every developer complaint quoted here. Forum posts are not documentation and I have attributed the OpenAI_Support replies to the account rather than to the company.
+
+Pricing came from `aws.amazon.com/polly/pricing`, `cloud.google.com/text-to-speech/pricing` and `ai.google.dev/pricing`, all read on 28 December 2026. Azure's Speech service pricing page was readable but its prices were not, so Azure is absent rather than estimated.
+
+I did not verify Deepgram or Cartesia, both of which are plausible replacements and neither of which I have checked. Cartesia in particular publishes its own page about this shutdown, and repeating a competitor's account of a competitor's problem without checking it is how marketing gets laundered into reporting.

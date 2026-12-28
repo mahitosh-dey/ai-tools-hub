@@ -1444,3 +1444,39 @@ no labels, no signage, no charts, no graphs, no arrows, no arrowheads,
 no logos, no watermarks, no screens, no monitors, no keyboards, no padlocks,
 no keys, no chains, no broken or snapped cables
 ```
+
+**OpenAI Is Switching Off Every Model On Its Speech Endpoint** - `openai-speech-api-shutdown-cover.webp`
+New post, 28 December 2026. The post has two arguments and the cover takes
+the second one, because it is the one nobody else is making: the text you
+send in is not necessarily the text that comes back out. Flat editorial
+mode, to sit with the recent productivity cluster rather than the older
+3D renders.
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, generous negative space, a long narrow
+horizontal strip of paper tape running left to right across the middle of the
+frame and passing through a plain simple rounded rectangular machine housing
+drawn in flat soft teal sitting in the centre, the length of tape entering the
+housing from the left marked with one even orderly row of identical small
+charcoal dashes spaced at regular intervals like a line of neat punch marks,
+the length of tape leaving the housing on the right carrying a row of dashes
+that is visibly different, several dashes missing leaving gaps, a few extra
+dashes squeezed in at uneven spacing, and three of the dashes on the right
+hand length drawn in warm amber instead of charcoal so the differences read
+immediately, both lengths of tape drawn at exactly the same width and running
+in one continuous unbroken straight horizontal line so the tape clearly never
+tears or stops, the quiet mismatch between the orderly left row and the
+disordered right row the clear focal point, no people, no figures, no hands,
+the entire tape and the housing held inside the middle band of the frame,
+nothing important near the top or bottom edge,
+no text, no letters, no words, no numbers, no digits, no currency symbols,
+no labels, no signage, no charts, no graphs, no arrows, no arrowheads,
+no logos, no watermarks, no screens, no monitors, no keyboards, no speakers,
+no microphones, no sound wave symbols, no musical notes, no torn or cut tape
+```
+Abstract mode. The tape must never be broken: the endpoint keeps working,
+which is the whole point, and a snapped tape would say the opposite. Check
+the crop band before accepting it, since only the middle 68% of height
+survives at the 2.6:1 render, and both dash rows have to be inside it or
+the comparison is lost.
