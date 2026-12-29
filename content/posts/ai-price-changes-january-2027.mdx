@@ -2,6 +2,7 @@
 title: "Google's AI Prices Double on Friday. OpenAI's Fall 95% Two Weeks Later. Neither Is Your Decision."
 seoTitle: "AI API Price Changes January 2027: Every Date and Number"
 date: "2026-12-29"
+updatedAt: "2026-12-29"
 excerpt: "Google doubles its Flash rates on 1 January. OpenAI switches off GPT-4o on 14 January and replaces it with a model costing 95% less. Six other sites list both calendars. None of them puts the two side by side."
 category: "Guides"
 tags:
@@ -9,7 +10,7 @@ tags:
   - "ai-comparison"
   - "ai-coding"
 coverImage: "/images/ai-price-changes-january-2027-cover.webp"
-readTime: "8 min read"
+readTime: "9 min read"
 author: "Mahitosh Dey"
 faqs:
   - q: "Which AI prices change on 1 January 2027?"
@@ -19,7 +20,7 @@ faqs:
   - q: "Is GPT-4o getting more expensive?"
     a: "The opposite, and only because it is being switched off. GPT-4o shuts down on 14 January 2027 and OpenAI's named replacement is gpt-6-luna. GPT-4o costs $2.50 and $10.00 per million input and output tokens. gpt-6-luna costs $0.10 and $0.50 at short context. On a million tokens each way that is $12.50 becoming $0.60, a cut of about 95%, forced on you rather than chosen."
   - q: "What is the Google cache storage price increase?"
-    a: "Context caching storage goes from $0.50 to $1.00 per million tokens per hour on 1 January 2027. It applies to every Gemini model that has a caching row, including models whose token prices are not changing at all. A million cached tokens held for a day goes from $12 to $24, and held for a month from about $365 to about $730. It is the widest of Google's January changes and the least reported."
+    a: "Context caching storage goes from $0.50 to $1.00 per million tokens per hour on 1 January 2027. It applies to every Gemini model that has a caching row, including models whose token prices are not changing at all. A million cached tokens held for a day goes from $12 to $24, and held for a month from about $365 to about $730. It is the widest of Google's January changes and the one most often listed without being costed."
   - q: "What happens on 12 January 2027 with Gemini 4?"
     a: "Cache writes on all Gemini 4 models start costing 1.25 times your service tier's base input rate. This is a new charge rather than an increase to an existing one. Google's pricing page notes that you can opt out of cache writes ahead of time, so it is avoidable if you know about it before the date."
   - q: "Is Anthropic raising prices in January 2027?"
@@ -68,7 +69,7 @@ The free tier is not changing. Standard and Priority stay free of charge on thes
 
 Gemini 3.7 Flash is not on the pricing page at all any more. It has no row, no heading and no mention. That fits what I found three weeks ago, when its endpoint turned out to route requests to 3.8 Flash rather than fail, and it is a reminder that [a model can disappear from a vendor's documentation while still answering your calls](/blog/ai-model-retirements-2026).
 
-## The line nobody is writing about
+## The line everyone lists and nobody costs
 
 > Caching storage: $0.50 / 1,000,000 tokens per hour becomes $1.00 / 1,000,000 tokens per hour, starting January 1, 2027.
 
@@ -76,9 +77,9 @@ That is not a per-model change. It applies to every Gemini model that has a cach
 
 Cache storage is billed by the hour, which is what makes it bite. A million cached tokens held for a day goes from $12 to $24. Held for a month, it goes from about $365 to about $730.
 
-If you built a retrieval system that parks a large context in cache and keeps it there, your bill doubles on Friday and no model you use appears on any price-increase list anybody has published.
+If you built a retrieval system that parks a large context in cache and keeps it there, your bill doubles on Friday and no model you use appears by name on any price-increase list, including the ones that mention this row.
 
-Three of the six sites covering January print that row in a table. None of them explains what it does. It is the widest change Google is making and it is the one being treated as a footnote.
+Three of the six sites covering January print that row in a table. So, in a single clause and with no arithmetic attached, did I, back on 16 November, in [the post I wrote about the December changes](/blog/ai-api-price-increases-december-2026). Four of us have now listed it and none of us had worked out what it costs until the paragraph above. It is the widest change Google is making and it keeps getting filed as a footnote, including by me.
 
 One more caching date. From 12 January, cache writes on all Gemini 4 models cost 1.25 times your service tier's base input rate. That is a new charge rather than a bigger one. Google's page adds that "You can opt out of cache writes ahead of time", which makes it the only January change on this page you can simply decline.
 
@@ -168,10 +169,12 @@ Now the things I could not stand behind.
 
 Microsoft first. The Copilot Credit Capacity Pack is widely reported to go from $200 to $250 per tenant per month on 1 January, with education and nonprofit discounts and CSP partner margin removed, sourced to a Partner Center notice dated 16 December. I could not verify any of it first-party. Microsoft's partner blog returned its navigation and not its article body, which renders in the browser rather than in the page I can read. So this is resellers and news aggregators repeating each other, and I am printing it as that rather than as a fact.
 
-There is also a claimed Gemini 4 Argon increase on 1 December. Two sites state it, one says it is unconfirmed, and Google's own pricing page carries no dated text on any Gemini 4 row. Not confirmed.
+There is also a Gemini 4 Argon and Carbon increase on 1 December, which I first wrote up here as unconfirmed and then caught myself on. I verified it first-party on 24 November and re-read it on 1 December, and [reported it at the time](/blog/ai-api-price-increases-december-2026): the pricing page printed $2.00 through November 30, 2026 and $4.00 starting December 1, 2026 in the same cell. On 28 December that dated wording is gone from every Gemini 4 row. The likely explanation, which I am inferring rather than quoting, is that Google removes the "through" and "starting" wording once a change has taken effect. If that is right, the January rows quoted throughout this post lose theirs on Friday, and the evidence for what you used to pay goes with them.
 
 Azure and Bedrock are reported to have January retirements of their own. They appear in one aggregator's calendar and I did not check either vendor's own page. Unverified.
 
 Claude Opus 5.6's price is missing too. It is the first named replacement for Opus 4.5 and I did not get a figure for it, so I have left the Anthropic migration unpriced rather than guess at it.
+
+Corrected on 29 December, a few hours after publication. This post originally headed the cache storage section "the line nobody is writing about" and said the Gemini 4 Argon increase was unconfirmed. Both were wrong in the same direction, and the thing that caught them was grepping my own archive rather than the web: I had written about the storage line on 16 November and verified the Argon increase from Google's page on 24 November. Overclaiming originality is an easy habit and the fix is to check your own back catalogue before you claim a first.
 
 Every number in this post is a list price read from a vendor's own page on 28 December 2026. I have [been wrong about prices in my own posts before](/blog/my-own-price-claims-audit) and the usual way it happens is quoting a rate that was accurate when I read it and stopped being accurate afterwards. Given the subject, that risk is higher here than usual. Check the page before you budget.

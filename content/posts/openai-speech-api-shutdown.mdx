@@ -2,6 +2,7 @@
 title: "OpenAI Is Switching Off Every Model On Its Speech Endpoint. The Replacement Might Not Read Your Script"
 seoTitle: "OpenAI TTS Shutdown 6 January 2027: What Replaces tts-1"
 date: "2026-12-28"
+updatedAt: "2026-12-29"
 excerpt: "On 6 January, tts-1, tts-1-hd and gpt-4o-mini-tts all shut down. The endpoint that served them is not being deprecated. It is just being emptied. And OpenAI's own documentation says the replacement may not read your text word for word."
 category: "Guides"
 tags:
@@ -9,7 +10,7 @@ tags:
   - "chatgpt"
   - "ai-coding"
 coverImage: "/images/openai-speech-api-shutdown-cover.webp"
-readTime: "9 min read"
+readTime: "10 min read"
 author: "Mahitosh Dey"
 faqs:
   - q: "Is the OpenAI /v1/audio/speech endpoint being shut down?"
@@ -147,11 +148,11 @@ Microsoft Azure is missing from that table because I could not read it. Every pr
 
 The shape of the table is the useful part. AWS Polly Neural and Google Neural2 both sit at $16.00, within a dollar of what OpenAI was charging for `tts-1`, and both still take one request and hand back one finished file. The nearest like-for-like replacement for `/v1/audio/speech` is not OpenAI's named replacement. It is somebody else's endpoint.
 
-### The Gemini price doubles on Thursday
+### The Gemini price doubles on 1 January
 
-This is the finding I would most want a developer reading this on 28 December to see, and I have not found it mentioned in any coverage of the shutdown.
+This is the finding I would most want a developer reading this to see. Pricing trackers do list the date. What I have not found anywhere is anyone raising it as a problem for the people being pushed off OpenAI's speech endpoint this week, which is the only context in which it is urgent.
 
-Google's Gemini TTS preview prices double on 1 January 2027.
+Google's Gemini TTS preview prices double on 1 January 2027. So does a good deal more than that. When I went back and read the whole pricing page the following day, the increase turned out to cover six models across every paid tier, plus context caching and cache storage, and [I have written that up separately](/blog/ai-price-changes-january-2027). The TTS rows are the part that matters here.
 
 | Model | Now, per 1M tokens | From 1 January |
 |---|---|---|
@@ -162,11 +163,11 @@ Google's Gemini TTS preview prices double on 1 January 2027.
 
 Google bills speech in tokens, not characters, so those numbers do not compare to the table above until you convert them. Google documents the rate: 25 audio tokens per second of audio. One million output tokens is therefore 40,000 seconds, or about 11 hours and 6 minutes of speech.
 
-Gemini 3.8 Flash TTS output at $9.00 per million tokens works out at about 81 cents per hour of audio. From Thursday, about $1.62.
+Gemini 3.8 Flash TTS output at $9.00 per million tokens works out at about 81 cents per hour of audio. From 1 January, about $1.62.
 
 For comparison, OpenAI's $15.00 per million characters needs a speaking rate before it converts, so I will state mine: 15 characters per second, which is roughly 150 words a minute, normal narration pace. On that assumption `tts-1` also lands at about 81 cents per hour.
 
-The two are the same price today and one of them is twice the price on Thursday. There is also no free tier on Gemini TTS, so this is the real rate from the first request.
+The two are the same price today and one of them is twice the price on 1 January. There is also no free tier on Gemini TTS, so this is the real rate from the first request.
 
 None of that makes Gemini a bad choice. It makes 28 December a bad week to pick it without looking, which is exactly what a developer under a 6 January deadline is most likely to do. Vendor pricing pages change more often and more quietly than anyone budgets for, which is why I [keep an audit of when they get edited](/blog/ai-pricing-page-changes-audit).
 
@@ -194,6 +195,8 @@ The OpenAI Realtime API documentation for the 10 voice list, quoted verbatim abo
 
 The OpenAI developer community thread on this shutdown, read on 28 December, which runs from 1 October to 22 December and is the source for the timeline and for every developer complaint quoted here. Forum posts are not documentation and I have attributed the OpenAI_Support replies to the account rather than to the company.
 
-Pricing came from `aws.amazon.com/polly/pricing`, `cloud.google.com/text-to-speech/pricing` and `ai.google.dev/pricing`, all read on 28 December 2026. Azure's Speech service pricing page was readable but its prices were not, so Azure is absent rather than estimated.
+Pricing came from `aws.amazon.com/polly/pricing`, `cloud.google.com/text-to-speech/pricing` and `ai.google.dev/pricing`, all read on 28 December 2026. That last address now redirects to `aistudio.google.com/docs/pricing`, which is where the Gemini figures actually live. Azure's Speech service pricing page was readable but its prices were not, so Azure is absent rather than estimated.
+
+Corrected on 29 December. This post originally called 1 January 2027 a Thursday in three places. It is a Friday. It also presented the Gemini increase as a TTS change when it covers six models and every paid tier, and it claimed the date had gone unmentioned in coverage, which was too strong: pricing trackers carry it, they just do not connect it to this shutdown.
 
 I did not verify Deepgram or Cartesia, both of which are plausible replacements and neither of which I have checked. Cartesia in particular publishes its own page about this shutdown, and repeating a competitor's account of a competitor's problem without checking it is how marketing gets laundered into reporting.
