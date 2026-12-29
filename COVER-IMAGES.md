@@ -1480,3 +1480,39 @@ which is the whole point, and a snapped tape would say the opposite. Check
 the crop band before accepting it, since only the middle 68% of height
 survives at the 2.6:1 render, and both dash rows have to be inside it or
 the comparison is lost.
+
+**Google's AI Prices Double on Friday. OpenAI's Fall 95%** - `ai-price-changes-january-2027-cover.webp`
+New post, 29 December 2026. The post is one argument and the cover takes
+it whole: two vendors swap places in three weeks. Two staircases built
+from blocks, one climbing and one falling, crossing in the middle. Flat
+editorial mode, matching the recent run. Countable on purpose, because
+the number of steps carries no claim here and the shape does.
+```
+Flat editorial vector illustration, 16:9, muted warm grey or cream background,
+charcoal linework with amber and soft teal accents, no gradients, clean
+confident shapes, simple props only, generous negative space, two stepped
+staircases drawn as rows of identical flat rectangular blocks seen straight
+on from the side, the first staircase built from soft teal blocks climbing
+steadily upward from the lower left of the frame to the upper right, the
+second staircase built from warm amber blocks descending steadily downward
+from the upper left of the frame to the lower right, the two staircases
+overlapping and crossing each other near the centre of the frame where the
+climbing teal steps and the falling amber steps briefly sit at the same
+height, every block drawn at exactly the same size with a thin charcoal
+outline so the two staircases are clearly made of the same unit and only
+their direction differs, both staircases complete with no block missing,
+broken, tilted or falling away, the crossing point where the two meet the
+clear focal point, no people, no figures, no hands, both staircases held
+inside the middle band of the frame with the highest and lowest blocks well
+clear of the top and bottom edges,
+no text, no letters, no words, no numbers, no digits, no currency symbols,
+no percent signs, no labels, no signage, no charts, no graphs, no axes,
+no gridlines, no arrows, no arrowheads, no logos, no watermarks, no screens,
+no monitors, no coins, no banknotes, no scales, no balance beams
+```
+Abstract mode. Both staircases must be complete: nothing here is broken or
+lost, the two prices simply trade places, and a missing block would say
+something the post does not. Check the crop band before accepting it. Only
+the middle 68% of height survives at the 2.6:1 render, so the top of the
+teal climb and the bottom of the amber fall both have to sit inside it or
+the crossing reads as two unrelated rows.
