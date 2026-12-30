@@ -9,16 +9,25 @@ Cadence committed to on 10 December 2026: **one email a week.**
 |---|---|---|---|---|
 | 001 | 2026-12-10 | Three of four AI pricing pages would not tell me the price | 4 | First send ever. Three subscribers had waited since 30 July, one since 4 December. Sender `mahitosh@aivaultblog.com`, authenticated the same day. |
 | 002 | 2026-12-16 | One of these four bills you when the customer gives up | 4 | Gap of 6 days, inside the weekly promise. Two test sends. The first went out with an empty subject field and MailerLite's default footer claiming the reader had "made a purchase from us", which is false and had been an open item since send 001. Both fixed before sending. |
+| 003 | 2026-12-24 | Not sent | 0 | Missed. It was due Thursday 24 December under the weekly promise. The draft at `2026-12-24-PASTE-THIS.txt` was finished on 22 December and is still sitting unsent on 30 December. One thing has been blocking it since then: the footer address has no street line and no PIN code, which is the open item recorded under send 002. Nothing else was waiting on anything. The gap from send 002 is 14 days as of 30 December, against a promise of 7. Logged on 30 December, not on the day it was missed. |
 
 ## Next send due
 
-**Week of 2026-12-22.** If that week passes with nothing sent, the weekly
-promise on `/newsletter` and in the signup form is false and must either be
-honoured or rewritten again.
+The week of 2026-12-22 passed with nothing sent. That week had been named
+here in advance as one of the two most likely to break the cadence, it was
+confirmed on 14 December as a normal working week, and it broke anyway. So
+the weekly promise on `/newsletter` and in the signup form is false as it
+stands on 30 December, and stays false until either a send goes out or the
+wording changes.
 
-That week is 21 to 25 December and was confirmed on 14 December as a normal
-working week, so Christmas is not a reason to skip it. The two weeks most
-likely to break this cadence are that one and the one after.
+**Next send due: as soon as the footer address is complete.** Send 003 is
+written and waiting, not unwritten. If it goes out before 1 January it is a
+late send that is still timely, because the Gemini price increase it covers
+takes effect that day. After 1 January it needs rewriting before it is worth
+sending at all.
+
+The week of 2026-12-29 is the second of the two weeks flagged as risky. It
+now has two sends riding on it rather than one.
 
 ## What goes in one
 
@@ -67,3 +76,14 @@ early access, because there are no vendor arrangements to offer.
   was removed rather than replaced. A correct version reduces spam complaints
   from subscribers who forgot signing up, which on this list means people who
   waited from 30 July. Open item.
+
+## Things learned on the first miss
+
+- **An open item quietly became a blocker.** The missing street line was
+  logged on 16 December as an improvement to make. By 24 December it was the
+  only thing standing between a finished draft and a send, and nothing in
+  this file said so. An open item that can stop a send should be written down
+  as a blocker, with the name of whoever can clear it.
+- **The miss was not recorded on the day it happened.** It was added here on
+  30 December, six days late, from memory rather than from a note. A log that
+  only gets written when the work goes well measures nothing.
