@@ -240,3 +240,34 @@ answer was "almost none".
 - **`OUTREACH.md` stays as a record, not as a queue.** Do not delete it, do not
   add targets to it, and do not revive the drafts sitting in it. Inbound
   contacts that arrive on their own are a different thing and still get logged.
+
+## 14. Never put the current year in a title as a freshness claim
+
+Added 2026-12-31, after 42 titles and 58 seoTitles were found due to expire at
+midnight on the same night, on a day nobody was working.
+
+- **The test: does the post stop being true, or only stop being current?** A
+  post in the present tense ("What Pro Actually Runs", "What $20 Actually
+  Buys", "Which Models You Cannot Run") only stops being current, so a year in
+  its title is a freshness claim and must not be there. A post that is a record
+  of a period ("What AI Pricing Did in 2026", "Read 8 December 2026") stays
+  true forever, and there the date is doing real work and belongs.
+- **Dating belongs in `updatedAt`, not in the title.** Post pages already
+  render "Updated Mon D, YYYY" under the H1. That is the honest place for a
+  currency claim, and it updates itself.
+- **This covers `seoTitle` too.** `seoTitle` becomes the HTML title element and
+  is what Google displays, so changing an H1 and leaving the search result
+  reading last year is the appearance of the work without the work. Same for
+  `excerpt`, which is the meta description.
+- **Never bump a year to the new one as a shortcut.** Writing 2027 over 2026 on
+  a post last verified in September is exactly the false freshness claim this
+  site calls out in vendors. Drop the year or re-verify the post; those are the
+  only two honest options.
+- **A date inside a sentence is usually fine and should stay.** "after the July
+  2026 policy update" and "Solo deleted every site on 30 November 2026" are
+  facts with dates attached, not claims about currency. If the year is removed
+  from a surrounding phrase, check that any remaining bare month or day is
+  still unambiguous.
+- **Slugs keep whatever year they already have.** They are indexed URLs.
+  Renaming one costs a redirect and buys nothing, since nobody reads a slug for
+  a date.
